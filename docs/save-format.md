@@ -52,10 +52,12 @@ Within `CampaignGameData`, `PlayerCollectiblesCampaign` contains seven `Collecti
 
 | Save record | Meaning used here |
 | --- | --- |
-| `DiscoveredIcons` / hash `47236df3` | Children carry `EntityId` (`b78bec5b`), three-float position (`b894a04c`), and group ID (`c766e17e`). Research and Key Data use discovery ID `c656177302000080`. A physical-pickup icon alone is not collection proof. |
+| `DiscoveredIcons` / hash `47236df3` | Children carry `EntityId` (`b78bec5b`), three-float position (`b894a04c`), discovery state (`39770f29`), and group ID (`c766e17e`). Acquired Research and Key Data use state `04` with group `c656177302000080`; revealed but unacquired research points in the current save use state `03` with group `16568e4603000080`. An icon ID alone is not collection proof. |
 | `PickupEntities` / hash `7f9499bb` | Children carry `PickupEntity` ID (`384f3bf6`), matched to placed WLU objects for physical pickups. |
 | `ProgressionTag` / hash `3fc3d093` | Saved progression tags used for unique vehicles. |
 | `ResearchComponentsAcquired` / hash `0d87887b` | Component IDs and counts; cross-checks Key Data and research totals. |
+
+In `saves/vaz/2.save`, discovered but unacquired Lombard Street Key Data (`86d90dfe02000080`) has state `03` and group `56c88b4603000080`, distinct from the pending research group above. The 13 acquired Key Data use the same `04` / `c656177302000080` combination as acquired research; ten other catalog Key Data IDs are absent from this discovery list. ID presence alone would overcount Key Data by one. See [the copied-save validation](collectibles.md#save-comparison-and-uncertainty).
 
 The application joins these save IDs to `data/collectibles.json`; catalog membership and positions come from the game world, not a 100% save. The event layer also reads `CampaignGameData/SavedMissionState/FinishedMisions` (node hash `3890c4a5`), whose children hold four-byte `Mission` IDs (field hash `5fdacba0`). Those IDs are linked to event anchors through the installed game's `missionlist.lib`. Presence proves finished status for the linked mission; absence is unresolved, especially for repeatable or alternate activity flows. Song-source completion rules remain undecoded. The parser is scoped to the inspected PC version-3 tree and does not claim support for every platform or encrypted save wrapper.
 

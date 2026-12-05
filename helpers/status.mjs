@@ -3,6 +3,7 @@ import { gameToMap } from "./coordinates.mjs";
 import { readProgression } from "./progression.mjs";
 
 const researchGroup = "c656177302000080";
+const pendingResearchGroup = "16568e4603000080";
 const pickupGroup = "50eaea2803000080";
 
 export const readSaveStatus = (savePath, catalog) => {
@@ -17,7 +18,8 @@ export const readSaveStatus = (savePath, catalog) => {
 
 	const discoveryRecords = discovery ? childrenOf(nodes, discovery.index) : [];
 
-	const discoveryIds = new Set(discoveryRecords.map((node) =>
+	const acquiredResearchIds = new Set(discoveryRecords.filter((node) =>
+		field(node, "c766e17e") === researchGroup && field(node, "39770f29") === "04").map((node) =>
 		field(node, "b78bec5b")));
 
 	const pickupIds = new Set(pickups
@@ -33,7 +35,7 @@ export const readSaveStatus = (savePath, catalog) => {
 		let collected;
 
 		if (item.signal === "discovery")
-			collected = discoveryIds.has(item.id);
+			collected = acquiredResearchIds.has(item.id);
 		else if (item.signal === "pickup")
 			collected = pickupIds.has(item.id);
 		else if (item.signal === "progressionTag")
@@ -57,18 +59,18 @@ export const readSaveStatus = (savePath, catalog) => {
 	const unknownSaveIcons = discoveryRecords.filter((node) => {
 		const id = field(node, "b78bec5b");
 
-		return !knownIds.has(id) && [researchGroup, pickupGroup].includes(field(node, "c766e17e"));
+		return !knownIds.has(id) && [researchGroup, pendingResearchGroup, pickupGroup].includes(field(node, "c766e17e"));
 	}).map((node) => {
 		const id = field(node, "b78bec5b");
 		const group = field(node, "c766e17e");
-		const collected = group === researchGroup || pickupIds.has(id);
+		const collected = group === pickupGroup ? pickupIds.has(id) : acquiredResearchIds.has(id);
 
 		return {
 			id,
 			kind: "unknownSaveIcon",
 			name: "Uncataloged save icon",
 			internalName: id,
-			signal: group === researchGroup ? "discovery" : "pickup",
+			signal: [researchGroup, pendingResearchGroup].includes(group) ? "discovery" : "pickup",
 			mapPosition: gameToMap(position(field(node, "b894a04c"))),
 			collected,
 			status: collected ? "collected" : "missing",
