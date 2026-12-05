@@ -18,7 +18,7 @@ With `--events`, the default missing view omits confirmed finished events. `--co
 
 ## Rebuild and display
 
-`--mode stats --events` adds a separate event table with names, codes, `Completed` / `Unresolved` statuses, and its own totals.
+`--mode stats --events` adds a separate event table with names, mission codes, `Completed` / `Unresolved` statuses, and its own totals.
 
 ```sh
 node tools/extract-world-entities.mjs /path/to/extracted/wlu /tmp/all-wlu-entities.json --all

@@ -39,9 +39,10 @@ export const filterItems = (items, show) =>
 
 export const eventsTable = (events) => {
 	const headers = ["Local event", "Code", "Status"];
+	const statusLabels = { collected: "Completed", unresolved: "Unresolved" };
 
 	const rows = events.map((event) =>
-		[event.name ?? event.internalName ?? event.id, event.eventCode ?? event.id, event.status === "collected" ? "Completed" : "Unresolved"]);
+		[event.name ?? event.internalName ?? event.id, event.missionName?.split(".").at(-1) ?? event.eventCode ?? event.id, statusLabels[event.status] ?? "Unresolved"]);
 
 	const widths = headers.map((header, index) =>
 		Math.max(header.length, ...rows.map((row) =>
@@ -54,8 +55,10 @@ export const eventsTable = (events) => {
 	const completed = events.filter((event) =>
 		event.status === "collected").length;
 
+	const unresolved = events.length - completed;
+
 	return `${line(headers)}\n${widths.map((width) =>
-		"-".repeat(width)).join("  ")}\n${rows.map(line).join("\n")}\nTotal: ${events.length}; Completed: ${completed}; Unresolved: ${events.length - completed}\n`;
+		"-".repeat(width)).join("  ")}\n${rows.map(line).join("\n")}\nTotal: ${events.length}; Completed: ${completed}; Unresolved: ${unresolved}\n`;
 };
 
 export const statisticsTable = (summary, items = [], progression = null) => {
