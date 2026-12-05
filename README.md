@@ -46,7 +46,7 @@ The default map shows missing items and provisional unresolved objects. Collecte
 | `--mode map\|stats` | Generate an SVG or print a statistics table |
 | `--show missing\|all\|collected` | Choose collectible records for the map |
 | `--collected hide\|faded` | Hide collected markers or show them faded on a missing-items map |
-| `--events` | Overlay positioned local-story and invasion-of-privacy anchors |
+| `--events` | Add event markers to the map or a separate event table to stats |
 | `--icon-size PIXELS` | Set marker size from 8 to 128; default 44 |
 | `--save FILE` | Read a copied save; required except for `--mode map --show all` |
 | `--catalog JSON` | Use another local catalog; default `data/collectibles.json` |

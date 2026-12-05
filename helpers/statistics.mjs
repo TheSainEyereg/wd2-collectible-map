@@ -36,6 +36,27 @@ export const filterItems = (items, show) =>
 		: items.filter((item) =>
 			item.status === show || (show === "missing" && item.status === "unresolved"));
 
+export const eventsTable = (events) => {
+	const headers = ["Local event", "Code", "Status"];
+
+	const rows = events.map((event) =>
+		[event.name ?? event.internalName ?? event.id, event.eventCode ?? event.id, event.status === "collected" ? "Completed" : "Unresolved"]);
+
+	const widths = headers.map((header, index) =>
+		Math.max(header.length, ...rows.map((row) =>
+			row[index].length)));
+
+	const line = (row) =>
+		row.map((cell, index) =>
+			cell.padEnd(widths[index])).join("  ").trimEnd();
+
+	const completed = events.filter((event) =>
+		event.status === "collected").length;
+
+	return `${line(headers)}\n${widths.map((width) =>
+		"-".repeat(width)).join("  ")}\n${rows.map(line).join("\n")}\nTotal: ${events.length}; Completed: ${completed}; Unresolved: ${events.length - completed}\n`;
+};
+
 export const statisticsTable = (summary, items = [], progression = null) => {
 	const unknownKinds = new Set(["unknownPickup", "unknownSaveIcon", "unknownWorldObject", "unresolvedSongSource"]);
 

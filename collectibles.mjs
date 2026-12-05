@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { loadCatalog } from "./helpers/catalog.mjs";
 import { selectEvents } from "./helpers/events.mjs";
-import { filterItems, statisticsTable, summarize } from "./helpers/statistics.mjs";
+import { eventsTable, filterItems, statisticsTable, summarize } from "./helpers/statistics.mjs";
 import { renderMap } from "./helpers/render.mjs";
 import { readSaveStatus } from "./helpers/status.mjs";
 
@@ -45,9 +45,6 @@ if (!["hide", "faded"].includes(options.collected))
 if (options.collected !== "hide" && (options.mode !== "map" || options.show !== "missing"))
 	throw new Error("--collected faded applies only to --mode map --show missing");
 
-if (options.events && options.mode !== "map")
-	throw new Error("--events applies only to map mode");
-
 if (!Number.isInteger(options.iconSize) || options.iconSize < 8 || options.iconSize > 128)
 	throw new Error("Icon size must be an integer from 8 to 128 pixels");
 
@@ -58,7 +55,6 @@ if (!catalogOnlyMap && !options.save)
 	throw new Error("--save FILE is required unless --mode map --show all");
 
 const analysis = catalogOnlyMap ? null : readSaveStatus(options.save, catalog);
-const summary = analysis ? summarize(analysis.items) : null;
 
 const selected = catalogOnlyMap
 	? catalog.items.map((item) =>
@@ -72,8 +68,12 @@ const writeOutput = (path, content) => {
 	writeFileSync(path, content);
 };
 
+const events = options.events
+	? selectEvents(JSON.parse(readFileSync("data/local-events.json", "utf8")).items, analysis?.finishedMissionIds ?? null, options.mode === "stats" ? "all" : options.show, options.collected)
+	: [];
+
 if (options.mode === "stats") {
-	const table = statisticsTable(summary, analysis.items, analysis.progression);
+	const table = `${statisticsTable(summarize(analysis.items), analysis.items, analysis.progression)}${options.events ? `\n${eventsTable(events)}` : ""}`;
 
 	console.log(table.trimEnd());
 
@@ -85,10 +85,6 @@ if (options.mode === "stats") {
 		: options.events ? `output/${options.show}-with-events.svg` : options.collected === "faded" ? "output/missing-with-collected.svg" : `output/${options.show}-collectibles.svg`);
 
 	const fadeCollected = options.collected === "faded";
-
-	const events = options.events
-		? selectEvents(JSON.parse(readFileSync("data/local-events.json", "utf8")).items, analysis?.finishedMissionIds ?? null, options.show, options.collected)
-		: [];
 
 	writeOutput(output, renderMap([...selected, ...events], options.map, options.iconSize, fadeCollected));
 	console.log(JSON.stringify({ output: resolve(output), items: selected.length, events: events.length, show: options.show, collected: options.collected, iconSize: options.iconSize, warnings: analysis?.warnings.length ?? 0 }));
