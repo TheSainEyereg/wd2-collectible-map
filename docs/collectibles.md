@@ -20,6 +20,8 @@ The source map points and some names came from [Guides4Gamers](https://guides4ga
 
 The WLU extractor recovers the ten gnomes and two special outfits directly. The catalog builder derives their display names from `garden_gnome` identifiers, the Gnome Outfit map point, and `wlu_data_shuffler_reward.wlu`.
 
+Special outfits are separate from the 16 ordinary clothing pickups and use clothing icons with their names below. The Gnome Outfit object (`c193123808000080`) is only about three map pixels from a small money bag (`beb37f2e05000080`); the bag's collected mark does not establish that the outfit was collected. The Shuffler Outfit object (`70d0179609000080`) is a reward in `wlu_data_shuffler_reward.wlu`, not one of the ordinary clothing map points.
+
 ## Position conversion
 
 The game stores a 3D position in world units. The project converts horizontal game coordinates `(x, y)` to pixels on the current 4608 × 6016 background using the fitted affine transform in `helpers/coordinates.mjs`:

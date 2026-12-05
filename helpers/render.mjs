@@ -4,7 +4,6 @@ const rasterNames = {
 	clothing: "clothing",
 	gnome: "gnome",
 	keyData: "key-data",
-	outfit: "clothing",
 	paint: "paint",
 	research: "research",
 	vehicle: "vehicle"
@@ -76,6 +75,9 @@ export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeD
 
 		if (item.kind === "localEvent")
 			return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})">${eventMarker(iconSize)}${unknownLabel(item, iconSize, x, y, labelBoxes, item.name)}<title>${escapeXml(item.name)}</title></g>`;
+
+		if (item.kind === "outfit")
+			return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})"><image href="${icons.clothing}" x="${-iconSize / 2}" y="${-iconSize / 2}" width="${iconSize}" height="${iconSize}"/>${unknownLabel(item, iconSize, x, y, labelBoxes, item.name)}<title>${escapeXml(item.name)}</title></g>`;
 
 		const content = item.kind === "smallMoneyBag" || item.kind === "largeMoneyBag"
 			? cashMarker(item, iconSize)
