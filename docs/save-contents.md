@@ -1,6 +1,6 @@
-# What the inspected save contains
+# Save subsystem layout
 
-The copied PC save has a `WD2SaveGame` root with 25 named top-level branches. The names below were recovered by CRC32 matching against the installed game DLL; they are not labels inferred from a finished save. The table lists direct child nodes found in this save. An empty branch can be a valid saved subsystem with no current data. Use `node tools/inspect-save.mjs saves/my-copy.save --branch NAME` to inspect any branch's raw fields and children.
+The PC `WD2SaveGame` tree has 25 named top-level branches in the 100% reference save. Their names come from CRC32 matches in the installed game DLL. The table lists direct child nodes in that tree. An empty branch can be a valid subsystem with no current data. Use `node tools/inspect-save.mjs saves/my-copy.save --branch NAME` to inspect any branch's raw fields and children.
 
 | Top-level branch | Direct contents observed |
 | --- | --- |
@@ -19,10 +19,10 @@ The copied PC save has a `WD2SaveGame` root with 25 named top-level branches. Th
 | `NPCIdentityGameData` | `MissionIdentity` |
 | `EnvironmentGameData` | `EnvironmentManagerSaveGameState` |
 | `EnvironmentWeatherGameData` | `EnvironmentWeatherManagerSaveGameState` |
-| `PlayerLastPositionGameData` | No child or field in the inspected copy |
+| `PlayerLastPositionGameData` | Empty in the reference save |
 | `ScoutXTargetDataGameData` | `ScoutXSaveData` → `ScoutXTargetsSaveData` |
 | `BountyHunterGameData` | `BountyHunter` |
-| `GalleryGameData` | No child or field in the inspected copy |
+| `GalleryGameData` | Empty in the reference save |
 | `EvolvingWorldNarravite` | `NarrativeSaveData`; spelling is the game's own symbol |
 | `HackingGameData` | `OnlineHackingCampaign` |
 | `FAASaveStateGameData` | `FAAManager` |
@@ -32,6 +32,6 @@ The copied PC save has a `WD2SaveGame` root with 25 named top-level branches. Th
 
 Within `PlayerProgression`, the save holds current and lifetime currencies, followers, taxi stars, bought perks, unlocked guides, bought items, unique rewards, acquired research components, narrative intel, free-roam progression tags, conversation history, and unlocked content rewards. `PlayerInventory` is a separate branch. `PlayerCollectibles` contains `CollectibleEntities` and `EntityPersistenRewards`; `PlayerCollectiblesCampaign` contains seven `CollectibleList` branches. These similarly named branches are different structures and should not be collapsed into one count.
 
-`CampaignGameData/SavedMissionState/FinishedMisions` contains one `Mission` ID per finished mission. The target copy has 158 such IDs. `data/local-events.json` links 18 positioned event anchors to mission IDs from the installed `missionlist.lib`; 16 occur in the target's finished list. The separate `MissionActivationService/Activation` branch tracks activation, not completion. See [local-events.md](local-events.md) for the two unresolved event IDs and the game-file matching evidence.
+`CampaignGameData/SavedMissionState/FinishedMisions` contains `Mission` IDs for finished missions. `data/local-events.json` links 18 positioned event anchors to mission IDs from the installed `missionlist.lib`. The separate `MissionActivationService/Activation` branch tracks activation, not completion. See [local-events.md](local-events.md) for the game-file matching evidence.
 
-The inspector can output every node and field with its name hash, recovered name, raw hex, byte length, and candidate byte decodings. That is a complete *structural* read of this copy. Exact semantics for every mission bitfield, timestamp, opaque object ID, and activity payload have not been independently established. The map uses only status signals that have a game-file ID match and defensible collection meaning. See [save-format.md](save-format.md) for the binary encoding and status rules.
+The inspector outputs nodes and fields with name hashes, recovered names, raw hex, byte lengths, and candidate byte decodings. This is a structural read; exact semantics for every mission bitfield, timestamp, opaque object ID, and activity payload are not established. The map uses status signals with game-file ID matches and documented collection meaning. See [save-format.md](save-format.md) for binary encoding and status rules.

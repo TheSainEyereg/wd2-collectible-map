@@ -13,7 +13,7 @@
 - Locate files and text with `rg`; read only needed excerpts and filter large command output.
 - Batch independent read-only checks. Reuse documented findings instead of repeating checks without new evidence or a concrete reason.
 - Inspect cropped or reduced images first; use full resolution when needed for accuracy.
-- Keep progress updates concise. Store detailed findings in the relevant `docs/` file and current handoff state in `CONTINUE.md`, including evidence needed to reproduce conclusions.
+- Keep progress updates concise. Write stable technical findings in `docs/` as source-grounded facts and limitations; keep per-save counts, personal save paths, experiments, bugs, and development history in `CONTINUE.md`.
 - Save context without skipping necessary checks or leaving work unfinished.
 
 ## Verification

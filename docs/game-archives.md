@@ -20,7 +20,7 @@ To reproduce the scan, extract the world archive to a scratch directory with `di
 
 The `.lib` and `.fcb` resources inspected here use the `nbCF` magic followed by a version, flags, and object/value counts. Nodes have a child count, a 32-bit name hash, a value count, hashed field names, byte payloads, and child nodes. Counts use one byte when below `0xFE`; `0xFF` introduces a 32-bit count, while `0xFE` introduces a reference. Values can be shared through backward references. [Gibbed.Disrupt's BinaryObject implementation](https://github.com/gibbed/Gibbed.Disrupt/blob/main/projects/Gibbed.Disrupt.FileFormats/BinaryObject.cs) documents the count and reference scheme.
 
-Locally observed examples:
+Resource examples:
 
 - `generated/databases/generic/items.lib` and `rewarditemlists.lib` start with `nbCF` version 3.
 - `worlds/san_francisco/generated/entitylibrary.fcb` in `patch2` contains `nbCF` version 5 after an 8-byte wrapper.
@@ -30,7 +30,7 @@ Locally observed examples:
 
 ## Override WLU inspection
 
-The 15 override links were initially derived by matching icon IDs and positions from a [Nexus 100% reference save](https://www.nexusmods.com/watchdogs2/mods/220) to external map points. Each ID was subsequently found in its specified game WLU file. The reference save is a catalog-regeneration input, not a runtime input or proof that every discovered research icon awards its research point. Rebuild the links from an extracted `.save` file, the extracted San Francisco WLU directory, and `common.fat/generated/databases/generic/items.lib` with:
+The 15 override links match icon IDs and positions from a [Nexus 100% reference save](https://www.nexusmods.com/watchdogs2/mods/220) to external map points. Each ID also occurs in its specified game WLU file. The reference save is a catalog-regeneration input, not a runtime dependency or proof that every discovered research icon awards its research point. Rebuild the links from an extracted `.save` file, the extracted San Francisco WLU directory, and `common.fat/generated/databases/generic/items.lib` with:
 
 ```sh
 node tools/build-catalog-overrides.mjs /path/to/complete.save /path/to/extracted/wlu /path/to/items.lib
@@ -42,7 +42,7 @@ All 15 files named by `data/catalog-overrides.json` were found in the installed 
 
 The eight research IDs are not one uniform record type. `7fad022c80a01ac2` is beside the named `Collectibles.EncryptedDrive_Hackable_134` record and a world position. Other IDs occur beside closed-circuit boxes, firewall-deactivation boxes, junction boxes, or a VR access node and interaction events. A blind search for nearby float triples gives ambiguous positions; one research ID has no plausible triple within 512 bytes of its occurrence. These files do contain useful links and neighboring positions, but the inspected bytes do not yet establish a general rule for choosing the actual research marker position or classifying every ID from WLU alone. A version-5 WLU structure decoder, or corroborating game resource that defines research map markers, is needed before removing those eight external point links.
 
-A follow-up checked the extracted `common.fat` and `patch2.fat` resources for a complete replacement for the override file. None of the 15 world IDs appears in their scanned `.lib`, `.obj`, `.fcb`, `.wlu`, or `.pkgres` files; the world IDs occur in the San Francisco WLU files instead. The seven vehicle progression tags occur in `progressiontag.lib`, `items.lib`, and `availabilityrules.lib`; `items.lib` names their vehicle types. The tags do not occur in the corresponding extracted WLU files. Thus the inspected game resources independently expose vehicle locations and tag definitions, but do not yet expose the instance-to-tag association currently recorded by the overrides. Moving that association into source code or the generated catalog would only conceal the same manual mapping. The override file remains necessary for a reproducible build until a native link or a verified inference rule is found.
+None of the 15 world IDs appears in the scanned `.lib`, `.obj`, `.fcb`, `.wlu`, or `.pkgres` files from `common.fat` and `patch2.fat`; the IDs occur in the San Francisco WLU files. The seven vehicle progression tags occur in `progressiontag.lib`, `items.lib`, and `availabilityrules.lib`; `items.lib` names their vehicle types. The tags do not occur in the corresponding extracted WLU files. These resources expose vehicle locations and tag definitions, but not the instance-to-tag association recorded by the overrides. The override file remains necessary for a reproducible build until a native link or verified inference rule is found.
 
 ## Where collectible definitions live
 
@@ -52,6 +52,6 @@ See [collectibles.md](collectibles.md) for catalog construction and [rewards.md]
 
 ## Save symbols and activity anchors
 
-`bin/Disrupt_64.dll` contains plaintext names for the game's save nodes and fields. Matching their CRC32 hashes to the copied save resolved 363 of 364 distinct hashes; `ffffffff` is the remaining sentinel. The derived dictionary and repeatable tool are described in [save-format.md](save-format.md).
+`bin/Disrupt_64.dll` contains plaintext names for the game's save nodes and fields. The shipped dictionary resolves 363 of 364 distinct hashes; `ffffffff` is the remaining sentinel. The dictionary and its generator are described in [save-format.md](save-format.md).
 
 The world archive also contains `domino/user/san_francisco/missions/` Lua bytecode, invasion-of-privacy animation assets, and WLU activation layers. The garage rescue example has a `WorldStories.IOP05_StoryIcon_0` anchor in `wlu_data_iop05_activation.wlu` and a `BlackHole_Object_IOPGarageSuicideBlackHole` in `wlu_data_iop05_main.wlu`. The activation position is used on the optional event map. See [local-events.md](local-events.md) for the other anchors and their limits.

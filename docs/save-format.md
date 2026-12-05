@@ -2,13 +2,13 @@
 
 ## File structure
 
-The inspected PC `2.save` is a Ubisoft Connect wrapper followed by a Disrupt `nbCF` tree. The first little-endian `u32` is `0x224` (548); the launcher wrapper occupies `0x228` bytes including that length field. The `nbCF` magic begins at byte `0x268` (616) in this sample. Its 16-byte header contains the magic, version `3`, a node count of `4060`, and a second count of `4505`. The parser walks 4060 nodes and 8260 field occurrences; the exact relationship between the second header count and repeated/shared field payloads is not fully established. The 64 bytes between the launcher wrapper and `nbCF` have not been decoded.
+The PC save format has a Ubisoft Connect wrapper followed by a Disrupt `nbCF` tree. The first little-endian `u32` is `0x224` (548); the launcher wrapper occupies `0x228` bytes including that length field. The `nbCF` magic begins at byte `0x268` (616). Its 16-byte header contains the magic, version `3`, and two counts. The relationship between the second count and repeated/shared field payloads is not fully established. The 64 bytes between the launcher wrapper and `nbCF` have not been decoded.
 
 Each node has a child count, a 32-bit CRC32 name hash, a field count, fields, and child nodes. A field has its own CRC32 name hash, a length, and byte payload. Counts below `0xFE` occupy one byte; `0xFF` introduces a 32-bit count; `0xFE` is a backward reference to previously written data. Integers used for player progression are little-endian and may occupy zero, one, two, or four bytes. An empty payload in an existing numeric field means zero. `helpers/save.mjs` reads the tree and checks that it ends at the file boundary. It never writes a save. The upstream [Gibbed.Disrupt binary-object parser](https://github.com/gibbed/Gibbed.Disrupt/blob/main/projects/Gibbed.Disrupt.FileFormats/BinaryObject.cs) describes the encoding; the independent [Universal Save Editor WD2 implementation](https://github.com/Lucasifium/universal-save-editor/blob/main/src/fmt/wd2.rs) identifies the player fields and wrapper.
 
 ## Recovering names
 
-The game stores CRC32 hashes instead of field names. `tools/recover-save-hashes.mjs` extracts printable strings from the installed `bin/Disrupt_64.dll`, hashes them, and matches them against every node and field hash in the target save. Its output is preserved as `data/save-hash-names.json`: 361 of 362 distinct hashes have names. The remaining `ffffffff` is a sentinel. These names are game-derived, not guessed from a reference save. A different game build or save may introduce hashes absent from this dictionary.
+The game stores CRC32 hashes instead of field names. `tools/recover-save-hashes.mjs` extracts printable strings from the installed `bin/Disrupt_64.dll`, hashes them, and matches them against the hashes in a supplied save. The shipped `data/save-hash-names.json` resolves 363 of 364 distinct hashes; `ffffffff` is a sentinel. The names come from the game binary. A different game build or save may introduce hashes absent from this dictionary.
 
 ```sh
 node tools/recover-save-hashes.mjs saves/my-copy.save /path/to/Watch_Dogs2/bin/Disrupt_64.dll > data/save-hash-names.json
@@ -26,7 +26,7 @@ node tools/inspect-save.mjs saves/my-copy.save --tree > full-save-tree.json
 node collectibles.mjs --mode stats --save saves/my-copy.save
 ```
 
-The inspector's default output lists header values, all 15 `PlayerProgression` fields as raw hex, decoded headline progression, and all 25 top-level branches. `--branch` shows a named subtree; `--tree` shows every node and field. Both include the recovered names, raw payloads, and candidate unsigned-integer, float, three-float-vector, or ASCII decodings where the byte length allows them. These are candidate representations, not automatic claims about each field's meaning. In the current copied save, the 32-bit money payload `96b10200` is read little-endian as `0x0002b196` = 176,534. Positions are three consecutive 32-bit floats, IDs are eight-byte values, and other fields may be floats, bitfields, strings, or opaque records.
+The inspector's default output lists header values, `PlayerProgression` fields as raw hex, decoded headline progression, and top-level branches. `--branch` shows a named subtree; `--tree` shows every node and field. Both include the recovered names, raw payloads, and candidate unsigned-integer, float, three-float-vector, or ASCII decodings where the byte length allows them. These are candidate representations, not automatic claims about each field's meaning. Numeric payloads are little-endian; positions are three consecutive 32-bit floats, IDs are eight-byte values, and other fields may be floats, bitfields, strings, or opaque records.
 
 ### Player progression
 
@@ -52,27 +52,16 @@ Within `CampaignGameData`, `PlayerCollectiblesCampaign` contains seven `Collecti
 
 Statistics separate `Discovered` (state `03` in a recognized pending collectible group, still uncollected) from `Missing` (uncollected without confirmed discovery); both appear on the default missing-items map. `--discovered hide|faded` hides or dims discovered markers.
 
-The eight-byte `possyselementPosSysElement` value (`c766e17e`) references `generated/databases/generic/possysdbelement.lib`. [discovery-definitions.json](../data/discovery-definitions.json) contains 449 game-derived element IDs/names and 81 discovery definitions from `common`, `patch`, and `patch2`, with source hashes. `discoverysettingsdb.lib` links `possyselementIconRevealed` (`86fd6d98`) to `possyselementIconAcquired` (`b9f06fc5`). The resolver derives its ID sets from these definitions. Counts below are state-`03` observations in the copied saves; the Key Data ID shown is specific to Lombard Street, not the whole category.
+The eight-byte `possyselementPosSysElement` value (`c766e17e`) references `generated/databases/generic/possysdbelement.lib`. [discovery-definitions.json](../data/discovery-definitions.json) contains 449 game-derived element IDs/names and 81 discovery definitions from `common`, `patch`, and `patch2`, with source hashes. `discoverysettingsdb.lib` links `possyselementIconRevealed` (`86fd6d98`) to `possyselementIconAcquired` (`b9f06fc5`). The resolver derives its ID sets from these definitions. Revealed groups include `Components_Generic.Followers Component` (`16568e4603000080`) for research, `Components_Unique.UniqueComponents.LombardStreet` (`56c88b4603000080`) for Lombard Street Key Data, and `Collectibles.WD2_Collectibles.BrownPaperBag` (`68d1943203000080`), `ClothesBox` (`69d1943203000080`), `SportBag` (`6ad1943203000080`), and `SprayCanSet` (`6bd1943203000080`) for physical pickups.
 
-| Raw hex value | Matched catalog type | `current.save` count | `vaz/2.save` count |
-| --- | --- | ---: | ---: |
-| `16568e4603000080` | Research points | 6 | 8 |
-| `56c88b4603000080` | Key Data: Lombard Street | 0 | 1 |
-| `68d1943203000080` | Small money bags | 2 | 15 |
-| `69d1943203000080` | Clothing | 3 | 9 |
-| `6ad1943203000080` | Large money bags | 2 | 12 |
-| `6bd1943203000080` | Paint unlocks | 1 | 6 |
-
-Inspect the raw save fields with `node tools/inspect-save.mjs saves/vaz/2.save --branch DiscoveredIcons`. Rebuild the game dictionary with `node tools/build-discovery-definitions.mjs /scratch/common /scratch/patch /scratch/patch2 > /tmp/discovery-definitions.json`, where the inputs are extracted archive directories. The builder expands shared node references and rejects conflicting definitions instead of guessing archive precedence.
+Rebuild the game dictionary with `node tools/build-discovery-definitions.mjs /scratch/common /scratch/patch /scratch/patch2 > /tmp/discovery-definitions.json`, where the inputs are extracted archive directories. The builder expands shared node references and rejects conflicting definitions instead of guessing archive precedence.
 
 | Save record | Meaning used here |
 | --- | --- |
-| `DiscoveredIcons` / hash `47236df3` | Children carry `EntityId` (`b78bec5b`), three-float position (`b894a04c`), discovery state (`39770f29`), and group ID (`c766e17e`). Acquired Research and Key Data use state `04` with group `c656177302000080`; revealed but unacquired research points in the current save use state `03` with group `16568e4603000080`. An icon ID alone is not collection proof. |
+| `DiscoveredIcons` / hash `47236df3` | Children carry `EntityId` (`b78bec5b`), three-float position (`b894a04c`), discovery state (`39770f29`), and group ID (`c766e17e`). Acquired Research and Key Data use state `04` with group `c656177302000080`; revealed records use state `03` and a category-specific group. An icon ID alone is not collection proof. |
 | `PickupEntities` / hash `7f9499bb` | Children carry `PickupEntity` ID (`384f3bf6`), matched to placed WLU objects for physical pickups. |
 | `ProgressionTag` / hash `3fc3d093` | Saved progression tags used for unique vehicles. |
 | `ResearchComponentsAcquired` / hash `0d87887b` | Component IDs and counts; cross-checks Key Data and research totals. |
-
-In `saves/vaz/2.save`, discovered but unacquired Lombard Street Key Data (`86d90dfe02000080`) has state `03` and group `56c88b4603000080`, distinct from the pending research group above. The 13 acquired Key Data use the same `04` / `c656177302000080` combination as acquired research; ten other catalog Key Data IDs are absent from this discovery list. ID presence alone would overcount Key Data by one. See [the copied-save validation](collectibles.md#save-comparison-and-uncertainty).
 
 The application joins these save IDs to `data/collectibles.json`; catalog membership and positions come from the game world, not a 100% save. The event layer also reads `CampaignGameData/SavedMissionState/FinishedMisions` (node hash `3890c4a5`), whose children hold four-byte `Mission` IDs (field hash `5fdacba0`). Those IDs are linked to event anchors through the installed game's `missionlist.lib`. Presence proves finished status for the linked mission; absence is unresolved, especially for repeatable or alternate activity flows. Song-source completion rules remain undecoded. The parser is scoped to the inspected PC version-3 tree and does not claim support for every platform or encrypted save wrapper.
 
