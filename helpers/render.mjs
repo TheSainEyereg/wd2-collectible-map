@@ -57,7 +57,7 @@ const unknownLabel = (item, size, x, y, labelBoxes, name = item.internalName ?? 
 	return `<text y="${(top + fontSize - y).toFixed(1)}" text-anchor="middle" font-size="${fontSize.toFixed(1)}" font-family="sans-serif" font-weight="bold" fill="#fff" stroke="#53320f" stroke-width="3" paint-order="stroke">${lines}</text>`;
 };
 
-export const renderMap = (items, mapPath, iconSize, fadeCollected = false) => {
+export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeDiscovered = false) => {
 	const background = `data:image/jpeg;base64,${readFileSync(mapPath).toString("base64")}`;
 
 	const icons = Object.fromEntries([...new Set(Object.values(rasterNames))].map((name) =>
@@ -67,7 +67,7 @@ export const renderMap = (items, mapPath, iconSize, fadeCollected = false) => {
 
 	const markers = items.map((item) => {
 		const [x, y] = item.mapPosition;
-		const opacity = fadeCollected && item.status === "collected" ? 0.48 : 1;
+		const opacity = (fadeCollected && item.status === "collected") || (fadeDiscovered && item.discovered) ? 0.48 : 1;
 		const common = `data-id="${item.id}" data-kind="${item.kind}" data-status="${item.status}" opacity="${opacity}"`;
 		const raster = rasterNames[item.kind];
 

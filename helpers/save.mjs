@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 
-export const parseSave = (path) => {
+export const parseSave = (path, { expandReferences = false } = {}) => {
 	const data = readFileSync(path);
 	const start = data.indexOf(Buffer.from("nbCF"));
 
@@ -10,6 +10,7 @@ export const parseSave = (path) => {
 	let position = start + 16;
 	const nodes = [];
 	const payloads = new Map();
+	const originals = [];
 
 	const readU32 = () => {
 		const value = data.readUInt32LE(position);
@@ -28,20 +29,46 @@ export const parseSave = (path) => {
 		return { value: readU32(), reference: prefix === 0xfe };
 	};
 
+	const cloneNode = (source, parent, depth) => {
+		if (depth > 64)
+			throw new Error("Tree depth exceeded");
+
+		const children = nodes.filter((node) =>
+			node.parent === source.index);
+
+		const copy = { ...source, index: nodes.length, parent, depth };
+
+		nodes.push(copy);
+
+		for (const child of children)
+			cloneNode(child, copy.index, depth + 1);
+	};
+
 	const readNode = (parent = null, depth = 0) => {
 		if (depth > 64)
 			throw new Error("Tree depth exceeded");
 
 		const children = readCount();
 
-		if (children.reference)
+		if (children.reference) {
+			if (expandReferences) {
+				const source = originals[children.value];
+
+				if (!source)
+					throw new Error(`Unresolved node reference ${children.value}`);
+
+				cloneNode(source, parent, depth);
+			}
+
 			return;
+		}
 
 		const hash = readU32().toString(16).padStart(8, "0");
 		const valueCount = readCount().value;
 		const node = { index: nodes.length, parent, depth, hash, values: [] };
 
 		nodes.push(node);
+		originals.push(node);
 
 		for (let index = 0; index < valueCount; index++) {
 			const key = readU32().toString(16).padStart(8, "0");

@@ -50,6 +50,21 @@ Within `CampaignGameData`, `PlayerCollectiblesCampaign` contains seven `Collecti
 
 ## Collectible status signals
 
+Statistics separate `Discovered` (state `03` in a recognized pending collectible group, still uncollected) from `Missing` (uncollected without confirmed discovery); both appear on the default missing-items map. `--discovered hide|faded` hides or dims discovered markers.
+
+The eight-byte `possyselementPosSysElement` value (`c766e17e`) references `generated/databases/generic/possysdbelement.lib`. [discovery-definitions.json](../data/discovery-definitions.json) contains 449 game-derived element IDs/names and 81 discovery definitions from `common`, `patch`, and `patch2`, with source hashes. `discoverysettingsdb.lib` links `possyselementIconRevealed` (`86fd6d98`) to `possyselementIconAcquired` (`b9f06fc5`). The resolver derives its ID sets from these definitions. Counts below are state-`03` observations in the copied saves; the Key Data ID shown is specific to Lombard Street, not the whole category.
+
+| Raw hex value | Matched catalog type | `current.save` count | `vaz/2.save` count |
+| --- | --- | ---: | ---: |
+| `16568e4603000080` | Research points | 6 | 8 |
+| `56c88b4603000080` | Key Data: Lombard Street | 0 | 1 |
+| `68d1943203000080` | Small money bags | 2 | 15 |
+| `69d1943203000080` | Clothing | 3 | 9 |
+| `6ad1943203000080` | Large money bags | 2 | 12 |
+| `6bd1943203000080` | Paint unlocks | 1 | 6 |
+
+Inspect the raw save fields with `node tools/inspect-save.mjs saves/vaz/2.save --branch DiscoveredIcons`. Rebuild the game dictionary with `node tools/build-discovery-definitions.mjs /scratch/common /scratch/patch /scratch/patch2 > /tmp/discovery-definitions.json`, where the inputs are extracted archive directories. The builder expands shared node references and rejects conflicting definitions instead of guessing archive precedence.
+
 | Save record | Meaning used here |
 | --- | --- |
 | `DiscoveredIcons` / hash `47236df3` | Children carry `EntityId` (`b78bec5b`), three-float position (`b894a04c`), discovery state (`39770f29`), and group ID (`c766e17e`). Acquired Research and Key Data use state `04` with group `c656177302000080`; revealed but unacquired research points in the current save use state `03` with group `16568e4603000080`. An icon ID alone is not collection proof. |

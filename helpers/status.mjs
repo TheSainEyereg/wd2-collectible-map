@@ -1,10 +1,26 @@
+import { readFileSync } from "node:fs";
 import { childrenOf, field, parseSave, position, uint } from "./save.mjs";
 import { gameToMap } from "./coordinates.mjs";
 import { readProgression } from "./progression.mjs";
 
-const researchGroup = "c656177302000080";
-const pendingResearchGroup = "16568e4603000080";
-const pickupGroup = "50eaea2803000080";
+const discoveryDefinitions = JSON.parse(readFileSync(new URL("../data/discovery-definitions.json", import.meta.url), "utf8"));
+
+const elementsByName = new Map(Object.entries(discoveryDefinitions.elements).map(([id, name]) =>
+	[name, id]));
+
+const researchGroup = elementsByName.get("Collectibles.DiscoveryStates.Completed_Primary");
+const pickupGroup = elementsByName.get("Collectibles.DiscoveryStates.Completed_Secondary");
+
+const pendingResearchGroups = new Set(discoveryDefinitions.settings.filter((setting) =>
+	setting.acquiredElementId === researchGroup && setting.revealedElementId).map((setting) =>
+	setting.revealedElementId));
+
+const pendingPickupGroups = new Set(discoveryDefinitions.settings.filter((setting) =>
+	setting.acquiredElementId === pickupGroup && setting.revealedElementId).map((setting) =>
+	setting.revealedElementId));
+
+const pendingGroups = new Set([...pendingResearchGroups, ...pendingPickupGroups]);
+const collectibleGroups = new Set([researchGroup, pickupGroup, ...pendingGroups]);
 
 export const readSaveStatus = (savePath, catalog) => {
 	const nodes = parseSave(savePath);
@@ -17,6 +33,10 @@ export const readSaveStatus = (savePath, catalog) => {
 		node.hash === "7f9499bb");
 
 	const discoveryRecords = discovery ? childrenOf(nodes, discovery.index) : [];
+
+	const discoveredIds = new Set(discoveryRecords.filter((node) =>
+		field(node, "39770f29") === "03" && pendingGroups.has(field(node, "c766e17e"))).map((node) =>
+		field(node, "b78bec5b")));
 
 	const acquiredResearchIds = new Set(discoveryRecords.filter((node) =>
 		field(node, "c766e17e") === researchGroup && field(node, "39770f29") === "04").map((node) =>
@@ -49,6 +69,7 @@ export const readSaveStatus = (savePath, catalog) => {
 			...item,
 			...(unknown ? { internalName: item.source?.worldName ?? item.name ?? item.id } : {}),
 			collected,
+			discovered: collected === false && discoveredIds.has(item.id),
 			status: collected === null ? "unresolved" : collected ? "collected" : "missing"
 		};
 	});
@@ -59,20 +80,22 @@ export const readSaveStatus = (savePath, catalog) => {
 	const unknownSaveIcons = discoveryRecords.filter((node) => {
 		const id = field(node, "b78bec5b");
 
-		return !knownIds.has(id) && [researchGroup, pendingResearchGroup, pickupGroup].includes(field(node, "c766e17e"));
+		return !knownIds.has(id) && collectibleGroups.has(field(node, "c766e17e"));
 	}).map((node) => {
 		const id = field(node, "b78bec5b");
 		const group = field(node, "c766e17e");
-		const collected = group === pickupGroup ? pickupIds.has(id) : acquiredResearchIds.has(id);
+		const research = group === researchGroup || pendingResearchGroups.has(group);
+		const collected = research ? acquiredResearchIds.has(id) : pickupIds.has(id);
 
 		return {
 			id,
 			kind: "unknownSaveIcon",
 			name: "Uncataloged save icon",
 			internalName: id,
-			signal: [researchGroup, pendingResearchGroup].includes(group) ? "discovery" : "pickup",
+			signal: research ? "discovery" : "pickup",
 			mapPosition: gameToMap(position(field(node, "b894a04c"))),
 			collected,
+			discovered: !collected && discoveredIds.has(id),
 			status: collected ? "collected" : "missing",
 			source: { type: "targetSave" }
 		};

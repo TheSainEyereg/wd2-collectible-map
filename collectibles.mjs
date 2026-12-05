@@ -6,15 +6,15 @@ import { eventsTable, filterItems, statisticsTable, summarize } from "./helpers/
 import { renderMap } from "./helpers/render.mjs";
 import { readSaveStatus } from "./helpers/status.mjs";
 
-const usage = "Usage: node collectibles.mjs [--mode map|stats] [--save FILE] [--show missing|all|collected] [--collected hide|faded] [--events] [--icon-size 8..128] [--catalog JSON] [--map IMAGE] [--out FILE]\n--save FILE is required unless --mode map --show all";
+const usage = "Usage: node collectibles.mjs [--mode map|stats] [--save FILE] [--show missing|all|collected] [--collected hide|faded] [--discovered hide|faded] [--events] [--icon-size 8..128] [--catalog JSON] [--map IMAGE] [--out FILE]\n--save FILE is required unless --mode map --show all";
 
 if (process.argv.includes("--help")) {
 	console.log(usage);
 	process.exit(0);
 }
 
-const options = { mode: "map", save: null, show: null, collected: "hide", events: false, iconSize: 44, catalog: "data/collectibles.json", map: "assets/map-clean.jpg", out: null };
-const flags = { "--mode": "mode", "--save": "save", "--show": "show", "--collected": "collected", "--icon-size": "iconSize", "--catalog": "catalog", "--map": "map", "--out": "out" };
+const options = { mode: "map", save: null, show: null, collected: "hide", discovered: null, events: false, iconSize: 44, catalog: "data/collectibles.json", map: "assets/map-clean.jpg", out: null };
+const flags = { "--mode": "mode", "--save": "save", "--show": "show", "--collected": "collected", "--discovered": "discovered", "--icon-size": "iconSize", "--catalog": "catalog", "--map": "map", "--out": "out" };
 
 for (let index = 2; index < process.argv.length; index++) {
 	if (process.argv[index] === "--events") {
@@ -45,6 +45,12 @@ if (!["hide", "faded"].includes(options.collected))
 if (options.collected !== "hide" && (options.mode !== "map" || options.show !== "missing"))
 	throw new Error("--collected faded applies only to --mode map --show missing");
 
+if (options.discovered !== null && !["hide", "faded"].includes(options.discovered))
+	throw new Error("Discovered must be hide or faded");
+
+if (options.discovered !== null && (options.mode !== "map" || options.show !== "missing"))
+	throw new Error("--discovered applies only to --mode map --show missing");
+
 if (!Number.isInteger(options.iconSize) || options.iconSize < 8 || options.iconSize > 128)
 	throw new Error("Icon size must be an integer from 8 to 128 pixels");
 
@@ -56,12 +62,17 @@ if (!catalogOnlyMap && !options.save)
 
 const analysis = catalogOnlyMap ? null : readSaveStatus(options.save, catalog);
 
-const selected = catalogOnlyMap
+const candidates = catalogOnlyMap
 	? catalog.items.map((item) =>
 		({ ...item, collected: null, status: "unassessed" }))
 	: options.mode === "map" && options.show === "missing" && options.collected === "faded"
 		? analysis.items
 		: filterItems(analysis.items, options.show);
+
+const selected = options.discovered === "hide"
+	? candidates.filter((item) =>
+		!item.discovered)
+	: candidates;
 
 const writeOutput = (path, content) => {
 	mkdirSync(dirname(resolve(path)), { recursive: true });
@@ -80,12 +91,14 @@ if (options.mode === "stats") {
 	if (options.out)
 		writeOutput(options.out, table);
 } else {
-	const output = options.out ?? (options.events && options.collected === "faded"
+	const defaultOutput = options.events && options.collected === "faded"
 		? "output/missing-with-collected-and-events.svg"
-		: options.events ? `output/${options.show}-with-events.svg` : options.collected === "faded" ? "output/missing-with-collected.svg" : `output/${options.show}-collectibles.svg`);
+		: options.events ? `output/${options.show}-with-events.svg` : options.collected === "faded" ? "output/missing-with-collected.svg" : `output/${options.show}-collectibles.svg`;
+
+	const output = options.out ?? (options.discovered ? defaultOutput.replace(/\.svg$/, `-discovered-${options.discovered}.svg`) : defaultOutput);
 
 	const fadeCollected = options.collected === "faded";
 
-	writeOutput(output, renderMap([...selected, ...events], options.map, options.iconSize, fadeCollected));
-	console.log(JSON.stringify({ output: resolve(output), items: selected.length, events: events.length, show: options.show, collected: options.collected, iconSize: options.iconSize, warnings: analysis?.warnings.length ?? 0 }));
+	writeOutput(output, renderMap([...selected, ...events], options.map, options.iconSize, fadeCollected, options.discovered === "faded"));
+	console.log(JSON.stringify({ output: resolve(output), items: selected.length, events: events.length, show: options.show, collected: options.collected, discovered: options.discovered, iconSize: options.iconSize, warnings: analysis?.warnings.length ?? 0 }));
 }

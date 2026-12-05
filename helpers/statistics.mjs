@@ -19,10 +19,11 @@ export const summarize = (items) => {
 	const groups = new Map();
 
 	for (const item of items) {
-		const counts = groups.get(item.kind) ?? { kind: item.kind, total: 0, collected: 0, missing: 0, unresolved: 0 };
+		const counts = groups.get(item.kind) ?? { kind: item.kind, total: 0, collected: 0, discovered: 0, missing: 0, unresolved: 0 };
+		const status = item.status === "missing" && item.discovered ? "discovered" : item.status;
 
 		counts.total++;
-		counts[item.status]++;
+		counts[status]++;
 		groups.set(item.kind, counts);
 	}
 
@@ -61,24 +62,24 @@ export const statisticsTable = (summary, items = [], progression = null) => {
 	const unknownKinds = new Set(["unknownPickup", "unknownSaveIcon", "unknownWorldObject", "unresolvedSongSource"]);
 
 	const rows = summary.flatMap((group) => {
-		const groupRow = [title(group.kind), group.total, group.collected, group.missing, group.unresolved];
+		const groupRow = [title(group.kind), group.total, group.collected, group.discovered, group.missing, group.unresolved];
 
 		if (!unknownKinds.has(group.kind))
 			return [groupRow];
 
 		const details = items.filter((item) =>
 			item.kind === group.kind).map((item) =>
-			[`  ${item.internalName ?? item.source?.worldName ?? item.name ?? item.id}`, 1, Number(item.status === "collected"), Number(item.status === "missing"), Number(item.status === "unresolved")]);
+			[`  ${item.internalName ?? item.source?.worldName ?? item.name ?? item.id}`, 1, Number(item.status === "collected"), Number(item.status === "missing" && item.discovered), Number(item.status === "missing" && !item.discovered), Number(item.status === "unresolved")]);
 
 		return [groupRow, ...details];
 	});
 
 	const total = summary.reduce((result, group) =>
-		({ total: result.total + group.total, collected: result.collected + group.collected, missing: result.missing + group.missing, unresolved: result.unresolved + group.unresolved }), { total: 0, collected: 0, missing: 0, unresolved: 0 });
+		({ total: result.total + group.total, collected: result.collected + group.collected, discovered: result.discovered + group.discovered, missing: result.missing + group.missing, unresolved: result.unresolved + group.unresolved }), { total: 0, collected: 0, discovered: 0, missing: 0, unresolved: 0 });
 
-	rows.push(["Total", total.total, total.collected, total.missing, total.unresolved]);
+	rows.push(["Total", total.total, total.collected, total.discovered, total.missing, total.unresolved]);
 
-	const headers = ["Collectible", "Total", "Collected", "Missing", "Unresolved"];
+	const headers = ["Collectible", "Total", "Collected", "Discovered", "Missing", "Unresolved"];
 
 	const widths = headers.map((header, index) =>
 		Math.max(header.length, ...rows.map((row) =>
