@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "d6062cd701000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Dance Fail",
+      "internalName": "WorldStories.L15_StoryIcon_0",
+      "eventCode": "IOP01",
+      "mapPosition": [
+        1028.1016886416862,
+        3657.860377291294
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop01_activation.wlu",
+        "offset": 216
+      },
+      "missionId": "246d6ea5",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP01",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "63249c3902000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Garage Suicide",
+      "internalName": "WorldStories.IOP05_StoryIcon_0",
+      "eventCode": "IOP05",
+      "mapPosition": [
+        4178.070616935422,
+        3489.0635608900234
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop05_activation.wlu",
+        "offset": 216
+      },
+      "missionId": "3da903a2",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP05",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "9136d02303000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Exercise Fail",
+      "internalName": "WorldStories.L21_StoryIcon_0",
+      "eventCode": "IOP08",
+      "mapPosition": [
+        2234.899850777036,
+        3140.35445498631
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop08_activation.wlu",
+        "offset": 216
+      },
+      "missionId": "80d5b2dc",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP08",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "af0f03fe02000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack A",
+      "internalName": "L07M010_TA_WorldStories.L07_StoryIcon",
+      "eventCode": "IOP09A",
+      "mapPosition": [
+        2163.3194489964817,
+        2650.389987916026
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09a_activation.wlu",
+        "offset": 213
+      },
+      "missionId": "3f9ea627",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09A",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "431003fe02000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack B",
+      "internalName": "L07M010_TB_WorldStories.L07_StoryIcon",
+      "eventCode": "IOP09B",
+      "mapPosition": [
+        2472.88186236873,
+        5397.805828152113
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09b_activation.wlu",
+        "offset": 217
+      },
+      "missionId": "85cfafbe",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09B",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "7d1003fe02000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack C",
+      "internalName": "L07M010_TC_WorldStories.L07_StoryIcon",
+      "eventCode": "IOP09C",
+      "mapPosition": [
+        1623.8724640042087,
+        748.9915257509288
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09c_activation.wlu",
+        "offset": 217
+      },
+      "missionId": "13ffa8c9",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09C",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "6f9860c503000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack D",
+      "internalName": "L07M010_TC_WorldStories.L07_StoryIcon_IOP09D",
+      "eventCode": "IOP09D",
+      "mapPosition": [
+        2206.914730073757,
+        4382.833692720664
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09d_activation.wlu",
+        "offset": 217
+      },
+      "missionId": "b06acc57",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09D",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "759860c503000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack E",
+      "internalName": "L07M010_TC_WorldStories.L07_StoryIcon_IOP09E",
+      "eventCode": "IOP09E",
+      "mapPosition": [
+        2200.9389964384195,
+        4985.34900665809
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09e_activation.wlu",
+        "offset": 217
+      },
+      "missionId": "265acb20",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09E",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "7b9860c503000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack F",
+      "internalName": "L07M010_TC_WorldStories.L07_StoryIcon_IOP09F",
+      "eventCode": "IOP09F",
+      "mapPosition": [
+        2305.051184725327,
+        5288.181245192463
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09f_activation.wlu",
+        "offset": 217
+      },
+      "missionId": "9c0bc2b9",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09F",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "819860c503000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "ATM Hack G",
+      "internalName": "L07M010_TC_WorldStories.L07_StoryIcon_IOP09G",
+      "eventCode": "IOP09G",
+      "mapPosition": [
+        3951.456183095268,
+        2558.110702787343
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop09g_activation.wlu",
+        "offset": 217
+      },
+      "missionId": "0a3bc5ce",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP09G",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "4e74670403000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Swat the Swatter",
+      "internalName": "L222M010_T1_WorldStories.L22_StoryIcon",
+      "eventCode": "IOP12",
+      "mapPosition": [
+        1770.7663971363395,
+        2706.118456886891
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop12_activation.wlu",
+        "offset": 216
+      },
+      "missionId": "df0d7c25",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP12",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "efd6ca9b01000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Child's Play",
+      "internalName": "WorldStories.L18_StoryIcon_1",
+      "eventCode": "IOP20",
+      "mapPosition": [
+        1314.490624019843,
+        945.1194652829295
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_iop20_activation.wlu",
+        "offset": 216
+      },
+      "missionId": "303f5fe0",
+      "missionName": "San_Francisco_IOP.San_Francisco_IOP.IOP20",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "74680bca04000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "WorldStories.L03_StoryIcon_0",
+      "internalName": "WorldStories.L03_StoryIcon_0",
+      "eventCode": "wlu_data_l03m010_activation_iop",
+      "mapPosition": [
+        2204.870634921558,
+        3628.621865479286
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_l03m010_activation_iop.wlu",
+        "offset": 222
+      },
+      "missionId": "a0798a4e",
+      "missionName": "San_Francisco_L03.San_Francisco_L03.L03M010",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "5f3e1f3203000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Whistleblower",
+      "internalName": "L12M020_WorldStories.L04_StoryIcon_OFFICE",
+      "eventCode": "wlu_data_l04m020_iop_activation",
+      "mapPosition": [
+        3705.107321806785,
+        2548.1604425821297
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_l04m020_iop_activation.wlu",
+        "offset": 222
+      },
+      "missionId": "1da19920",
+      "missionName": "San_Francisco_L04.San_Francisco_L04.L04M020_IOP",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "d5608fb903000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Zodiac Killer",
+      "internalName": "WorldStories.L12_StoryIcon_0",
+      "eventCode": "wlu_data_l13m030_iop_activation",
+      "mapPosition": [
+        1944.0248097389904,
+        1446.7499749568908
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_l13m030_iop_activation.wlu",
+        "offset": 222
+      },
+      "missionId": "ee1b6f7f",
+      "missionName": "San_Francisco_L13.San_Francisco_L13.L13M030_Main",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "0444a92e03000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "L17M030_WorldStories.L17_StoryIcon_1",
+      "internalName": "L17M030_WorldStories.L17_StoryIcon_1",
+      "eventCode": "wlu_data_l17m030_activation_iop",
+      "mapPosition": [
+        1012.8483413257775,
+        4137.658515014656
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_l17m030_activation_iop.wlu",
+        "offset": 222
+      },
+      "missionId": "2dc2ba90",
+      "missionName": "San_Francisco_L17.San_Francisco_L17.L17M030",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "f5bd341503000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "Shadow",
+      "internalName": "L26M030_WorldStories.L26_StoryIcon_0",
+      "eventCode": "wlu_data_l26m030_iop_activation",
+      "mapPosition": [
+        403.461948383765,
+        4253.303803096606
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_l26m030_iop_activation.wlu",
+        "offset": 222
+      },
+      "missionId": "152a50bb",
+      "missionName": "San_Francisco_L26.San_Francisco_L26.L26M030",
+      "missionLink": "anchorId"
+    },
+    {
+      "id": "187b0bca04000080",
+      "kind": "localEvent",
+      "status": "unassessed",
+      "name": "High Price to Pay",
+      "internalName": "WorldStories.L36_StoryIcon_0",
+      "eventCode": "wlu_data_l36m020_activation_iop",
+      "mapPosition": [
+        1409.6767815055496,
+        4976.557178094674
+      ],
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_l36m020_activation_iop.wlu",
+        "offset": 222
+      },
+      "missionId": "d25e6087",
+      "missionName": "San_Francisco_L36.San_Francisco_L36.L36M020",
+      "missionLink": "activationName"
+    }
+  ]
+}

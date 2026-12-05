@@ -1,0 +1,90 @@
+# Watch Dogs 2 collectible map
+
+A small Node.js ESM utility that draws Watch Dogs 2 collectible locations on a clean SVG map and prints a progress table from a copied PC save. Its catalog is built from game-world data; the selected save supplies collection state. The application never writes to a save.
+
+> [!WARNING]
+> Game-file research for this project was conducted with LLM assistance and may contain errors.
+
+## Find and copy a save
+
+The following examples are for the Steam release. Replace `<UbisoftAccountId>` and `<save-number>` with the values on your system; numbered files may include `1.save`, `2.save`, and others.
+
+### Linux (Steam with Proton)
+
+```text
+~/.local/share/Steam/steamapps/compatdata/447040/pfx/drive_c/Program Files (x86)/Ubisoft/Ubisoft Game Launcher/savegames/<UbisoftAccountId>/3619/<save-number>.save
+```
+
+The `compatdata` [location may differ](https://github.com/ValveSoftware/Proton/wiki/Proton-FAQ#how-does-proton-manage-wine-prefixes) if the game is installed on another drive.
+
+### Windows (Steam)
+
+```text
+C:\Program Files (x86)\Ubisoft\Ubisoft Game Launcher\savegames\<UbisoftAccountId>\3619\<save-number>.save
+```
+
+For a standalone Ubisoft Connect installation, the game directory is usually `2688` instead of `3619`; on Linux, find it under the prefix where Ubisoft Connect is installed. Other editions and launcher setups can use different directories. See [PCGamingWiki's save locations](https://www.pcgamingwiki.com/wiki/Watch_Dogs_2#Save_game_data_location) for other installations.
+
+You can copy the active `.save` file into this project's `saves/` directory, for example as `saves/my-copy.save`, and pass that path with `--save`.
+
+## Run
+
+Node.js 18 or newer is required for the CLI. There is one application entry point and no runtime dependencies. Run from the project directory:
+
+```sh
+node collectibles.mjs --mode map --save saves/my-copy.save
+node collectibles.mjs --mode stats --save saves/my-copy.save
+node collectibles.mjs --mode map --show all --out output/all.svg
+node collectibles.mjs --mode map --show all --events --out output/all-with-events.svg
+node collectibles.mjs --mode map --events --collected faded --save saves/my-copy.save
+```
+
+The default map shows missing items and provisional unresolved objects. Collected items are hidden unless `--collected faded` is used. Save-based maps and statistics require `--save FILE`; `--show all` draws the full catalog without opening a save. `--events` adds positioned local-story markers and their names.
+
+| Option | Meaning |
+| --- | --- |
+| `--mode map\|stats` | Generate an SVG or print a statistics table |
+| `--show missing\|all\|collected` | Choose collectible records for the map |
+| `--collected hide\|faded` | Hide collected markers or show them faded on a missing-items map |
+| `--events` | Overlay positioned local-story and invasion-of-privacy anchors |
+| `--icon-size PIXELS` | Set marker size from 8 to 128; default 44 |
+| `--save FILE` | Read a copied save; required except for `--mode map --show all` |
+| `--catalog JSON` | Use another local catalog; default `data/collectibles.json` |
+| `--map IMAGE` | Use a replacement background calibrated to the catalog coordinates; the supplied map is 4608 × 6016 |
+| `--out FILE` | Choose the SVG path or save the statistics table |
+
+## What is mapped
+
+The catalog contains research points, Key Data, weapon and equipment paint pickups, clothing, small and large money bags, unique vehicles, gnomes, special outfits, and unknown game-world objects. Unresolved objects appear provisionally with internal names. Paper and sport money bags use different symbols. Exact cash payouts are omitted because the per-location reward path has not been decoded. The catalog combines positioned game-world objects with documented map links where direct coordinates were unavailable; game builds and DLC may differ.
+
+The background and standard icon art were assembled from [Guides4Gamers](https://guides4gamers.com/watch-dogs-2/maps/world-map-san-francisco-bay/). Native game map and icon resource paths have been located but are not used in the SVG. See [map assets](docs/map-assets.md) for the exact archive paths and limitations.
+
+## Inspect or rebuild data
+
+```sh
+node tools/inspect-save.mjs saves/my-copy.save
+node tools/inspect-save.mjs saves/my-copy.save --branch PlayerProgression
+node tools/inspect-save.mjs saves/my-copy.save --tree > full-save-tree.json
+node tools/extract-world-entities.mjs /path/to/extracted/wlu
+node tools/build-catalog-overrides.mjs /path/to/complete.save /path/to/extracted/wlu /path/to/items.lib
+node tools/build-catalog.mjs /path/to/extracted/wlu
+```
+
+The inspector prints named save fields and raw bytes; [save-format.md](docs/save-format.md) explains the binary layout and [save-contents.md](docs/save-contents.md) lists every top-level subsystem in the inspected copy. To rebuild the optional event layer, scan all WLU names with `--all`, extract `missionlist.lib` from `patch2.fat`, and run `tools/build-local-events.mjs` as described in [local-events.md](docs/local-events.md). To rebuild the external background and icons, run `node tools/prepare-map.mjs`; that tool needs ImageMagick and network access. Archive extraction requires a separate reader such as [disrupt-bigfile](https://github.com/hashadex/disrupt-bigfile).
+
+For code style checks, install the development dependencies with `pnpm install` and run `pnpm lint`.
+
+## Layout
+
+| Path | Purpose |
+| --- | --- |
+| `collectibles.mjs` | Single application CLI entry point |
+| `helpers/` | Save parsing, progression, status, coordinates, SVG, and table logic |
+| `tools/` | Separate extraction, inspection, map-preparation, and research utilities |
+| `data/` | Game-derived catalog, local event anchors, source records, and recovered save names |
+| `assets/` | Clean background and standard marker art |
+| `docs/` | Technical evidence and decoding notes |
+| `saves/` | Copied saves (in .gitignore) |
+| `output/` | Generated SVGs and optional tables (in .gitignore) |
+
+Technical notes: [game archives](docs/game-archives.md), [collectibles and coordinates](docs/collectibles.md), [local events](docs/local-events.md), [save format](docs/save-format.md), [save contents](docs/save-contents.md), [money rewards](docs/rewards.md), and [map assets](docs/map-assets.md).

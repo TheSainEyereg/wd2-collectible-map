@@ -1,0 +1,17 @@
+[
+  { "id": "56fb7db602000080", "kind": "research", "poiKey": "153", "worldFile": "wlu_data_near2833.wlu" },
+  { "id": "0636181403000080", "kind": "research", "poiKey": "161", "worldFile": "wlu_data_near2884.wlu" },
+  { "id": "0f0ea20e03000080", "kind": "research", "poiKey": "169", "worldFile": "wlu_data_near2417.wlu" },
+  { "id": "cf279b0904000080", "kind": "research", "poiKey": "172", "worldFile": "wlu_data_near1156.wlu" },
+  { "id": "196687ad02000080", "kind": "research", "poiKey": "180", "worldFile": "wlu_data_near1204.wlu" },
+  { "id": "8bf1997105000080", "kind": "research", "poiKey": "190", "worldFile": "wlu_data_near1723.wlu" },
+  { "id": "7fad022c80a01ac2", "kind": "research", "poiKey": "204", "worldFile": "wlu_data_near1592.wlu" },
+  { "id": "63ce8fb902000080", "kind": "research", "poiKey": "217", "worldFile": "wlu_data_near2260.wlu" },
+  { "id": "04045cae03000080", "kind": "vehicle", "poiKey": "53", "worldFile": "wlu_data_near1060.wlu", "tagId": "8a11564c04000080" },
+  { "id": "4f203a1f03000080", "kind": "vehicle", "poiKey": "54", "worldFile": "wlu_data_near616.wlu", "tagId": "8511564c04000080" },
+  { "id": "72437d5c03000080", "kind": "vehicle", "poiKey": "55", "worldFile": "wlu_data_near2014.wlu", "tagId": "8b11564c04000080" },
+  { "id": "b1b6d02703000080", "kind": "vehicle", "poiKey": "59", "worldFile": "wlu_data_near2882.wlu", "tagId": "8611564c04000080" },
+  { "id": "f8da466a04000080", "kind": "vehicle", "poiKey": "61", "worldFile": "wlu_data_near2735.wlu", "tagId": "8711564c04000080" },
+  { "id": "11264d9d03000080", "kind": "vehicle", "poiKey": "62", "worldFile": "wlu_data_near1260.wlu", "tagId": "8811564c04000080" },
+  { "id": "22264d9d03000080", "kind": "vehicle", "poiKey": "64", "worldFile": "wlu_data_near1460.wlu", "tagId": "8911564c04000080" }
+]

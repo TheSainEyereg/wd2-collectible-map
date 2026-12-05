@@ -1,0 +1,5252 @@
+[
+  {
+    "id": "00168e6e04000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_108",
+    "gamePosition": [
+      985.2320556640625,
+      -2844.89013671875,
+      28.242502212524414
+    ],
+    "mapPosition": [
+      1422.5955092564818,
+      883.1116486038713
+    ],
+    "sourceFile": "wlu_data_near501.wlu",
+    "sourceOffset": 38682
+  },
+  {
+    "id": "006c966c03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_84",
+    "gamePosition": [
+      341.3399963378906,
+      -687.5809936523438,
+      28.325899124145508
+    ],
+    "mapPosition": [
+      1905.104340439692,
+      2497.797420512317
+    ],
+    "sourceFile": "wlu_data_near1380.wlu",
+    "sourceOffset": 9173
+  },
+  {
+    "id": "00dfd57204000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_86",
+    "gamePosition": [
+      1328.0999755859375,
+      640.8469848632812,
+      29.446800231933594
+    ],
+    "mapPosition": [
+      1166.860757856981,
+      3492.06280268146
+    ],
+    "sourceFile": "wlu_data_near1960.wlu",
+    "sourceOffset": 3729
+  },
+  {
+    "id": "0110700e03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_14",
+    "gamePosition": [
+      1452.3800048828125,
+      -121.86199951171875,
+      43.7213020324707
+    ],
+    "mapPosition": [
+      1073.6404089474552,
+      2921.198321936634
+    ],
+    "sourceFile": "wlu_data_near1649.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "013f7db702000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_33",
+    "gamePosition": [
+      1205.18994140625,
+      814.0570068359375,
+      64.53260040283203
+    ],
+    "mapPosition": [
+      1258.9033174056644,
+      3621.707012294974
+    ],
+    "sourceFile": "wlu_data_near2011.wlu",
+    "sourceOffset": 16034
+  },
+  {
+    "id": "037611ce05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_83",
+    "gamePosition": [
+      143.39599609375,
+      643.6380004882812,
+      25.742202758789062
+    ],
+    "mapPosition": [
+      2053.608879877979,
+      3494.173999362137
+    ],
+    "sourceFile": "wlu_data_near1951.wlu",
+    "sourceOffset": 18043
+  },
+  {
+    "id": "03a7079f04000080",
+    "name": "Collectibles.Shazam_Speakers_World.Hillside_Blaster_2",
+    "gamePosition": [
+      -2835.820068359375,
+      147.52200317382812,
+      27.208900451660156
+    ],
+    "mapPosition": [
+      4283.415014379721,
+      3122.903642722479
+    ],
+    "sourceFile": "wlu_data_near1719.wlu",
+    "sourceOffset": 33600
+  },
+  {
+    "id": "0458306605000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_77",
+    "gamePosition": [
+      -2499.510009765625,
+      -72.6648941040039,
+      36.122596740722656
+    ],
+    "mapPosition": [
+      4031.6310311826383,
+      2958.094812496108
+    ],
+    "sourceFile": "wlu_data_near1618.wlu",
+    "sourceOffset": 33339
+  },
+  {
+    "id": "057611ce05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_84",
+    "gamePosition": [
+      172.24398803710938,
+      630.8599853515625,
+      25.593799591064453
+    ],
+    "mapPosition": [
+      2032.0129414220307,
+      3484.6095417148376
+    ],
+    "sourceFile": "wlu_data_near1899.wlu",
+    "sourceOffset": 11269
+  },
+  {
+    "id": "05c99d7704000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_12",
+    "gamePosition": [
+      -2701.929931640625,
+      -872.4710083007812,
+      38.89400100708008
+    ],
+    "mapPosition": [
+      4182.93503533335,
+      2359.4704976458725
+    ],
+    "sourceFile": "wlu_data_near1304.wlu",
+    "sourceOffset": 1123
+  },
+  {
+    "id": "0625e3b402000080",
+    "name": "SVPA_R_07_SprayCanSet_VeryEasy",
+    "gamePosition": [
+      363.04901123046875,
+      2823.110107421875,
+      21.96139907836914
+    ],
+    "mapPosition": [
+      1889.7625222609543,
+      5125.4318153280165
+    ],
+    "sourceFile": "wlu_data_near2836.wlu",
+    "sourceOffset": 6418
+  },
+  {
+    "id": "0646c7d305000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_65",
+    "gamePosition": [
+      -1687.35009765625,
+      -2272.16015625,
+      17.469600677490234
+    ],
+    "mapPosition": [
+      3423.1633105560913,
+      1311.8309869768384
+    ],
+    "sourceFile": "wlu_data_near740.wlu",
+    "sourceOffset": 9737
+  },
+  {
+    "id": "073f7db702000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_32",
+    "gamePosition": [
+      1432.1500244140625,
+      77.41930389404297,
+      38.106300354003906
+    ],
+    "mapPosition": [
+      1088.8339920157246,
+      3070.3540878152817
+    ],
+    "sourceFile": "wlu_data_near1701.wlu",
+    "sourceOffset": 13979
+  },
+  {
+    "id": "07c99d7704000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_110",
+    "gamePosition": [
+      -2292.030029296875,
+      26.453998565673828,
+      30.14820098876953
+    ],
+    "mapPosition": [
+      3876.358500279765,
+      3032.278096044182
+    ],
+    "sourceFile": "wlu_data_near1672.wlu",
+    "sourceOffset": 28615
+  },
+  {
+    "id": "07f8a11303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_0",
+    "gamePosition": [
+      -2740.630126953125,
+      -203.9929962158203,
+      42.873497009277344
+    ],
+    "mapPosition": [
+      4212.074779985546,
+      2859.8046443805188
+    ],
+    "sourceFile": "wlu_data_near1564.wlu",
+    "sourceOffset": 5936
+  },
+  {
+    "id": "08a47eb602000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_75",
+    "gamePosition": [
+      -11.321301460266113,
+      3217.6201171875,
+      18.859798431396484
+    ],
+    "mapPosition": [
+      2170.0795449611524,
+      5420.716375113957
+    ],
+    "sourceFile": "wlu_data_near2989.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "08e6897204000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_38",
+    "gamePosition": [
+      -239.67601013183594,
+      -198.16400146484375,
+      16.044099807739258
+    ],
+    "mapPosition": [
+      2340.1195776399204,
+      2864.1205554264934
+    ],
+    "sourceFile": "wlu_data_near1584.wlu",
+    "sourceOffset": 2311
+  },
+  {
+    "id": "0964a82f05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_73",
+    "gamePosition": [
+      2377.650146484375,
+      1852.4600830078125,
+      28.66819953918457
+    ],
+    "mapPosition": [
+      381.5887137771037,
+      4398.894978763289
+    ],
+    "sourceFile": "wlu_data_near2436.wlu",
+    "sourceOffset": 2015
+  },
+  {
+    "id": "09c99d7704000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_137",
+    "gamePosition": [
+      -2446.860107421875,
+      1122.2099609375,
+      21.851797103881836
+    ],
+    "mapPosition": [
+      3992.53154354329,
+      3852.4176670711004
+    ],
+    "sourceFile": "wlu_data_near2086.wlu",
+    "sourceOffset": 13783
+  },
+  {
+    "id": "0ae6897204000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_39",
+    "gamePosition": [
+      765.1959838867188,
+      -99.41120147705078,
+      33.366302490234375
+    ],
+    "mapPosition": [
+      1588.0014045468515,
+      2938.014878616827
+    ],
+    "sourceFile": "wlu_data_near1643.wlu",
+    "sourceOffset": 807
+  },
+  {
+    "id": "0bc99d7704000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_13",
+    "gamePosition": [
+      -2371.330078125,
+      344.0899963378906,
+      16.324499130249023
+    ],
+    "mapPosition": [
+      3935.796441594799,
+      3270.019497497312
+    ],
+    "sourceFile": "wlu_data_near1775.wlu",
+    "sourceOffset": 8839
+  },
+  {
+    "id": "0beeb6a006000080",
+    "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M020_Speaker_Medium_0",
+    "gamePosition": [
+      -2808.1201171875,
+      121.51700592041016,
+      27.295000076293945
+    ],
+    "mapPosition": [
+      4262.674962596697,
+      3103.4392531366702
+    ],
+    "sourceFile": "wlu_data_s11m020_main.wlu",
+    "sourceOffset": 41482
+  },
+  {
+    "id": "0c047a6005000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_32",
+    "gamePosition": [
+      2766.22998046875,
+      -2558.219970703125,
+      50.33519744873047
+    ],
+    "mapPosition": [
+      89.59795420382169,
+      1097.6412780376113
+    ],
+    "sourceFile": "wlu_data_near671.wlu",
+    "sourceOffset": 6762
+  },
+  {
+    "id": "0d0f8f9403000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_122",
+    "gamePosition": [
+      -189.51199340820312,
+      724.0479736328125,
+      29.490299224853516
+    ],
+    "mapPosition": [
+      2302.8103000723386,
+      3554.364415794913
+    ],
+    "sourceFile": "wlu_data_near1948.wlu",
+    "sourceOffset": 24309
+  },
+  {
+    "id": "0d64a82f05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_30",
+    "gamePosition": [
+      1339.75,
+      2804.580078125,
+      76.69119262695312
+    ],
+    "mapPosition": [
+      1158.6999517368781,
+      5111.544393981497
+    ],
+    "sourceFile": "wlu_data_near2792.wlu",
+    "sourceOffset": 3472
+  },
+  {
+    "id": "0dc99d7704000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_138",
+    "gamePosition": [
+      -2463.64013671875,
+      -752.738037109375,
+      45.242000579833984
+    ],
+    "mapPosition": [
+      4004.6067776331524,
+      2449.0821513777264
+    ],
+    "sourceFile": "wlu_data_near1358.wlu",
+    "sourceOffset": 3927
+  },
+  {
+    "id": "0e405ac503000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_19",
+    "gamePosition": [
+      300.333984375,
+      492.73602294921875,
+      52.50859832763672
+    ],
+    "mapPosition": [
+      1936.102263382713,
+      3381.2259763832
+    ],
+    "sourceFile": "wlu_data_near1848.wlu",
+    "sourceOffset": 7651
+  },
+  {
+    "id": "0f7bbb6203000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_120",
+    "gamePosition": [
+      -147.12501525878906,
+      -457.2950134277344,
+      13.857800483703613
+    ],
+    "mapPosition": [
+      2270.778462895848,
+      2670.167929475077
+    ],
+    "sourceFile": "wlu_data_near1480.wlu",
+    "sourceOffset": 2134
+  },
+  {
+    "id": "0fc99d7704000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_139",
+    "gamePosition": [
+      -2248.760009765625,
+      -1197.6500244140625,
+      29.82029914855957
+    ],
+    "mapPosition": [
+      3843.65465795259,
+      2116.076388802802
+    ],
+    "sourceFile": "wlu_data_near1152.wlu",
+    "sourceOffset": 13144
+  },
+  {
+    "id": "126cb4d104000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_17",
+    "gamePosition": [
+      2163.860107421875,
+      818.0240478515625,
+      26.144601821899414
+    ],
+    "mapPosition": [
+      541.3425782371684,
+      3624.658233303807
+    ],
+    "sourceFile": "wlu_data_near2018.wlu",
+    "sourceOffset": 22297
+  },
+  {
+    "id": "13264d9d03000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_93",
+    "gamePosition": [
+      -2780.090087890625,
+      50.084102630615234,
+      52.886600494384766
+    ],
+    "mapPosition": [
+      4241.676107779164,
+      3049.973589963767
+    ],
+    "sourceFile": "wlu_data_near1668.wlu",
+    "sourceOffset": 24211
+  },
+  {
+    "id": "13c99d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_43",
+    "gamePosition": [
+      -1699.820068359375,
+      -1699.989990234375,
+      15.55459976196289
+    ],
+    "mapPosition": [
+      3432.6449200757734,
+      1740.081442071028
+    ],
+    "sourceFile": "wlu_data_near948.wlu",
+    "sourceOffset": 24061
+  },
+  {
+    "id": "145eb8aa03000080",
+    "name": "SVSM_R_03_BlackSuitcase_Easy",
+    "gamePosition": [
+      1280.199951171875,
+      2531.840087890625,
+      97.64199829101562
+    ],
+    "mapPosition": [
+      1203.2024981089376,
+      4907.408755337403
+    ],
+    "sourceFile": "wlu_data_near2688.wlu",
+    "sourceOffset": 1778
+  },
+  {
+    "id": "15264d9d03000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_122",
+    "gamePosition": [
+      -2185.590087890625,
+      866.7459716796875,
+      13.634699821472168
+    ],
+    "mapPosition": [
+      3796.9056889912413,
+      3661.206521173244
+    ],
+    "sourceFile": "wlu_data_near1984.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "15c99d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_22",
+    "gamePosition": [
+      -1686.840087890625,
+      -2272.190185546875,
+      17.469600677490234
+    ],
+    "mapPosition": [
+      3422.7815620044144,
+      1311.8085014896649
+    ],
+    "sourceFile": "wlu_data_near740.wlu",
+    "sourceOffset": 484
+  },
+  {
+    "id": "1602557405000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_77",
+    "gamePosition": [
+      1537.9600830078125,
+      1293.0999755859375,
+      157
+    ],
+    "mapPosition": [
+      1009.9496628549674,
+      3980.248403045966
+    ],
+    "sourceFile": "wlu_data_near2222.wlu",
+    "sourceOffset": 32866
+  },
+  {
+    "id": "1725e3b402000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_27",
+    "gamePosition": [
+      -33.19729995727539,
+      2572.81005859375,
+      19.154499053955078
+    ],
+    "mapPosition": [
+      2186.2870178101234,
+      4938.098035396011
+    ],
+    "sourceFile": "wlu_data_near2729.wlu",
+    "sourceOffset": 27897
+  },
+  {
+    "id": "1814356506000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_69",
+    "gamePosition": [
+      964,
+      -148.92999267578125,
+      41.545501708984375
+    ],
+    "mapPosition": [
+      1439.1843927046111,
+      2900.9479927202574
+    ],
+    "sourceFile": "wlu_data_near1593.wlu",
+    "sourceOffset": 38846
+  },
+  {
+    "id": "183c0a9c02000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_88",
+    "gamePosition": [
+      -2757.85009765625,
+      -254.2050018310547,
+      43.85419845581055
+    ],
+    "mapPosition": [
+      4224.950899817535,
+      2822.22296144968
+    ],
+    "sourceFile": "wlu_data_near1564.wlu",
+    "sourceOffset": 3291
+  },
+  {
+    "id": "18e8315105000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_57",
+    "gamePosition": [
+      989.3670043945312,
+      2600.64013671875,
+      68.31090545654297
+    ],
+    "mapPosition": [
+      1420.907873611946,
+      4958.908742985008
+    ],
+    "sourceFile": "wlu_data_l36m020_redzone_progression.wlu",
+    "sourceOffset": 5863
+  },
+  {
+    "id": "1948a60b05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_72",
+    "gamePosition": [
+      -459.83599853515625,
+      3246.929931640625,
+      36.94040298461914
+    ],
+    "mapPosition": [
+      2505.7990350098953,
+      5442.662200652481
+    ],
+    "sourceFile": "wlu_data_near2986.wlu",
+    "sourceOffset": 12709
+  },
+  {
+    "id": "196a50cc02000080",
+    "name": "Collectibles.EncryptedDrive_Hackable.EncryptedDrive_Hackable_UniqueContainer_4",
+    "gamePosition": [
+      262.04901123046875,
+      -1986.72998046875,
+      45.798500061035156
+    ],
+    "mapPosition": [
+      1964.1176502352828,
+      1525.4293674548842
+    ],
+    "sourceFile": "wlu_data_near860.wlu",
+    "sourceOffset": 18489
+  },
+  {
+    "id": "1b46180e03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_72",
+    "gamePosition": [
+      938.1549682617188,
+      -525.968994140625,
+      24.561298370361328
+    ],
+    "mapPosition": [
+      1458.4318787682146,
+      2618.7474025784477
+    ],
+    "sourceFile": "wlu_data_near1437.wlu",
+    "sourceOffset": 12113
+  },
+  {
+    "id": "1ce861d104000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_29",
+    "gamePosition": [
+      680.0089721679688,
+      3388.39013671875,
+      43.573299407958984
+    ],
+    "mapPosition": [
+      1652.665028252019,
+      5548.5190563897595
+    ],
+    "sourceFile": "wlu_data_near3047.wlu",
+    "sourceOffset": 13719
+  },
+  {
+    "id": "1fd880f606000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_34",
+    "gamePosition": [
+      2360.52001953125,
+      1418.5400390625,
+      24.2926025390625
+    ],
+    "mapPosition": [
+      394.29841903325894,
+      4074.12066846422
+    ],
+    "sourceFile": "wlu_data_near2280.wlu",
+    "sourceOffset": 3302
+  },
+  {
+    "id": "20908c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_6",
+    "gamePosition": [
+      997.1920166015625,
+      1033.679931640625,
+      54
+    ],
+    "mapPosition": [
+      1414.6459048093852,
+      3786.0913219634513
+    ],
+    "sourceFile": "wlu_data_near2113.wlu",
+    "sourceOffset": 13288
+  },
+  {
+    "id": "20be551503000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_8",
+    "gamePosition": [
+      -488.5660095214844,
+      586.345947265625,
+      15.688800811767578
+    ],
+    "mapPosition": [
+      2526.6157524005057,
+      3451.3046650243414
+    ],
+    "sourceFile": "wlu_data_near1894.wlu",
+    "sourceOffset": 8631
+  },
+  {
+    "id": "2103873203000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_13",
+    "gamePosition": [
+      -991.2659912109375,
+      -878.6740112304688,
+      59.470703125
+    ],
+    "mapPosition": [
+      2902.5065670094878,
+      2354.795680152757
+    ],
+    "sourceFile": "wlu_data_near1318.wlu",
+    "sourceOffset": 11163
+  },
+  {
+    "id": "21264d9d03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_19",
+    "gamePosition": [
+      -2545.89990234375,
+      -389.9360046386719,
+      15.166600227355957
+    ],
+    "mapPosition": [
+      4066.2717310188395,
+      2720.6288737946843
+    ],
+    "sourceFile": "wlu_data_near1462.wlu",
+    "sourceOffset": 1517
+  },
+  {
+    "id": "23e71ee003000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_17",
+    "gamePosition": [
+      2363.690185546875,
+      1840.5899658203125,
+      29.126201629638672
+    ],
+    "mapPosition": [
+      392.0346352142122,
+      4390.010855057797
+    ],
+    "sourceFile": "wlu_data_near2436.wlu",
+    "sourceOffset": 34735
+  },
+  {
+    "id": "23e7897204000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_133",
+    "gamePosition": [
+      842.72705078125,
+      257.35296630859375,
+      54.58440399169922
+    ],
+    "mapPosition": [
+      1530.061835189206,
+      3205.039465071701
+    ],
+    "sourceFile": "wlu_data_near1800.wlu",
+    "sourceOffset": 8294
+  },
+  {
+    "id": "242260d104000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_26",
+    "gamePosition": [
+      1325,
+      -2657.8701171875,
+      41.53059768676758
+    ],
+    "mapPosition": [
+      1168.3285488043916,
+      1023.0835033590199
+    ],
+    "sourceFile": "wlu_data_near608.wlu",
+    "sourceOffset": 27061
+  },
+  {
+    "id": "2475531307000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_71",
+    "gamePosition": [
+      336.36798095703125,
+      401.73699951171875,
+      34.880401611328125
+    ],
+    "mapPosition": [
+      1909.1074061534548,
+      3313.115576985222
+    ],
+    "sourceFile": "wlu_data_near1848.wlu",
+    "sourceOffset": 21455
+  },
+  {
+    "id": "26da7fbf04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_51",
+    "gamePosition": [
+      1742.239990234375,
+      65.46239471435547,
+      39.364402770996094
+    ],
+    "mapPosition": [
+      856.7294858371039,
+      3061.3989268101564
+    ],
+    "sourceFile": "wlu_data_near1703.wlu",
+    "sourceOffset": 4949
+  },
+  {
+    "id": "26db888203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_96",
+    "gamePosition": [
+      624.9950561523438,
+      -287.17401123046875,
+      52.95450210571289
+    ],
+    "mapPosition": [
+      1692.8928553971853,
+      2797.4833280722587
+    ],
+    "sourceFile": "wlu_data_near1538.wlu",
+    "sourceOffset": 12831
+  },
+  {
+    "id": "27bbdab405000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_79",
+    "gamePosition": [
+      342.45098876953125,
+      1185.6500244140625,
+      20.467599868774414
+    ],
+    "mapPosition": [
+      1904.7568900403057,
+      3899.8481279667917
+    ],
+    "sourceFile": "wlu_data_near2160.wlu",
+    "sourceOffset": 7589
+  },
+  {
+    "id": "28e1e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_S11M030_WeaponTezcas",
+    "gamePosition": [
+      -1645.760009765625,
+      -662.4070434570312,
+      17.190900802612305
+    ],
+    "mapPosition": [
+      3392.4492836326067,
+      2516.676540730533
+    ],
+    "sourceFile": "wlu_data_near1365.wlu",
+    "sourceOffset": 9921
+  },
+  {
+    "id": "2a178e6e04000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_3",
+    "gamePosition": [
+      771.93603515625,
+      -2930.090087890625,
+      26.412200927734375
+    ],
+    "mapPosition": [
+      1582.2249260669914,
+      819.3463360206938
+    ],
+    "sourceFile": "wlu_data_near500.wlu",
+    "sourceOffset": 26080
+  },
+  {
+    "id": "2ab11c3406000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_283",
+    "gamePosition": [
+      -200.69300842285156,
+      70.07379913330078,
+      46.21030044555664
+    ],
+    "mapPosition": [
+      2311.0102412285705,
+      3064.8868414576414
+    ],
+    "sourceFile": "wlu_data_near1688.wlu",
+    "sourceOffset": 2947
+  },
+  {
+    "id": "2ae1e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_61",
+    "gamePosition": [
+      -1775.6500244140625,
+      -582.3920288085938,
+      23.758098602294922
+    ],
+    "mapPosition": [
+      3489.692252145087,
+      2576.5675370700847
+    ],
+    "sourceFile": "wlu_data_near1416.wlu",
+    "sourceOffset": 6403
+  },
+  {
+    "id": "2c178e6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_82",
+    "gamePosition": [
+      894.7080078125,
+      -3011.6201171875,
+      44.805599212646484
+    ],
+    "mapPosition": [
+      1490.3093992432525,
+      758.3215353910423
+    ],
+    "sourceFile": "wlu_data_near448.wlu",
+    "sourceOffset": 27380
+  },
+  {
+    "id": "2ca3e91e03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_6",
+    "gamePosition": [
+      -2361.989990234375,
+      -752.4100341796875,
+      20.190601348876953
+    ],
+    "mapPosition": [
+      3928.522030465328,
+      2449.3257445086565
+    ],
+    "sourceFile": "wlu_data_near1359.wlu",
+    "sourceOffset": 29396
+  },
+  {
+    "id": "2e178e6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_20",
+    "gamePosition": [
+      863.4700317382812,
+      -3235.02001953125,
+      57.287803649902344
+    ],
+    "mapPosition": [
+      1513.6331950883057,
+      591.114770447412
+    ],
+    "sourceFile": "wlu_data_near344.wlu",
+    "sourceOffset": 9119
+  },
+  {
+    "id": "2e4dc13c05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_73",
+    "gamePosition": [
+      2115.68017578125,
+      -1096.56005859375,
+      31.9656982421875
+    ],
+    "mapPosition": [
+      576.9103020358514,
+      2191.6570057119147
+    ],
+    "sourceFile": "wlu_data_near1238.wlu",
+    "sourceOffset": 3422
+  },
+  {
+    "id": "2f2dc55002000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_1",
+    "gamePosition": [
+      462.2020263671875,
+      751.1719970703125,
+      15.781700134277344
+    ],
+    "mapPosition": [
+      1815.0113070436391,
+      3574.6536190502784
+    ],
+    "sourceFile": "wlu_data_near1953.wlu",
+    "sourceOffset": 32485
+  },
+  {
+    "id": "2f41732403000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_81",
+    "gamePosition": [
+      1172.6199951171875,
+      -121.5459976196289,
+      54.34859848022461
+    ],
+    "mapPosition": [
+      1283.0400248239412,
+      2921.4400846766316
+    ],
+    "sourceFile": "wlu_data_near1647.wlu",
+    "sourceOffset": 9247
+  },
+  {
+    "id": "2f85ea1e03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_0",
+    "gamePosition": [
+      -2225.219970703125,
+      338.36199951171875,
+      20.929800033569336
+    ],
+    "mapPosition": [
+      3826.4319809303092,
+      3265.729543790798
+    ],
+    "sourceFile": "wlu_data_near1776.wlu",
+    "sourceOffset": 12488
+  },
+  {
+    "id": "30178e6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_20",
+    "gamePosition": [
+      349.6889953613281,
+      -2953.77001953125,
+      13.628201484680176
+    ],
+    "mapPosition": [
+      1898.2694580162647,
+      801.6306173838543
+    ],
+    "sourceFile": "wlu_data_near444.wlu",
+    "sourceOffset": 8741
+  },
+  {
+    "id": "3057ef0704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_34",
+    "gamePosition": [
+      794.9630126953125,
+      -3072.239990234375,
+      27.67879867553711
+    ],
+    "mapPosition": [
+      1564.952564252337,
+      712.951459454629
+    ],
+    "sourceFile": "wlu_data_near448.wlu",
+    "sourceOffset": 16110
+  },
+  {
+    "id": "309049ff02000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_104",
+    "gamePosition": [
+      -451.32598876953125,
+      970.0340576171875,
+      14.9266996383667
+    ],
+    "mapPosition": [
+      2498.840869411557,
+      3738.4816769793847
+    ],
+    "sourceFile": "wlu_data_near2050.wlu",
+    "sourceOffset": 3283
+  },
+  {
+    "id": "3211a21803000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_94",
+    "gamePosition": [
+      -2097.330078125,
+      36.878299713134766,
+      32.76870346069336
+    ],
+    "mapPosition": [
+      3730.6288607190877,
+      3040.076685696315
+    ],
+    "sourceFile": "wlu_data_near1673.wlu",
+    "sourceOffset": 34776
+  },
+  {
+    "id": "32178e6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_83",
+    "gamePosition": [
+      454.260009765625,
+      -2972.929931640625,
+      14.156800270080566
+    ],
+    "mapPosition": [
+      1819.9934133861423,
+      787.2881035117084
+    ],
+    "sourceFile": "wlu_data_near445.wlu",
+    "sourceOffset": 9384
+  },
+  {
+    "id": "32d1f1c804000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_141",
+    "gamePosition": [
+      1076.6400146484375,
+      -451.2569885253906,
+      38.656898498535156
+    ],
+    "mapPosition": [
+      1354.7955427666434,
+      2674.6642417099097
+    ],
+    "sourceFile": "wlu_data_near1490.wlu",
+    "sourceOffset": 881
+  },
+  {
+    "id": "34110fc805000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_82",
+    "gamePosition": [
+      1331.72998046875,
+      1685.050048828125,
+      128.83399963378906
+    ],
+    "mapPosition": [
+      1164.4135773653725,
+      4273.613783145232
+    ],
+    "sourceFile": "wlu_data_near2376.wlu",
+    "sourceOffset": 5097
+  },
+  {
+    "id": "34178e6e04000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_4",
+    "gamePosition": [
+      1634.6500244140625,
+      -3134.7900390625,
+      71.85580444335938
+    ],
+    "mapPosition": [
+      936.4331708527573,
+      666.1190958511893
+    ],
+    "sourceFile": "wlu_data_near402.wlu",
+    "sourceOffset": 6396
+  },
+  {
+    "id": "3581ba6203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_18",
+    "gamePosition": [
+      307.676025390625,
+      -458.5790100097656,
+      36.415000915527344
+    ],
+    "mapPosition": [
+      1930.3609064884445,
+      2669.198372835318
+    ],
+    "sourceFile": "wlu_data_near1484.wlu",
+    "sourceOffset": 1189
+  },
+  {
+    "id": "35d0af5a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_23",
+    "gamePosition": [
+      2253.280029296875,
+      327.5950012207031,
+      21.2434024810791
+    ],
+    "mapPosition": [
+      474.2852848657243,
+      3257.586827635052
+    ],
+    "sourceFile": "wlu_data_near1811.wlu",
+    "sourceOffset": 9442
+  },
+  {
+    "id": "36178e6e04000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_5",
+    "gamePosition": [
+      295.7120361328125,
+      -3311.469970703125,
+      21.429901123046875
+    ],
+    "mapPosition": [
+      1938.5786060810335,
+      533.9051867078142
+    ],
+    "sourceFile": "wlu_data_near340.wlu",
+    "sourceOffset": 2618
+  },
+  {
+    "id": "375ad9f406000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_93",
+    "gamePosition": [
+      -639.9370727539062,
+      -1334.85009765625,
+      16.348299026489258
+    ],
+    "mapPosition": [
+      2639.420022089548,
+      2013.3565577358086
+    ],
+    "sourceFile": "wlu_data_near1113.wlu",
+    "sourceOffset": 2801
+  },
+  {
+    "id": "3781ba6203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_74",
+    "gamePosition": [
+      563.7260131835938,
+      -867.9429931640625,
+      23.07229995727539
+    ],
+    "mapPosition": [
+      1738.6024557154294,
+      2362.798329739321
+    ],
+    "sourceFile": "wlu_data_near1330.wlu",
+    "sourceOffset": 21072
+  },
+  {
+    "id": "391b724b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_88",
+    "gamePosition": [
+      -2719,
+      -524.9760131835938,
+      20.3125
+    ],
+    "mapPosition": [
+      4195.801738442891,
+      2619.5591924626424
+    ],
+    "sourceFile": "wlu_data_near1408.wlu",
+    "sourceOffset": 6532
+  },
+  {
+    "id": "3a4abb3e04000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_128",
+    "gamePosition": [
+      976.2120361328125,
+      -1049.800048828125,
+      27.360198974609375
+    ],
+    "mapPosition": [
+      1429.8108961371024,
+      2226.6766748231144
+    ],
+    "sourceFile": "wlu_data_near1229.wlu",
+    "sourceOffset": 3994
+  },
+  {
+    "id": "3a9c71c804000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_267",
+    "gamePosition": [
+      552.6439819335938,
+      1235.0799560546875,
+      27.22300148010254
+    ],
+    "mapPosition": [
+      1747.440835431835,
+      3936.8408361809506
+    ],
+    "sourceFile": "wlu_data_near2162.wlu",
+    "sourceOffset": 8006
+  },
+  {
+    "id": "3b1b724b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_89",
+    "gamePosition": [
+      -2043.5,
+      -770.3509521484375,
+      32.32279968261719
+    ],
+    "mapPosition": [
+      3690.128584499978,
+      2435.891595670725
+    ],
+    "sourceFile": "wlu_data_near1310.wlu",
+    "sourceOffset": 6801
+  },
+  {
+    "id": "3c4abb3e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_57",
+    "gamePosition": [
+      873.1699829101562,
+      -771.3829956054688,
+      34.915199279785156
+    ],
+    "mapPosition": [
+      1507.0095211637679,
+      2435.064453961484
+    ],
+    "sourceFile": "wlu_data_near1332.wlu",
+    "sourceOffset": 8913
+  },
+  {
+    "id": "3e3d01b602000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_87",
+    "gamePosition": [
+      -2706.14013671875,
+      625.4200439453125,
+      18.079500198364258
+    ],
+    "mapPosition": [
+      4186.473481300257,
+      3480.5919014281344
+    ],
+    "sourceFile": "wlu_data_near1876.wlu",
+    "sourceOffset": 30860
+  },
+  {
+    "id": "3e4abb3e04000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_129",
+    "gamePosition": [
+      876.0059814453125,
+      -914.4609985351562,
+      15.3100004196167
+    ],
+    "mapPosition": [
+      1504.8498071450692,
+      2327.975303775893
+    ],
+    "sourceFile": "wlu_data_near1280.wlu",
+    "sourceOffset": 3418
+  },
+  {
+    "id": "3edac00303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_95",
+    "gamePosition": [
+      225.66400146484375,
+      2521.5400390625,
+      31.45279884338379
+    ],
+    "mapPosition": [
+      1992.5168541663975,
+      4899.719287538693
+    ],
+    "sourceFile": "wlu_data_near2679.wlu",
+    "sourceOffset": 4876
+  },
+  {
+    "id": "3ef6990904000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_103",
+    "gamePosition": [
+      -2670.60009765625,
+      -548.1079711914062,
+      27.320600509643555
+    ],
+    "mapPosition": [
+      4159.568577368354,
+      2602.2447884506955
+    ],
+    "sourceFile": "wlu_data_near1409.wlu",
+    "sourceOffset": 10833
+  },
+  {
+    "id": "3f0899f404000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_68",
+    "gamePosition": [
+      -258.7969970703125,
+      186.97500610351562,
+      16.59040069580078
+    ],
+    "mapPosition": [
+      2354.5311160436972,
+      3152.3845722424435
+    ],
+    "sourceFile": "wlu_data_near1739.wlu",
+    "sourceOffset": 8572
+  },
+  {
+    "id": "404fbefd02000080",
+    "name": "Collectibles.EncryptedDrive_PickupObject_1",
+    "gamePosition": [
+      534.2130126953125,
+      2681.66015625,
+      32.03580093383789
+    ],
+    "mapPosition": [
+      1761.6102200751322,
+      5019.558051009486
+    ],
+    "sourceFile": "wlu_data_near2734.wlu",
+    "sourceOffset": 9157
+  },
+  {
+    "id": "407b8bb602000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_11",
+    "gamePosition": [
+      -2059.6201171875,
+      -1417.9100341796875,
+      16.836200714111328
+    ],
+    "mapPosition": [
+      3702.027086862443,
+      1951.2155959764555
+    ],
+    "sourceFile": "wlu_data_near1049.wlu",
+    "sourceOffset": 18041
+  },
+  {
+    "id": "4389cc5205000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_58",
+    "gamePosition": [
+      713.97802734375,
+      -804.5900268554688,
+      19.52440071105957
+    ],
+    "mapPosition": [
+      1626.1556437081374,
+      2410.21308743902
+    ],
+    "sourceFile": "wlu_data_near1331.wlu",
+    "sourceOffset": 8625
+  },
+  {
+    "id": "4390490e06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_85",
+    "gamePosition": [
+      1049.4100341796875,
+      -4.270259857177734,
+      39.28560256958008
+    ],
+    "mapPosition": [
+      1375.2926228130746,
+      3009.2193600553196
+    ],
+    "sourceFile": "wlu_data_near1646.wlu",
+    "sourceOffset": 24504
+  },
+  {
+    "id": "4489fff202000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable.ctOSSecurityBreach_Hackable_UniqueContainer_3",
+    "gamePosition": [
+      178.6210174560547,
+      2547.610107421875,
+      48.10049819946289
+    ],
+    "mapPosition": [
+      2027.7351252431297,
+      4919.232743379106
+    ],
+    "sourceFile": "wlu_data_near2679.wlu",
+    "sourceOffset": 17218
+  },
+  {
+    "id": "46c4adb002000080",
+    "name": "Collectibles.EncryptedDrive_PickupObject_2",
+    "gamePosition": [
+      -372.9529724121094,
+      3138.760009765625,
+      22.382200241088867
+    ],
+    "mapPosition": [
+      2440.7393928885335,
+      5361.6990049160795
+    ],
+    "sourceFile": "wlu_data_near2935.wlu",
+    "sourceOffset": 14382
+  },
+  {
+    "id": "48e7db1f03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_222",
+    "gamePosition": [
+      1129.2899169921875,
+      -2710.60009765625,
+      46.6786994934082
+    ],
+    "mapPosition": [
+      1314.8033354140694,
+      983.6205474598014
+    ],
+    "sourceFile": "wlu_data_near554.wlu",
+    "sourceOffset": 18481
+  },
+  {
+    "id": "491f86b402000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_54",
+    "gamePosition": [
+      583.95703125,
+      2500.419921875,
+      58.57609939575195
+    ],
+    "mapPosition": [
+      1724.3301299844343,
+      4883.904868115501
+    ],
+    "sourceFile": "wlu_data_l36m020_redzone_progression.wlu",
+    "sourceOffset": 5606
+  },
+  {
+    "id": "4a7ce1c103000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_7",
+    "gamePosition": [
+      1159.699951171875,
+      3079.27001953125,
+      17.75779914855957
+    ],
+    "mapPosition": [
+      1293.5378689036127,
+      5317.143998664876
+    ],
+    "sourceFile": "wlu_data_near2947.wlu",
+    "sourceOffset": 16215
+  },
+  {
+    "id": "4b5b1a4e04000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_2",
+    "gamePosition": [
+      2783.300048828125,
+      -2575.380126953125,
+      40.74359893798828
+    ],
+    "mapPosition": [
+      76.81662394153045,
+      1084.797155270708
+    ],
+    "sourceFile": "wlu_data_near619.wlu",
+    "sourceOffset": 9405
+  },
+  {
+    "id": "4c7ce1c103000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_90",
+    "gamePosition": [
+      1256.2099609375,
+      2807.989990234375,
+      79.98660278320312
+    ],
+    "mapPosition": [
+      1221.230303469139,
+      5114.098165575537
+    ],
+    "sourceFile": "wlu_data_near2791.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "4d5712dd03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_30",
+    "gamePosition": [
+      1031.4500732421875,
+      2162.2099609375,
+      164.8830108642578
+    ],
+    "mapPosition": [
+      1389.2955125294643,
+      4630.75763960903
+    ],
+    "sourceFile": "wlu_data_near2530.wlu",
+    "sourceOffset": 18358
+  },
+  {
+    "id": "4d5b1a4e04000080",
+    "name": "Collectibles.EncryptedDrive_PickupObject_3",
+    "gamePosition": [
+      -2532.18017578125,
+      -229.8560028076172,
+      44.58070373535156
+    ],
+    "mapPosition": [
+      4056.0439281572976,
+      2840.4431407329953
+    ],
+    "sourceFile": "wlu_data_near1566.wlu",
+    "sourceOffset": 3450
+  },
+  {
+    "id": "4ed46fc804000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_52",
+    "gamePosition": [
+      668.7990112304688,
+      1146.75,
+      36.758399963378906
+    ],
+    "mapPosition": [
+      1660.4763136119384,
+      3870.726642013591
+    ],
+    "sourceFile": "wlu_data_near2111.wlu",
+    "sourceOffset": 6291
+  },
+  {
+    "id": "4efb7db602000080",
+    "name": "Collectibles.EncryptedDrive_PickupObject_0",
+    "gamePosition": [
+      3.348979949951172,
+      2754.510009765625,
+      26.993499755859375
+    ],
+    "mapPosition": [
+      2158.979195278054,
+      5074.093682861681
+    ],
+    "sourceFile": "wlu_data_near2782.wlu",
+    "sourceOffset": 2553
+  },
+  {
+    "id": "4f5712dd03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_31",
+    "gamePosition": [
+      1599.469970703125,
+      802.3309936523438,
+      48.67219543457031
+    ],
+    "mapPosition": [
+      963.7828590992717,
+      3612.9230905321656
+    ],
+    "sourceFile": "wlu_data_near2014.wlu",
+    "sourceOffset": 11857
+  },
+  {
+    "id": "50fb7db602000080",
+    "name": "SVS_R_01_BlackSuitcase_Hard",
+    "gamePosition": [
+      -324.4519958496094,
+      2851.66015625,
+      38.47430419921875
+    ],
+    "mapPosition": [
+      2404.3623573111527,
+      5146.813463056174
+    ],
+    "sourceFile": "wlu_data_near2831.wlu",
+    "sourceOffset": 19550
+  },
+  {
+    "id": "527d144b04000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_130",
+    "gamePosition": [
+      351.6460266113281,
+      -238.63400268554688,
+      34.05229949951172
+    ],
+    "mapPosition": [
+      1897.5063348414494,
+      2833.819025733225
+    ],
+    "sourceFile": "wlu_data_near1588.wlu",
+    "sourceOffset": 2038
+  },
+  {
+    "id": "52c4adb002000080",
+    "name": "SVB_R_06_BlackSuitcase_Hard",
+    "gamePosition": [
+      -608.698974609375,
+      3359.320068359375,
+      33.25919723510742
+    ],
+    "mapPosition": [
+      2617.2515757851784,
+      5526.78524817996
+    ],
+    "sourceFile": "wlu_data_near3037.wlu",
+    "sourceOffset": 3533
+  },
+  {
+    "id": "52fb7db602000080",
+    "name": "SVS_R_06_BlackSuitcase_VeryEasy",
+    "gamePosition": [
+      57.1885986328125,
+      2873.760009765625,
+      30.62310028076172
+    ],
+    "mapPosition": [
+      2118.711220395014,
+      5163.347307523389
+    ],
+    "sourceFile": "wlu_data_near2834.wlu",
+    "sourceOffset": 651
+  },
+  {
+    "id": "5422063b04000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_105",
+    "gamePosition": [
+      -2276.4599609375,
+      -938.7509765625,
+      100.62199401855469
+    ],
+    "mapPosition": [
+      3864.45489965768,
+      2309.8541813301913
+    ],
+    "sourceFile": "wlu_data_near1256.wlu",
+    "sourceOffset": 10396
+  },
+  {
+    "id": "54fb7db602000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_SVS_R_05",
+    "gamePosition": [
+      63.18560028076172,
+      3022.0400390625,
+      26.404600143432617
+    ],
+    "mapPosition": [
+      2114.260804509785,
+      5274.329834724722
+    ],
+    "sourceFile": "wlu_data_near2886.wlu",
+    "sourceOffset": 13497
+  },
+  {
+    "id": "553a526204000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_262",
+    "gamePosition": [
+      1434.860107421875,
+      495.77301025390625,
+      29.797000885009766
+    ],
+    "mapPosition": [
+      1086.9136236943007,
+      3383.4777857643116
+    ],
+    "sourceFile": "wlu_data_near1857.wlu",
+    "sourceOffset": 13926
+  },
+  {
+    "id": "560e63ff02000080",
+    "name": "SVPA_R_05_ctOSSecurityBreach_Medium",
+    "gamePosition": [
+      60.633697509765625,
+      2578.1201171875,
+      33.43280029296875
+    ],
+    "mapPosition": [
+      2116.0561679762372,
+      4942.07067708437
+    ],
+    "sourceFile": "wlu_data_near2730.wlu",
+    "sourceOffset": 2103
+  },
+  {
+    "id": "5638a10e03000080",
+    "name": "SVFO_R_01_BlackSuitcase_Hard",
+    "gamePosition": [
+      -905.5759887695312,
+      2559.320068359375,
+      18.07109832763672
+    ],
+    "mapPosition": [
+      2839.256382117589,
+      4928.017587499629
+    ],
+    "sourceFile": "wlu_data_near2670.wlu",
+    "sourceOffset": 1414
+  },
+  {
+    "id": "56528f6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_40",
+    "gamePosition": [
+      -1795.8800048828125,
+      -1647.969970703125,
+      26.32349967956543
+    ],
+    "mapPosition": [
+      3504.5589407340713,
+      1779.0184870715245
+    ],
+    "sourceFile": "wlu_data_near999.wlu",
+    "sourceOffset": 38804
+  },
+  {
+    "id": "567ce1c103000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_12",
+    "gamePosition": [
+      -2711.35009765625,
+      515.3789672851562,
+      17.986000061035156
+    ],
+    "mapPosition": [
+      4190.34468216104,
+      3398.229935829072
+    ],
+    "sourceFile": "wlu_data_near1876.wlu",
+    "sourceOffset": 48570
+  },
+  {
+    "id": "57e5fc5b03000080",
+    "name": "Collectibles.PlaceHolderY_75",
+    "gamePosition": [
+      1090.4100341796875,
+      177.21798706054688,
+      47.60329818725586
+    ],
+    "mapPosition": [
+      1344.6511493408066,
+      3145.0564704579606
+    ],
+    "sourceFile": "wlu_data_near1750.wlu",
+    "sourceOffset": 10105
+  },
+  {
+    "id": "58528f6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_88",
+    "gamePosition": [
+      -1969.4400634765625,
+      -1494.469970703125,
+      20.978097915649414
+    ],
+    "mapPosition": [
+      3634.507798800789,
+      1893.9113546056924
+    ],
+    "sourceFile": "wlu_data_near1050.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "58d46fc804000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_48",
+    "gamePosition": [
+      1006.1599731445312,
+      1018.280029296875,
+      45
+    ],
+    "mapPosition": [
+      1407.9294360402114,
+      3774.5648422636286
+    ],
+    "sourceFile": "wlu_data_near2061.wlu",
+    "sourceOffset": 31539
+  },
+  {
+    "id": "58fb7db602000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_6",
+    "gamePosition": [
+      -182.82000732421875,
+      3035.909912109375,
+      30.40329933166504
+    ],
+    "mapPosition": [
+      2298.398853794853,
+      5284.715583492958
+    ],
+    "sourceFile": "wlu_data_near2884.wlu",
+    "sourceOffset": 9030
+  },
+  {
+    "id": "5a09169304000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_47",
+    "gamePosition": [
+      -188.98199462890625,
+      669.2870483398438,
+      58.17369842529297
+    ],
+    "mapPosition": [
+      2302.3994449665374,
+      3513.3776858802316
+    ],
+    "sourceFile": "wlu_data_near1948.wlu",
+    "sourceOffset": 29437
+  },
+  {
+    "id": "5a0bae0d03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_3",
+    "gamePosition": [
+      1997.22998046875,
+      -2736.010009765625,
+      49.21319580078125
+    ],
+    "mapPosition": [
+      665.146215530869,
+      964.5858034896717
+    ],
+    "sourceFile": "wlu_data_near561.wlu",
+    "sourceOffset": 15028
+  },
+  {
+    "id": "5c7ce1c103000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_14",
+    "gamePosition": [
+      320.95697021484375,
+      3322.590087890625,
+      74.0281982421875
+    ],
+    "mapPosition": [
+      1921.3973769013824,
+      5499.276654614585
+    ],
+    "sourceFile": "wlu_data_near2992.wlu",
+    "sourceOffset": 21880
+  },
+  {
+    "id": "5cd2af5a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_94",
+    "gamePosition": [
+      553.4620361328125,
+      148.16000366210938,
+      17.115400314331055
+    ],
+    "mapPosition": [
+      1746.5476170501104,
+      3123.3176108664034
+    ],
+    "sourceFile": "wlu_data_near1746.wlu",
+    "sourceOffset": 9293
+  },
+  {
+    "id": "5ce074e604000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_Nudle",
+    "gamePosition": [
+      -810.2030029296875,
+      3137.969970703125,
+      3.5
+    ],
+    "mapPosition": [
+      2768.019534456933,
+      5361.115886178226
+    ],
+    "sourceFile": "wlu_data_near2931.wlu",
+    "sourceOffset": 79473
+  },
+  {
+    "id": "5d528f6e04000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_7",
+    "gamePosition": [
+      -2393.1201171875,
+      -969.2760009765625,
+      55.8307991027832
+    ],
+    "mapPosition": [
+      3951.7667902166954,
+      2287.0094096376893
+    ],
+    "sourceFile": "wlu_data_near1255.wlu",
+    "sourceOffset": 6816
+  },
+  {
+    "id": "5ed2af5a03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_286",
+    "gamePosition": [
+      1727.030029296875,
+      -729.802978515625,
+      17.753700256347656
+    ],
+    "mapPosition": [
+      867.9085652459206,
+      2466.169694161489
+    ],
+    "sourceFile": "wlu_data_near1391.wlu",
+    "sourceOffset": 19544
+  },
+  {
+    "id": "5f586d2b08000080",
+    "name": "Collectibles.garden_gnome_02_bk_0",
+    "gamePosition": [
+      312.3789978027344,
+      388.84100341796875,
+      50.113094329833984
+    ],
+    "mapPosition": [
+      1927.0597557226583,
+      3303.4638053084814
+    ],
+    "sourceFile": "wlu_data_near1848.wlu",
+    "sourceOffset": 8054
+  },
+  {
+    "id": "5fe50edf07000080",
+    "name": "SVBV_R_04_SprayCanSet_VeryEasy1",
+    "gamePosition": [
+      -155.65101623535156,
+      1337.360107421875,
+      15.116900444030762
+    ],
+    "mapPosition": [
+      2277.623965945085,
+      4013.407388156986
+    ],
+    "sourceFile": "wlu_data_near2208.wlu",
+    "sourceOffset": 30072
+  },
+  {
+    "id": "60d2af5a03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_273",
+    "gamePosition": [
+      2222.050048828125,
+      -671.7340698242188,
+      53.20000076293945
+    ],
+    "mapPosition": [
+      497.4025622787309,
+      2509.6230466771704
+    ],
+    "sourceFile": "wlu_data_near1395.wlu",
+    "sourceOffset": 2674
+  },
+  {
+    "id": "616f6bc904000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_145",
+    "gamePosition": [
+      21.12240219116211,
+      1150.0799560546875,
+      46.587100982666016
+    ],
+    "mapPosition": [
+      2145.261187356677,
+      3873.2311475412725
+    ],
+    "sourceFile": "wlu_data_near2106.wlu",
+    "sourceOffset": 2356
+  },
+  {
+    "id": "62d2af5a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_75",
+    "gamePosition": [
+      2163.1201171875,
+      -340.2330017089844,
+      60.99919891357422
+    ],
+    "mapPosition": [
+      541.5971148748408,
+      2757.741607310895
+    ],
+    "sourceFile": "wlu_data_near1550.wlu",
+    "sourceOffset": 7854
+  },
+  {
+    "id": "62e074e604000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_Nudle",
+    "gamePosition": [
+      -731.7960205078125,
+      3151.68017578125,
+      25.732202529907227
+    ],
+    "mapPosition": [
+      2709.3356849150614,
+      5371.376045616753
+    ],
+    "sourceFile": "wlu_data_near2932.wlu",
+    "sourceOffset": 18124
+  },
+  {
+    "id": "634e57c504000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_57",
+    "gamePosition": [
+      631.5970458984375,
+      -1057.4600830078125,
+      13.453999519348145
+    ],
+    "mapPosition": [
+      1687.7522104081947,
+      2220.949857609273
+    ],
+    "sourceFile": "wlu_data_near1226.wlu",
+    "sourceOffset": 14171
+  },
+  {
+    "id": "6373335303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_23",
+    "gamePosition": [
+      626.926025390625,
+      2026.5999755859375,
+      162.94398498535156
+    ],
+    "mapPosition": [
+      1692.0455102070086,
+      4529.265689240749
+    ],
+    "sourceFile": "wlu_data_near2474.wlu",
+    "sourceOffset": 5801
+  },
+  {
+    "id": "65ce8fb902000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_13",
+    "gamePosition": [
+      -71.5,
+      1452.0999755859375,
+      23
+    ],
+    "mapPosition": [
+      2214.6668346451406,
+      4099.284761691698
+    ],
+    "sourceFile": "wlu_data_near2261.wlu",
+    "sourceOffset": 24658
+  },
+  {
+    "id": "66d2af5a03000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_117",
+    "gamePosition": [
+      1318.2099609375,
+      2143.22998046875,
+      180.25999450683594
+    ],
+    "mapPosition": [
+      1174.6516852862294,
+      4616.546382247314
+    ],
+    "sourceFile": "wlu_data_near2532.wlu",
+    "sourceOffset": 10849
+  },
+  {
+    "id": "66e2e1ce04000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_111",
+    "gamePosition": [
+      -2460.260009765625,
+      -629.6669921875,
+      53.25740051269531
+    ],
+    "mapPosition": [
+      4002.1085695694233,
+      2541.196646477423
+    ],
+    "sourceFile": "wlu_data_near1410.wlu",
+    "sourceOffset": 7161
+  },
+  {
+    "id": "6773335303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_22",
+    "gamePosition": [
+      2063.199951171875,
+      788.85595703125,
+      26.455598831176758
+    ],
+    "mapPosition": [
+      616.6788671333165,
+      3602.8287809728695
+    ],
+    "sourceFile": "wlu_data_near2018.wlu",
+    "sourceOffset": 14301
+  },
+  {
+    "id": "67ce8fb902000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_125",
+    "gamePosition": [
+      43.377899169921875,
+      1389.010009765625,
+      69.3252944946289
+    ],
+    "mapPosition": [
+      2128.6647640300853,
+      4052.0618794922298
+    ],
+    "sourceFile": "wlu_data_near2210.wlu",
+    "sourceOffset": 13972
+  },
+  {
+    "id": "68d3985203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_28",
+    "gamePosition": [
+      715.0859985351562,
+      546.77099609375,
+      19.30389976501465
+    ],
+    "mapPosition": [
+      1625.6755808605717,
+      3421.6615682794936
+    ],
+    "sourceFile": "wlu_data_near1903.wlu",
+    "sourceOffset": 6280
+  },
+  {
+    "id": "68e2e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_62",
+    "gamePosition": [
+      -2247.130126953125,
+      -153.63400268554688,
+      24.26449966430664
+    ],
+    "mapPosition": [
+      3842.7045145345905,
+      2897.487411917296
+    ],
+    "sourceFile": "wlu_data_near1568.wlu",
+    "sourceOffset": 14920
+  },
+  {
+    "id": "698ca77905000080",
+    "name": "SVSM_R_11",
+    "gamePosition": [
+      718.1209716796875,
+      2493.949951171875,
+      68.20079803466797
+    ],
+    "mapPosition": [
+      1623.9071479806962,
+      4879.059795800322
+    ],
+    "sourceFile": "wlu_data_near2683.wlu",
+    "sourceOffset": 4880
+  },
+  {
+    "id": "69ce8fb902000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_34",
+    "gamePosition": [
+      -197.57901000976562,
+      1203.669921875,
+      26.197601318359375
+    ],
+    "mapPosition": [
+      2308.972393085824,
+      3913.3455445024733
+    ],
+    "sourceFile": "wlu_data_near2156.wlu",
+    "sourceOffset": 23904
+  },
+  {
+    "id": "6a279d2203000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_16",
+    "gamePosition": [
+      2320.419921875,
+      -2480.2900390625,
+      21.335298538208008
+    ],
+    "mapPosition": [
+      423.30559595029615,
+      1155.9775834754305
+    ],
+    "sourceFile": "wlu_data_near668.wlu",
+    "sourceOffset": 9513
+  },
+  {
+    "id": "6ad3985203000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_114",
+    "gamePosition": [
+      336.0379943847656,
+      658.7489624023438,
+      43.17449951171875
+    ],
+    "mapPosition": [
+      1909.4208231565929,
+      3505.480436345867
+    ],
+    "sourceFile": "wlu_data_near1952.wlu",
+    "sourceOffset": 3382
+  },
+  {
+    "id": "6b4f169004000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_46",
+    "gamePosition": [
+      -218.12400817871094,
+      449.6860046386719,
+      19.255098342895508
+    ],
+    "mapPosition": [
+      2324.1554008934754,
+      3349.014200197333
+    ],
+    "sourceFile": "wlu_data_near1844.wlu",
+    "sourceOffset": 20732
+  },
+  {
+    "id": "6b73335303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_76",
+    "gamePosition": [
+      1816.52001953125,
+      771.3200073242188,
+      55.25870132446289
+    ],
+    "mapPosition": [
+      801.3135293244798,
+      3589.7083350679654
+    ],
+    "sourceFile": "wlu_data_near2016.wlu",
+    "sourceOffset": 7770
+  },
+  {
+    "id": "6c7e28da05000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_18",
+    "gamePosition": [
+      2184.39990234375,
+      -1074.7799072265625,
+      16.07029914855957
+    ],
+    "mapPosition": [
+      525.4794202809647,
+      2207.9574315323443
+    ],
+    "sourceFile": "wlu_data_near1239.wlu",
+    "sourceOffset": 8575
+  },
+  {
+    "id": "6cd3985203000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_82",
+    "gamePosition": [
+      470.7239990234375,
+      521.6599731445312,
+      51.67499923706055
+    ],
+    "mapPosition": [
+      1808.5733200284378,
+      3402.8713900923917
+    ],
+    "sourceFile": "wlu_data_near1901.wlu",
+    "sourceOffset": 5223
+  },
+  {
+    "id": "6ce2e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_55",
+    "gamePosition": [
+      -2180.2900390625,
+      16.721099853515625,
+      23.888097763061523
+    ],
+    "mapPosition": [
+      3792.7189349384953,
+      3024.9912517910025
+    ],
+    "sourceFile": "wlu_data_near1672.wlu",
+    "sourceOffset": 1603
+  },
+  {
+    "id": "6ed2af5a03000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_144",
+    "gamePosition": [
+      1564.8900146484375,
+      1605.4300537109375,
+      123.44499969482422
+    ],
+    "mapPosition": [
+      989.873408853323,
+      4214.0165092452025
+    ],
+    "sourceFile": "wlu_data_near2326.wlu",
+    "sourceOffset": 3130
+  },
+  {
+    "id": "6ee2e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_56",
+    "gamePosition": [
+      -2594.840087890625,
+      34.74909973144531,
+      36.062198638916016
+    ],
+    "mapPosition": [
+      4103.013071208268,
+      3038.492379786731
+    ],
+    "sourceFile": "wlu_data_near1669.wlu",
+    "sourceOffset": 10648
+  },
+  {
+    "id": "6f4f672a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_91",
+    "gamePosition": [
+      -214.14700317382812,
+      3214.429931640625,
+      19.850698471069336
+    ],
+    "mapPosition": [
+      2321.8931542136606,
+      5418.332431264497
+    ],
+    "sourceFile": "wlu_data_near2988.wlu",
+    "sourceOffset": 5611
+  },
+  {
+    "id": "7081a10203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_85",
+    "gamePosition": [
+      981.2890014648438,
+      -201.52101135253906,
+      35.17859649658203
+    ],
+    "mapPosition": [
+      1426.2300347935393,
+      2861.5850510354694
+    ],
+    "sourceFile": "wlu_data_near1593.wlu",
+    "sourceOffset": 32303
+  },
+  {
+    "id": "70d0179609000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox.E_Egg_2",
+    "gamePosition": [
+      118.86199951171875,
+      -324.8320007324219,
+      15.350000381469727
+    ],
+    "mapPosition": [
+      2071.722208613689,
+      2769.3070738922142
+    ],
+    "sourceFile": "wlu_data_shuffler_reward.wlu",
+    "sourceOffset": 211
+  },
+  {
+    "id": "70d3985203000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_241",
+    "gamePosition": [
+      393.7900085449219,
+      364.676025390625,
+      24.618099212646484
+    ],
+    "mapPosition": [
+      1866.1176113390136,
+      3285.3756013771786
+    ],
+    "sourceFile": "wlu_data_near1797.wlu",
+    "sourceOffset": 9130
+  },
+  {
+    "id": "714f672a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_68",
+    "gamePosition": [
+      -221.03900146484375,
+      3259.320068359375,
+      23.900798797607422
+    ],
+    "mapPosition": [
+      2327.0633959686747,
+      5451.931325559458
+    ],
+    "sourceFile": "wlu_data_near2988.wlu",
+    "sourceOffset": 13458
+  },
+  {
+    "id": "7173335303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_76",
+    "gamePosition": [
+      1721.260009765625,
+      761.5709838867188,
+      52.43230056762695
+    ],
+    "mapPosition": [
+      872.6128433873679,
+      3582.4133035425457
+    ],
+    "sourceFile": "wlu_data_near1963.wlu",
+    "sourceOffset": 2049
+  },
+  {
+    "id": "71aa253205000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_77",
+    "gamePosition": [
+      921.9110107421875,
+      1138.52001953125,
+      59.11619567871094
+    ],
+    "mapPosition": [
+      1471.020608739726,
+      3864.562030842909
+    ],
+    "sourceFile": "wlu_data_near2113.wlu",
+    "sourceOffset": 17660
+  },
+  {
+    "id": "7218383309000080",
+    "name": "DLC_Shazam_Speakers.Hobo_Camp_S21M010_3",
+    "gamePosition": [
+      -2647.670166015625,
+      1034.969970703125,
+      12.455599784851074
+    ],
+    "mapPosition": [
+      4142.814727808704,
+      3787.125219391119
+    ],
+    "sourceFile": "wlu_data_near2085.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "72c44e6705000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_33",
+    "gamePosition": [
+      -223.78599548339844,
+      551.2210083007812,
+      16.495899200439453
+    ],
+    "mapPosition": [
+      2328.4196225781,
+      3425.009858682428
+    ],
+    "sourceFile": "wlu_data_near1896.wlu",
+    "sourceOffset": 6987
+  },
+  {
+    "id": "72d2af5a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_16",
+    "gamePosition": [
+      1898.820068359375,
+      -617.2109985351562,
+      25.413799285888672
+    ],
+    "mapPosition": [
+      739.3533312340134,
+      2550.4378019144765
+    ],
+    "sourceFile": "wlu_data_near1444.wlu",
+    "sourceOffset": 7092
+  },
+  {
+    "id": "734f672a03000080",
+    "name": "SVB_FZ_06_BrownPaperBag_Easy",
+    "gamePosition": [
+      -299.66900634765625,
+      3028.969970703125,
+      18.01449966430664
+    ],
+    "mapPosition": [
+      2385.85818801564,
+      5279.523460684732
+    ],
+    "sourceFile": "wlu_data_near2883.wlu",
+    "sourceOffset": 6576
+  },
+  {
+    "id": "7373335303000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_117",
+    "gamePosition": [
+      2035.800048828125,
+      1221.75,
+      79.10150146484375
+    ],
+    "mapPosition": [
+      637.2994910360621,
+      3926.835998878206
+    ],
+    "sourceFile": "wlu_data_near2173.wlu",
+    "sourceOffset": 8313
+  },
+  {
+    "id": "7418383309000080",
+    "name": "DLC_Shazam_Speakers.Hobo_Camp_S21M020_0",
+    "gamePosition": [
+      -1612.06005859375,
+      -1518.4300537109375,
+      13.617900848388672
+    ],
+    "mapPosition": [
+      3367.003737068996,
+      1875.9713329275774
+    ],
+    "sourceFile": "wlu_data_near1053.wlu",
+    "sourceOffset": 7056
+  },
+  {
+    "id": "74d2af5a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_17",
+    "gamePosition": [
+      2375.419921875,
+      1218.02001953125,
+      13.33549976348877
+    ],
+    "mapPosition": [
+      383.0940634310661,
+      3924.037864966542
+    ],
+    "sourceFile": "wlu_data_near2176.wlu",
+    "sourceOffset": 5985
+  },
+  {
+    "id": "74e2e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_S11M020_VehicleTezcas",
+    "gamePosition": [
+      -2831.68017578125,
+      151.09100341796875,
+      27.048900604248047
+    ],
+    "mapPosition": [
+      4280.3172394976755,
+      3125.57484233772
+    ],
+    "sourceFile": "wlu_data_near1719.wlu",
+    "sourceOffset": 4836
+  },
+  {
+    "id": "7573335303000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_118",
+    "gamePosition": [
+      1131.6400146484375,
+      2138.6201171875,
+      174.9119873046875
+    ],
+    "mapPosition": [
+      1314.2975431054754,
+      4613.099552305408
+    ],
+    "sourceFile": "wlu_data_near2530.wlu",
+    "sourceOffset": 47518
+  },
+  {
+    "id": "7679e2b402000080",
+    "name": "SVBV_R_01_BrownPaperbag_VeryEasy",
+    "gamePosition": [
+      92.4000015258789,
+      1533.5999755859375,
+      19.020000457763672
+    ],
+    "mapPosition": [
+      2092.009234717606,
+      4160.281710889451
+    ],
+    "sourceFile": "wlu_data_near2262.wlu",
+    "sourceOffset": 18581
+  },
+  {
+    "id": "76e2e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_63",
+    "gamePosition": [
+      -2667.469970703125,
+      708.1940307617188,
+      17.093799591064453
+    ],
+    "mapPosition": [
+      4157.550369581715,
+      3542.5447353611944
+    ],
+    "sourceFile": "wlu_data_near1929.wlu",
+    "sourceOffset": 8203
+  },
+  {
+    "id": "775d955b02000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_80",
+    "gamePosition": [
+      292.91400146484375,
+      732.7940673828125,
+      35.2754020690918
+    ],
+    "mapPosition": [
+      1941.7181399036206,
+      3560.901528098765
+    ],
+    "sourceFile": "wlu_data_near1952.wlu",
+    "sourceOffset": 10708
+  },
+  {
+    "id": "7773335303000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_24",
+    "gamePosition": [
+      1011.2300415039062,
+      2040.4600830078125,
+      131.55799865722656
+    ],
+    "mapPosition": [
+      1404.3986806239118,
+      4539.6323095616035
+    ],
+    "sourceFile": "wlu_data_near2477.wlu",
+    "sourceOffset": 195
+  },
+  {
+    "id": "78878c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_1",
+    "gamePosition": [
+      1759.8800048828125,
+      893.5709838867188,
+      60.85459899902344
+    ],
+    "mapPosition": [
+      843.7400065733826,
+      3681.210161907928
+    ],
+    "sourceFile": "wlu_data_near2015.wlu",
+    "sourceOffset": 14574
+  },
+  {
+    "id": "78d2af5a03000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_15",
+    "gamePosition": [
+      1976.969970703125,
+      227.51499938964844,
+      42.888702392578125
+    ],
+    "mapPosition": [
+      681.0766758827159,
+      3182.6854767058235
+    ],
+    "sourceFile": "wlu_data_near1757.wlu",
+    "sourceOffset": 6537
+  },
+  {
+    "id": "78d3985203000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_113",
+    "gamePosition": [
+      -303.7229919433594,
+      -221.41299438476562,
+      14.661001205444336
+    ],
+    "mapPosition": [
+      2388.052544251387,
+      2846.7206632388306
+    ],
+    "sourceFile": "wlu_data_near1583.wlu",
+    "sourceOffset": 465
+  },
+  {
+    "id": "78e2e1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_64",
+    "gamePosition": [
+      -2478.469970703125,
+      1562.85009765625,
+      24.182401657104492
+    ],
+    "mapPosition": [
+      4016.3053125973784,
+      4182.222655863672
+    ],
+    "sourceFile": "wlu_data_near2294.wlu",
+    "sourceOffset": 1836
+  },
+  {
+    "id": "7902c73e03000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_81",
+    "gamePosition": [
+      490.6510009765625,
+      1174.469970703125,
+      44.64099884033203
+    ],
+    "mapPosition": [
+      1793.826732819761,
+      3891.4774529495044
+    ],
+    "sourceFile": "wlu_data_near2161.wlu",
+    "sourceOffset": 11597
+  },
+  {
+    "id": "7973335303000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_19",
+    "gamePosition": [
+      484.26300048828125,
+      1964.31005859375,
+      123.1780014038086
+    ],
+    "mapPosition": [
+      1798.8122610922392,
+      4482.646446074468
+    ],
+    "sourceFile": "wlu_data_near2473.wlu",
+    "sourceOffset": 4883
+  },
+  {
+    "id": "7ad2af5a03000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_18",
+    "gamePosition": [
+      1682.9200439453125,
+      205.59100341796875,
+      28.427900314331055
+    ],
+    "mapPosition": [
+      901.1665042938088,
+      3166.2816132752096
+    ],
+    "sourceFile": "wlu_data_near1755.wlu",
+    "sourceOffset": 1963
+  },
+  {
+    "id": "7adde1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_60",
+    "gamePosition": [
+      1969.2799072265625,
+      -2292.150146484375,
+      24.97089958190918
+    ],
+    "mapPosition": [
+      686.1814747562313,
+      1296.800581238024
+    ],
+    "sourceFile": "wlu_data_near769.wlu",
+    "sourceOffset": 5654
+  },
+  {
+    "id": "7bcef1c804000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_56",
+    "gamePosition": [
+      950.2860107421875,
+      -184.76699829101562,
+      26.13020133972168
+    ],
+    "mapPosition": [
+      1449.4400109886687,
+      2874.125450479764
+    ],
+    "sourceFile": "wlu_data_near1593.wlu",
+    "sourceOffset": 32772
+  },
+  {
+    "id": "7cd2af5a03000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_88",
+    "gamePosition": [
+      2192.530029296875,
+      649.5650024414062,
+      44.317298889160156
+    ],
+    "mapPosition": [
+      519.8396899678188,
+      3498.5717377896403
+    ],
+    "sourceFile": "wlu_data_near1967.wlu",
+    "sourceOffset": 3866
+  },
+  {
+    "id": "7cdde1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_50",
+    "gamePosition": [
+      1675.010009765625,
+      -2725.760009765625,
+      13.765600204467773
+    ],
+    "mapPosition": [
+      906.3295531027933,
+      972.2636275513639
+    ],
+    "sourceFile": "wlu_data_near559.wlu",
+    "sourceOffset": 17084
+  },
+  {
+    "id": "7dcef1c804000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_264",
+    "gamePosition": [
+      1494.340087890625,
+      260.61102294921875,
+      38.869197845458984
+    ],
+    "mapPosition": [
+      1042.3322593845394,
+      3207.4657927612525
+    ],
+    "sourceFile": "wlu_data_near1805.wlu",
+    "sourceOffset": 14789
+  },
+  {
+    "id": "7e5c0c7304000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_38",
+    "gamePosition": [
+      232.37400817871094,
+      942.1270141601562,
+      14.828500747680664
+    ],
+    "mapPosition": [
+      1987.0862453064221,
+      3717.5813685273088
+    ],
+    "sourceFile": "wlu_data_near2055.wlu",
+    "sourceOffset": 8509
+  },
+  {
+    "id": "7ec12f3c04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_33",
+    "gamePosition": [
+      101.96099853515625,
+      474.2350158691406,
+      36.07099914550781
+    ],
+    "mapPosition": [
+      2084.5790710833207,
+      3367.3823115066716
+    ],
+    "sourceFile": "wlu_data_near1846.wlu",
+    "sourceOffset": 4020
+  },
+  {
+    "id": "7ed3985203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_15",
+    "gamePosition": [
+      23.652000427246094,
+      156.0019989013672,
+      27.978199005126953
+    ],
+    "mapPosition": [
+      2143.1108777578315,
+      3129.197016559537
+    ],
+    "sourceFile": "wlu_data_near1742.wlu",
+    "sourceOffset": 18200
+  },
+  {
+    "id": "7fa4a00203000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_110",
+    "gamePosition": [
+      1030,
+      -200.46099853515625,
+      45.4608039855957
+    ],
+    "mapPosition": [
+      1389.770271400493,
+      2862.377521754697
+    ],
+    "sourceFile": "wlu_data_near1594.wlu",
+    "sourceOffset": 5610
+  },
+  {
+    "id": "7fc7304c04000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_106",
+    "gamePosition": [
+      1530.75,
+      928.60595703125,
+      85.31871032714844
+    ],
+    "mapPosition": [
+      1015.252187454712,
+      3707.4369633556084
+    ],
+    "sourceFile": "wlu_data_near2065.wlu",
+    "sourceOffset": 4850
+  },
+  {
+    "id": "7fcef1c804000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_265",
+    "gamePosition": [
+      1311.6500244140625,
+      -416.11700439453125,
+      51.38359832763672
+    ],
+    "mapPosition": [
+      1178.9003319927656,
+      2700.96093707975
+    ],
+    "sourceFile": "wlu_data_near1492.wlu",
+    "sourceOffset": 15733
+  },
+  {
+    "id": "80c12f3c04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_34",
+    "gamePosition": [
+      411.17401123046875,
+      -148.5070037841797,
+      27.11520004272461
+    ],
+    "mapPosition": [
+      1852.9731083481827,
+      2901.274952025341
+    ],
+    "sourceFile": "wlu_data_near1589.wlu",
+    "sourceOffset": 3178
+  },
+  {
+    "id": "80dde1ce04000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_14",
+    "gamePosition": [
+      630.3289794921875,
+      -3147.550048828125,
+      29.14950180053711
+    ],
+    "mapPosition": [
+      1688.1611844536903,
+      656.5874880137039
+    ],
+    "sourceFile": "wlu_data_near394.wlu",
+    "sourceOffset": 30776
+  },
+  {
+    "id": "8339a10e03000080",
+    "name": "SVP_R_01_BlackSuitcase_Hard",
+    "gamePosition": [
+      -245.52301025390625,
+      3524.860107421875,
+      71.63419342041016
+    ],
+    "mapPosition": [
+      2345.458230697148,
+      5650.679617460204
+    ],
+    "sourceFile": "wlu_data_near3092.wlu",
+    "sourceOffset": 7088
+  },
+  {
+    "id": "833b88cc07000080",
+    "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_Underground_S11M040_0",
+    "gamePosition": [
+      -2230.830078125,
+      26.217601776123047,
+      0.8891640305519104
+    ],
+    "mapPosition": [
+      3830.55045798072,
+      3032.1000133720377
+    ],
+    "sourceFile": "wlu_data_oak_02_chinatown_pacificrp_hma.wlu",
+    "sourceOffset": 9976
+  },
+  {
+    "id": "83947ab007000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_95",
+    "gamePosition": [
+      34.62080001831055,
+      1050.8800048828125,
+      14.703499794006348
+    ],
+    "mapPosition": [
+      2135.1320392109815,
+      3798.983050757399
+    ],
+    "sourceFile": "wlu_data_near2106.wlu",
+    "sourceOffset": 2079
+  },
+  {
+    "id": "8430b32803000080",
+    "name": "SVP_R_02_BrownPaperbag_Easy",
+    "gamePosition": [
+      -791.7579956054688,
+      3503.610107421875,
+      28.32029914855957
+    ],
+    "mapPosition": [
+      2754.3079986696484,
+      5634.784946288046
+    ],
+    "sourceFile": "wlu_data_near3087.wlu",
+    "sourceOffset": 2488
+  },
+  {
+    "id": "847f2d6408000080",
+    "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M035_Speaker_Medium_3",
+    "gamePosition": [
+      -2686.89990234375,
+      380.7110290527344,
+      21.923500061035156
+    ],
+    "mapPosition": [
+      4172.008979745169,
+      3297.4350323248136
+    ],
+    "sourceFile": "wlu_data_near1773.wlu",
+    "sourceOffset": 31883
+  },
+  {
+    "id": "84d2cf2703000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_4",
+    "gamePosition": [
+      107.97200012207031,
+      754.4509887695312,
+      21.055097579956055
+    ],
+    "mapPosition": [
+      2080.152274254662,
+      3577.11447692174
+    ],
+    "sourceFile": "wlu_data_near1950.wlu",
+    "sourceOffset": 6673
+  },
+  {
+    "id": "85b59f9003000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_121",
+    "gamePosition": [
+      223.88800048828125,
+      -1938.85009765625,
+      61.375301361083984
+    ],
+    "mapPosition": [
+      1992.6934273735615,
+      1561.2665729860264
+    ],
+    "sourceFile": "wlu_data_near859.wlu",
+    "sourceOffset": 14642
+  },
+  {
+    "id": "86d2cf2703000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_3",
+    "gamePosition": [
+      282.427978515625,
+      1141.8900146484375,
+      14.94909954071045
+    ],
+    "mapPosition": [
+      1949.6726249877352,
+      3867.096350627698
+    ],
+    "sourceFile": "wlu_data_near2108.wlu",
+    "sourceOffset": 16057
+  },
+  {
+    "id": "86d3985203000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_116",
+    "gamePosition": [
+      -300.22698974609375,
+      -25.29060173034668,
+      14.059000015258789
+    ],
+    "mapPosition": [
+      2385.486483548593,
+      2993.5116452388397
+    ],
+    "sourceFile": "wlu_data_near1635.wlu",
+    "sourceOffset": 6390
+  },
+  {
+    "id": "86d90dfe02000080",
+    "name": "Collectibles.EncryptedDrive_Hackable.EncryptedDrive_Hackable_UniqueContainer_3",
+    "gamePosition": [
+      1216.9500732421875,
+      -186.76100158691406,
+      90.30460357666016
+    ],
+    "mapPosition": [
+      1249.8422389735492,
+      2872.6280054119597
+    ],
+    "sourceFile": "wlu_data_near1595.wlu",
+    "sourceOffset": 29318
+  },
+  {
+    "id": "8a19724b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_86",
+    "gamePosition": [
+      -2819.25,
+      82.34310150146484,
+      22
+    ],
+    "mapPosition": [
+      4270.995522502333,
+      3074.119105357125
+    ],
+    "sourceFile": "wlu_data_near1667.wlu",
+    "sourceOffset": 36369
+  },
+  {
+    "id": "8ad3985203000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_125",
+    "gamePosition": [
+      624.7550048828125,
+      46.52130126953125,
+      32.38500213623047
+    ],
+    "mapPosition": [
+      1693.1587743969392,
+      3047.243106677438
+    ],
+    "sourceFile": "wlu_data_near1694.wlu",
+    "sourceOffset": 5124
+  },
+  {
+    "id": "8af3343308000080",
+    "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_2",
+    "gamePosition": [
+      -2708.969970703125,
+      -879.5570068359375,
+      39.624000549316406
+    ],
+    "mapPosition": [
+      4188.202652277686,
+      2354.166996890024
+    ],
+    "sourceFile": "wlu_data_near1304.wlu",
+    "sourceOffset": 10440
+  },
+  {
+    "id": "8c19724b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_87",
+    "gamePosition": [
+      -2807.570068359375,
+      102.23799896240234,
+      27.190500259399414
+    ],
+    "mapPosition": [
+      4262.2582701554165,
+      3089.009551297274
+    ],
+    "sourceFile": "wlu_data_near1668.wlu",
+    "sourceOffset": 32750
+  },
+  {
+    "id": "8ceaa2c202000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_97",
+    "gamePosition": [
+      1987.31005859375,
+      -2691.929931640625,
+      65.02609252929688
+    ],
+    "mapPosition": [
+      672.582639717326,
+      997.5784528141623
+    ],
+    "sourceFile": "wlu_data_near561.wlu",
+    "sourceOffset": 21405
+  },
+  {
+    "id": "8d188e6e04000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_258",
+    "gamePosition": [
+      -1494.169921875,
+      -2436.5,
+      47.47740173339844
+    ],
+    "mapPosition": [
+      3278.5260517158895,
+      1188.8244912521338
+    ],
+    "sourceFile": "wlu_data_near638.wlu",
+    "sourceOffset": 19726
+  },
+  {
+    "id": "8db6394005000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_73",
+    "gamePosition": [
+      -405.260009765625,
+      296.9549865722656,
+      16.60409927368164
+    ],
+    "mapPosition": [
+      2464.1866684878664,
+      3234.703653471305
+    ],
+    "sourceFile": "wlu_data_near1790.wlu",
+    "sourceOffset": 15301
+  },
+  {
+    "id": "8ed3985203000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_264",
+    "gamePosition": [
+      720.0440063476562,
+      279.4389953613281,
+      23.79250144958496
+    ],
+    "mapPosition": [
+      1621.8954365956704,
+      3221.572419178173
+    ],
+    "sourceFile": "wlu_data_near1799.wlu",
+    "sourceOffset": 15937
+  },
+  {
+    "id": "8fb6394005000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_74",
+    "gamePosition": [
+      -432.1180114746094,
+      334.24102783203125,
+      15.73439884185791
+    ],
+    "mapPosition": [
+      2484.2994391161424,
+      3262.6115111815952
+    ],
+    "sourceFile": "wlu_data_near1790.wlu",
+    "sourceOffset": 43150
+  },
+  {
+    "id": "90c03f7a05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_78",
+    "gamePosition": [
+      1297.169921875,
+      1512.72998046875,
+      173.87501525878906
+    ],
+    "mapPosition": [
+      1190.2371433275794,
+      4144.638626817154
+    ],
+    "sourceFile": "wlu_data_near2272.wlu",
+    "sourceOffset": 3951
+  },
+  {
+    "id": "9127f54a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_17",
+    "gamePosition": [
+      629.7479858398438,
+      -1063.330078125,
+      13.453999519348145
+    ],
+    "mapPosition": [
+      1689.1347092944184,
+      2216.556397379276
+    ],
+    "sourceFile": "wlu_data_near1226.wlu",
+    "sourceOffset": 17822
+  },
+  {
+    "id": "92c03f7a05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_79",
+    "gamePosition": [
+      962.68896484375,
+      -905.5679931640625,
+      19.912799835205078
+    ],
+    "mapPosition": [
+      1439.9701505441717,
+      2334.629795257206
+    ],
+    "sourceFile": "wlu_data_near1281.wlu",
+    "sourceOffset": 39323
+  },
+  {
+    "id": "92d3985203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_17",
+    "gamePosition": [
+      440.58599853515625,
+      132.3800048828125,
+      39.20009994506836
+    ],
+    "mapPosition": [
+      1831.030916820671,
+      3111.5089264532817
+    ],
+    "sourceFile": "wlu_data_near1745.wlu",
+    "sourceOffset": 7645
+  },
+  {
+    "id": "9327f54a03000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_112",
+    "gamePosition": [
+      751.5180053710938,
+      -631.7470092773438,
+      68.89830017089844
+    ],
+    "mapPosition": [
+      1598.1017520765897,
+      2539.579597878804
+    ],
+    "sourceFile": "wlu_data_near1435.wlu",
+    "sourceOffset": 1556
+  },
+  {
+    "id": "939e313903000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_15",
+    "gamePosition": [
+      -2240.699951171875,
+      474.77203369140625,
+      31.869199752807617
+    ],
+    "mapPosition": [
+      3838.053954481313,
+      3367.8281796070437
+    ],
+    "sourceFile": "wlu_data_near1828.wlu",
+    "sourceOffset": 11595
+  },
+  {
+    "id": "9527f54a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_13",
+    "gamePosition": [
+      706.2520141601562,
+      -337.4360046386719,
+      45.164100646972656
+    ],
+    "mapPosition": [
+      1632.059274425999,
+      2759.8623843684713
+    ],
+    "sourceFile": "wlu_data_near1539.wlu",
+    "sourceOffset": 15763
+  },
+  {
+    "id": "952a7d6d03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_92",
+    "gamePosition": [
+      210.39300537109375,
+      2767.830078125,
+      25.261499404907227
+    ],
+    "mapPosition": [
+      2004.010801293232,
+      5084.059425894457
+    ],
+    "sourceFile": "wlu_data_near2783.wlu",
+    "sourceOffset": 4939
+  },
+  {
+    "id": "957e250a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_50",
+    "gamePosition": [
+      115.822998046875,
+      2579.47998046875,
+      19.00860023498535
+    ],
+    "mapPosition": [
+      2074.747492320928,
+      4943.08745436374
+    ],
+    "sourceFile": "wlu_data_near2730.wlu",
+    "sourceOffset": 28304
+  },
+  {
+    "id": "958d8c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_3",
+    "gamePosition": [
+      1728.35009765625,
+      -759.657958984375,
+      15.550399780273438
+    ],
+    "mapPosition": [
+      866.9127821883736,
+      2443.824215641274
+    ],
+    "sourceFile": "wlu_data_near1391.wlu",
+    "sourceOffset": 15796
+  },
+  {
+    "id": "959e313903000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_236",
+    "gamePosition": [
+      -2409.56005859375,
+      85.068603515625,
+      15.487499237060547
+    ],
+    "mapPosition": [
+      3964.344525769704,
+      3076.1513701338886
+    ],
+    "sourceFile": "wlu_data_near1671.wlu",
+    "sourceOffset": 17035
+  },
+  {
+    "id": "962186b402000080",
+    "name": "SVSM_R_01_SprayCanSet_Easy",
+    "gamePosition": [
+      669.458984375,
+      2557.85009765625,
+      63.806800842285156
+    ],
+    "mapPosition": [
+      1660.3470151358324,
+      4926.887829470956
+    ],
+    "sourceFile": "wlu_data_near2683.wlu",
+    "sourceOffset": 3876
+  },
+  {
+    "id": "96deb58d08000080",
+    "name": "Collectibles.Shazam_Speakers_World.Boathouses_Radio_0",
+    "gamePosition": [
+      381.2850036621094,
+      -2989.60009765625,
+      14.888999938964844
+    ],
+    "mapPosition": [
+      1874.610679847424,
+      774.81241051093
+    ],
+    "sourceFile": "wlu_data_near444.wlu",
+    "sourceOffset": 13941
+  },
+  {
+    "id": "9727f54a03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_238",
+    "gamePosition": [
+      512.6659545898438,
+      -348.4720153808594,
+      49.7400016784668
+    ],
+    "mapPosition": [
+      1776.955011347696,
+      2751.605929668838
+    ],
+    "sourceFile": "wlu_data_near1538.wlu",
+    "sourceOffset": 10783
+  },
+  {
+    "id": "978d8c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_4",
+    "gamePosition": [
+      123.55900573730469,
+      635.6519775390625,
+      25.14200210571289
+    ],
+    "mapPosition": [
+      2068.4547441522545,
+      3488.1971004132656
+    ],
+    "sourceFile": "wlu_data_near1898.wlu",
+    "sourceOffset": 1189
+  },
+  {
+    "id": "998d8c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_5",
+    "gamePosition": [
+      352.2279968261719,
+      -239.3179931640625,
+      33.84980010986328
+    ],
+    "mapPosition": [
+      1897.0705550958962,
+      2833.307070837413
+    ],
+    "sourceFile": "wlu_data_near1588.wlu",
+    "sourceOffset": 2286
+  },
+  {
+    "id": "9a0e600205000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_71",
+    "gamePosition": [
+      -1287.18994140625,
+      3054.81005859375,
+      18.805097579956055
+    ],
+    "mapPosition": [
+      3125.0213453523324,
+      5298.882419142842
+    ],
+    "sourceFile": "wlu_data_near2875.wlu",
+    "sourceOffset": 13322
+  },
+  {
+    "id": "9a3e3ade04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_66",
+    "gamePosition": [
+      -1454.4400634765625,
+      -2504.2099609375,
+      18.185699462890625
+    ],
+    "mapPosition": [
+      3248.7708718266895,
+      1138.1451064510798
+    ],
+    "sourceFile": "wlu_data_near638.wlu",
+    "sourceOffset": 7773
+  },
+  {
+    "id": "9a95e0b204000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_140",
+    "gamePosition": [
+      1511.860107421875,
+      -555.7900390625,
+      23.07309913635254
+    ],
+    "mapPosition": [
+      1029.0075835010887,
+      2596.416590643447
+    ],
+    "sourceFile": "wlu_data_near1441.wlu",
+    "sourceOffset": 12505
+  },
+  {
+    "id": "9ad3985203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_22",
+    "gamePosition": [
+      507.864990234375,
+      234.14700317382812,
+      13.108100891113281
+    ],
+    "mapPosition": [
+      1780.6990928904183,
+      3187.676857406955
+    ],
+    "sourceFile": "wlu_data_near1745.wlu",
+    "sourceOffset": 17779
+  },
+  {
+    "id": "9ae8759c02000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_22",
+    "gamePosition": [
+      -1569.7899169921875,
+      -1510.1500244140625,
+      18.580900192260742
+    ],
+    "mapPosition": [
+      3335.3668018757694,
+      1882.1678651350185
+    ],
+    "sourceFile": "wlu_data_near1053.wlu",
+    "sourceOffset": 21375
+  },
+  {
+    "id": "9c2186b402000080",
+    "name": "SVSM_R_02_BlackSuitcase_Hard",
+    "gamePosition": [
+      591.7770385742188,
+      2627.670166015625,
+      47.58330154418945
+    ],
+    "mapPosition": [
+      1718.5097647708385,
+      4979.14727071708
+    ],
+    "sourceFile": "wlu_data_near2734.wlu",
+    "sourceOffset": 1588
+  },
+  {
+    "id": "9dd5de5707000080",
+    "name": "Collectibles.EncryptedDrive_PickupObject.EncryptedDrive_PickupObject_UniqueContainer_0",
+    "gamePosition": [
+      1273.340087890625,
+      1528.3800048828125,
+      160.02500915527344
+    ],
+    "mapPosition": [
+      1208.0777477466193,
+      4156.352593197515
+    ],
+    "sourceFile": "wlu_data_near2271.wlu",
+    "sourceOffset": 10907
+  },
+  {
+    "id": "a02186b402000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_52",
+    "gamePosition": [
+      764.467041015625,
+      2346.050048828125,
+      85.9468002319336
+    ],
+    "mapPosition": [
+      1589.1790293490192,
+      4768.360799395049
+    ],
+    "sourceFile": "wlu_data_near2631.wlu",
+    "sourceOffset": 5445
+  },
+  {
+    "id": "a0d3985203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_37",
+    "gamePosition": [
+      450.37200927734375,
+      587.9409790039062,
+      32.46550369262695
+    ],
+    "mapPosition": [
+      1823.823853633056,
+      3452.480886475601
+    ],
+    "sourceFile": "wlu_data_near1901.wlu",
+    "sourceOffset": 16633
+  },
+  {
+    "id": "a1ff545405000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_75",
+    "gamePosition": [
+      -189.15200805664062,
+      1440.22998046875,
+      16.349000930786133
+    ],
+    "mapPosition": [
+      2302.7259445963173,
+      4090.4026737254353
+    ],
+    "sourceFile": "wlu_data_near2260.wlu",
+    "sourceOffset": 16331
+  },
+  {
+    "id": "a2ad9bb802000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_3",
+    "gamePosition": [
+      2459.610107421875,
+      -2778.239990234375,
+      77.54070281982422
+    ],
+    "mapPosition": [
+      319.0451533771681,
+      932.9694060725424
+    ],
+    "sourceFile": "wlu_data_near565.wlu",
+    "sourceOffset": 6319
+  },
+  {
+    "id": "a3ba7f2e05000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_143",
+    "gamePosition": [
+      819.0370483398438,
+      453.2960205078125,
+      27.42650032043457
+    ],
+    "mapPosition": [
+      1547.8443716519985,
+      3351.6967280159934
+    ],
+    "sourceFile": "wlu_data_near1852.wlu",
+    "sourceOffset": 807
+  },
+  {
+    "id": "a3ff545405000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_31",
+    "gamePosition": [
+      -159.19300842285156,
+      1446.320068359375,
+      19.477998733520508
+    ],
+    "mapPosition": [
+      2280.3032965286025,
+      4094.960338929385
+    ],
+    "sourceFile": "wlu_data_near2260.wlu",
+    "sourceOffset": 36715
+  },
+  {
+    "id": "a4ad9bb802000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_116",
+    "gamePosition": [
+      2494.330078125,
+      -2808.239990234375,
+      78.93460083007812
+    ],
+    "mapPosition": [
+      293.04960539807655,
+      910.5147589905705
+    ],
+    "sourceFile": "wlu_data_near565.wlu",
+    "sourceOffset": 26330
+  },
+  {
+    "id": "a4d3985203000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_86",
+    "gamePosition": [
+      -834.4320678710938,
+      -581.6320190429688,
+      36.43410110473633
+    ],
+    "mapPosition": [
+      2785.193610959722,
+      2577.1187297672104
+    ],
+    "sourceFile": "wlu_data_near1423.wlu",
+    "sourceOffset": 1363
+  },
+  {
+    "id": "a65eed2203000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_104",
+    "gamePosition": [
+      707.0499877929688,
+      1667.4200439453125,
+      69.25150299072266
+    ],
+    "mapPosition": [
+      1631.9801352811637,
+      4260.430028128807
+    ],
+    "sourceFile": "wlu_data_near2371.wlu",
+    "sourceOffset": 21975
+  },
+  {
+    "id": "a68d7a8708000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_97",
+    "gamePosition": [
+      -828.3150024414062,
+      3176.340087890625,
+      34.50419998168945
+    ],
+    "mapPosition": [
+      2781.586228657641,
+      5389.834974441203
+    ],
+    "sourceFile": "wlu_data_near2931.wlu",
+    "sourceOffset": 79234
+  },
+  {
+    "id": "a85eed2203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_1",
+    "gamePosition": [
+      841.5800170898438,
+      897.010009765625,
+      31.11720085144043
+    ],
+    "mapPosition": [
+      1531.0857016100485,
+      3683.80137712305
+    ],
+    "sourceFile": "wlu_data_near2060.wlu",
+    "sourceOffset": 25387
+  },
+  {
+    "id": "a88d7a8708000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_98",
+    "gamePosition": [
+      -2166.780029296875,
+      -541.0850219726562,
+      15.51360034942627
+    ],
+    "mapPosition": [
+      3782.462571569592,
+      2607.4917835695405
+    ],
+    "sourceFile": "wlu_data_near1413.wlu",
+    "sourceOffset": 22271
+  },
+  {
+    "id": "a8c23a5405000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_31",
+    "gamePosition": [
+      312.8219909667969,
+      -676.9010009765625,
+      28.310699462890625
+    ],
+    "mapPosition": [
+      1926.4527427089872,
+      2505.7915723713936
+    ],
+    "sourceFile": "wlu_data_near1380.wlu",
+    "sourceOffset": 9425
+  },
+  {
+    "id": "a8cd8fb902000080",
+    "name": "SVPA_FZ_03_BrownPaperBag_Easy_Night",
+    "gamePosition": [
+      891.8330078125,
+      2528.429931640625,
+      70.93339538574219
+    ],
+    "mapPosition": [
+      1493.8931173572241,
+      4904.863649940848
+    ],
+    "sourceFile": "wlu_data_near2684.wlu",
+    "sourceOffset": 8921
+  },
+  {
+    "id": "aa14eec404000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_25",
+    "gamePosition": [
+      821.885009765625,
+      920.737060546875,
+      26.94499969482422
+    ],
+    "mapPosition": [
+      1545.8334880409975,
+      3701.560649903101
+    ],
+    "sourceFile": "wlu_data_sf_08_mission_central_hma_hackerspace.wlu",
+    "sourceOffset": 4979
+  },
+  {
+    "id": "aa1a724b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_67",
+    "gamePosition": [
+      -2521.419921875,
+      -15.794300079345703,
+      26.710201263427734
+    ],
+    "mapPosition": [
+      4048.0452329783125,
+      3000.6609597590514
+    ],
+    "sourceFile": "wlu_data_near1618.wlu",
+    "sourceOffset": 27844
+  },
+  {
+    "id": "aa1f57cb09000080",
+    "name": "Yacht_Collectibles.Discoverable_PickupObject_Interactive.SportBag",
+    "gamePosition": [
+      1320.510009765625,
+      -1681.360107421875,
+      24.755098342895508
+    ],
+    "mapPosition": [
+      1171.9416656566411,
+      1753.9686504025062
+    ],
+    "sourceFile": "wlu_data_near972.wlu",
+    "sourceOffset": 46913
+  },
+  {
+    "id": "aacd8fb902000080",
+    "name": "SVPA_FZ_07_BrownPaperbag_Easy",
+    "gamePosition": [
+      146.3040008544922,
+      2841.409912109375,
+      21.683700561523438
+    ],
+    "mapPosition": [
+      2052.0002465421385,
+      5139.132671001185
+    ],
+    "sourceFile": "wlu_data_near2835.wlu",
+    "sourceOffset": 2259
+  },
+  {
+    "id": "abe2847502000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_11",
+    "gamePosition": [
+      1433.239990234375,
+      -628.3179931640625,
+      36.08700180053711
+    ],
+    "mapPosition": [
+      1087.8357627233686,
+      2542.1333184266955
+    ],
+    "sourceFile": "wlu_data_near1441.wlu",
+    "sourceOffset": 1812
+  },
+  {
+    "id": "ac5eed2203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_4",
+    "gamePosition": [
+      794.4409790039062,
+      1315.4200439453125,
+      65.01229858398438
+    ],
+    "mapPosition": [
+      1566.477266538376,
+      3996.9681693022503
+    ],
+    "sourceFile": "wlu_data_near2216.wlu",
+    "sourceOffset": 7250
+  },
+  {
+    "id": "adcb86b402000080",
+    "name": "SVS_FZ_03_SportBag_Medium",
+    "gamePosition": [
+      16.116201400756836,
+      3083.39013671875,
+      18.99260139465332
+    ],
+    "mapPosition": [
+      2149.5079649284407,
+      5320.249212323028
+    ],
+    "sourceFile": "wlu_data_near2938.wlu",
+    "sourceOffset": 8745
+  },
+  {
+    "id": "afa4e91e03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_19",
+    "gamePosition": [
+      -1821.2899169921875,
+      -1010.1900024414062,
+      18.884899139404297
+    ],
+    "mapPosition": [
+      3523.7430142803314,
+      2256.3759261201194
+    ],
+    "sourceFile": "wlu_data_near1259.wlu",
+    "sourceOffset": 5103
+  },
+  {
+    "id": "b1a9da4503000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_17",
+    "gamePosition": [
+      410.9529724121094,
+      -2131.35009765625,
+      20.920700073242188
+    ],
+    "mapPosition": [
+      1852.6261026045468,
+      1417.1832573725424
+    ],
+    "sourceFile": "wlu_data_near809.wlu",
+    "sourceOffset": 12620
+  },
+  {
+    "id": "b3a9da4503000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_13",
+    "gamePosition": [
+      365.3079833984375,
+      -2136.489990234375,
+      19.797700881958008
+    ],
+    "mapPosition": [
+      1886.7899125832264,
+      1413.337075695834
+    ],
+    "sourceFile": "wlu_data_near808.wlu",
+    "sourceOffset": 44751
+  },
+  {
+    "id": "b45eed2203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_2",
+    "gamePosition": [
+      824.8350219726562,
+      1258.9600830078125,
+      55.5
+    ],
+    "mapPosition": [
+      1543.712824184881,
+      3954.70920807343
+    ],
+    "sourceFile": "wlu_data_near2164.wlu",
+    "sourceOffset": 20568
+  },
+  {
+    "id": "b4d2af5a03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_75",
+    "gamePosition": [
+      2176.4111328125,
+      -1307.3966064453125,
+      117.85792541503906
+    ],
+    "mapPosition": [
+      531.3988722427825,
+      2033.8517666173352
+    ],
+    "sourceFile": "wlu_data_near1135.wlu",
+    "sourceOffset": 1302
+  },
+  {
+    "id": "b5a9da4503000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_18",
+    "gamePosition": [
+      382.0360107421875,
+      -2147.77001953125,
+      13.209099769592285
+    ],
+    "mapPosition": [
+      1874.2661186823561,
+      1404.894037585327
+    ],
+    "sourceFile": "wlu_data_near808.wlu",
+    "sourceOffset": 13830
+  },
+  {
+    "id": "b7a4e91e03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_3",
+    "gamePosition": [
+      -1987.050048828125,
+      -1191.030029296875,
+      17.003299713134766
+    ],
+    "mapPosition": [
+      3647.7672424348393,
+      2121.0263261713294
+    ],
+    "sourceFile": "wlu_data_near1154.wlu",
+    "sourceOffset": 10540
+  },
+  {
+    "id": "b7a9da4503000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_14",
+    "gamePosition": [
+      274.9869689941406,
+      -2084.39990234375,
+      19.965797424316406
+    ],
+    "mapPosition": [
+      1954.408385234076,
+      1452.3264569054757
+    ],
+    "sourceFile": "wlu_data_near808.wlu",
+    "sourceOffset": 31428
+  },
+  {
+    "id": "b7cd8fb902000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_59",
+    "gamePosition": [
+      91.55120086669922,
+      1453.2698974609375,
+      15.837900161743164
+    ],
+    "mapPosition": [
+      2092.6237987076647,
+      4100.157351620611
+    ],
+    "sourceFile": "wlu_data_near2262.wlu",
+    "sourceOffset": 22246
+  },
+  {
+    "id": "b8d2af5a03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_248",
+    "gamePosition": [
+      1400.739990234375,
+      1395.669921875,
+      141.02999877929688
+    ],
+    "mapPosition": [
+      1112.6850021880814,
+      4057.0211483543935
+    ],
+    "sourceFile": "wlu_data_near2220.wlu",
+    "sourceOffset": 19154
+  },
+  {
+    "id": "b9cd8fb902000080",
+    "name": "SVFO_FZ_02_Blacksuitcase",
+    "gamePosition": [
+      -335.75,
+      2597.380126953125,
+      17.925199508666992
+    ],
+    "mapPosition": [
+      2412.753162786859,
+      4956.493582606149
+    ],
+    "sourceFile": "wlu_data_near2727.wlu",
+    "sourceOffset": 3395
+  },
+  {
+    "id": "ba5eed2203000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_68",
+    "gamePosition": [
+      787.4910278320312,
+      776.884033203125,
+      42.665401458740234
+    ],
+    "mapPosition": [
+      1571.5401032355041,
+      3593.8921179954154
+    ],
+    "sourceFile": "wlu_data_near2008.wlu",
+    "sourceOffset": 25356
+  },
+  {
+    "id": "ba7e144b04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_56",
+    "gamePosition": [
+      1168.1099853515625,
+      -1185.5899658203125,
+      14.705699920654297
+    ],
+    "mapPosition": [
+      1286.1407585997042,
+      2125.0388678807617
+    ],
+    "sourceFile": "wlu_data_near1179.wlu",
+    "sourceOffset": 191
+  },
+  {
+    "id": "bad2af5a03000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_91",
+    "gamePosition": [
+      1245.6500244140625,
+      1802.0699462890625,
+      139.5570068359375
+    ],
+    "mapPosition": [
+      1228.8744111495105,
+      4361.200874379561
+    ],
+    "sourceFile": "wlu_data_near2427.wlu",
+    "sourceOffset": 3305
+  },
+  {
+    "id": "baeb51ba02000080",
+    "name": "Collectibles.EncryptedDrive_Hackable.EncryptedDrive_Hackable_UniqueContainer_1",
+    "gamePosition": [
+      1028.8800048828125,
+      -114.53199768066406,
+      50.548500061035156
+    ],
+    "mapPosition": [
+      1390.6307921905668,
+      2926.692524233174
+    ],
+    "sourceFile": "wlu_data_near1646.wlu",
+    "sourceOffset": 21418
+  },
+  {
+    "id": "bc7e144b04000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_254",
+    "gamePosition": [
+      964.8469848632812,
+      -909.447021484375,
+      19.226701736450195
+    ],
+    "mapPosition": [
+      1438.3538764768227,
+      2331.7264319073774
+    ],
+    "sourceFile": "wlu_data_near1281.wlu",
+    "sourceOffset": 20494
+  },
+  {
+    "id": "bd4b9bb902000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_10",
+    "gamePosition": [
+      649.9110107421875,
+      -439.6090087890625,
+      60.04670333862305
+    ],
+    "mapPosition": [
+      1674.203941770621,
+      2683.3903665134003
+    ],
+    "sourceFile": "wlu_data_near1487.wlu",
+    "sourceOffset": 23183
+  },
+  {
+    "id": "beb37f2e05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_83",
+    "gamePosition": [
+      255.93399047851562,
+      -618.2059936523438,
+      14.931300163269043
+    ],
+    "mapPosition": [
+      1969.0484110019925,
+      2549.723887823049
+    ],
+    "sourceFile": "wlu_data_near1432.wlu",
+    "sourceOffset": 1888
+  },
+  {
+    "id": "c05b1a9e06000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_284",
+    "gamePosition": [
+      2151.0400390625,
+      -2440.860107421875,
+      88.89339447021484
+    ],
+    "mapPosition": [
+      550.0961242406746,
+      1185.4927438777088
+    ],
+    "sourceFile": "wlu_data_near666.wlu",
+    "sourceOffset": 22319
+  },
+  {
+    "id": "c091d3e404000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_67",
+    "gamePosition": [
+      971.1079711914062,
+      174.30101013183594,
+      37.5973014831543
+    ],
+    "mapPosition": [
+      1433.947634342737,
+      3142.875447928836
+    ],
+    "sourceFile": "wlu_data_near1749.wlu",
+    "sourceOffset": 12141
+  },
+  {
+    "id": "c15f5f7405000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_77",
+    "gamePosition": [
+      -2712.590087890625,
+      1235.340087890625,
+      16.78350067138672
+    ],
+    "mapPosition": [
+      4191.458880333378,
+      3937.0967639477312
+    ],
+    "sourceFile": "wlu_data_near2136.wlu",
+    "sourceOffset": 13036
+  },
+  {
+    "id": "c193123808000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox.E_Egg_1",
+    "gamePosition": [
+      259.8809814453125,
+      -619.1009521484375,
+      15.099900245666504
+    ],
+    "mapPosition": [
+      1966.0938687210657,
+      2549.053967327309
+    ],
+    "sourceFile": "wlu_data_easteregg1_progression.wlu",
+    "sourceOffset": 222
+  },
+  {
+    "id": "c2b40b3305000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_30",
+    "gamePosition": [
+      -370.468994140625,
+      2009.260009765625,
+      24.96339988708496
+    ],
+    "mapPosition": [
+      2438.5882307689244,
+      4516.306007694303
+    ],
+    "sourceFile": "wlu_data_near2467.wlu",
+    "sourceOffset": 14967
+  },
+  {
+    "id": "c39662be04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_48",
+    "gamePosition": [
+      484.7330017089844,
+      2741.070068359375,
+      18.962499618530273
+    ],
+    "mapPosition": [
+      1798.6612150486906,
+      5064.025309857776
+    ],
+    "sourceFile": "wlu_data_near2785.wlu",
+    "sourceOffset": 14474
+  },
+  {
+    "id": "c9a8253205000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_279",
+    "gamePosition": [
+      1187.9300537109375,
+      882.989013671875,
+      49
+    ],
+    "mapPosition": [
+      1271.8401069669035,
+      3673.3006362105725
+    ],
+    "sourceFile": "wlu_data_near2011.wlu",
+    "sourceOffset": 3466
+  },
+  {
+    "id": "c9c69d7704000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_8",
+    "gamePosition": [
+      -1801.56005859375,
+      -732.405029296875,
+      22.790700912475586
+    ],
+    "mapPosition": [
+      3509.0470657060882,
+      2464.288312324589
+    ],
+    "sourceFile": "wlu_data_near1363.wlu",
+    "sourceOffset": 20806
+  },
+  {
+    "id": "c9e060be04000080",
+    "name": "SVSM_R_10_SprayCanSet",
+    "gamePosition": [
+      836.7440185546875,
+      2525.9599609375,
+      72.68529510498047
+    ],
+    "mapPosition": [
+      1535.126423418801,
+      4903.0159925255975
+    ],
+    "sourceFile": "wlu_data_near2684.wlu",
+    "sourceOffset": 4999
+  },
+  {
+    "id": "cbbefda707000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_86",
+    "gamePosition": [
+      -2442.419921875,
+      1804.360107421875,
+      14.776598930358887
+    ],
+    "mapPosition": [
+      3989.384375063071,
+      4362.984139914364
+    ],
+    "sourceFile": "wlu_data_near2398.wlu",
+    "sourceOffset": 1604
+  },
+  {
+    "id": "cbc69d7704000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_9",
+    "gamePosition": [
+      -2178.190185546875,
+      -706.6719970703125,
+      26.469999313354492
+    ],
+    "mapPosition": [
+      3790.960244689233,
+      2483.555688127418
+    ],
+    "sourceFile": "wlu_data_near1360.wlu",
+    "sourceOffset": 54493
+  },
+  {
+    "id": "d13e7db702000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_6",
+    "gamePosition": [
+      1190.3699951171875,
+      -288.2869873046875,
+      80.40730285644531
+    ],
+    "mapPosition": [
+      1269.7111095795267,
+      2796.6397011410945
+    ],
+    "sourceFile": "wlu_data_near1543.wlu",
+    "sourceOffset": 12523
+  },
+  {
+    "id": "d1c69d7704000080",
+    "name": "Collectibles.WiFiSniffer_Interactive_11",
+    "gamePosition": [
+      -2679.52001953125,
+      -92.50569915771484,
+      35.298500061035156
+    ],
+    "mapPosition": [
+      4166.362859713188,
+      2943.248009341436
+    ],
+    "sourceFile": "wlu_data_near1617.wlu",
+    "sourceOffset": 14653
+  },
+  {
+    "id": "d1ff11d104000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_58",
+    "gamePosition": [
+      1833.35009765625,
+      -144.9669952392578,
+      32.98990249633789
+    ],
+    "mapPosition": [
+      788.479457670453,
+      2903.8978621240512
+    ],
+    "sourceFile": "wlu_data_near1600.wlu",
+    "sourceOffset": 6060
+  },
+  {
+    "id": "d3c69d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_21",
+    "gamePosition": [
+      -2573.670166015625,
+      282.3110046386719,
+      21.278799057006836
+    ],
+    "mapPosition": [
+      4087.2314284587574,
+      3223.783783844408
+    ],
+    "sourceFile": "wlu_data_near1773.wlu",
+    "sourceOffset": 14362
+  },
+  {
+    "id": "d5c69d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_42",
+    "gamePosition": [
+      -1888.1300048828125,
+      160.95199584960938,
+      25.182701110839844
+    ],
+    "mapPosition": [
+      3574.0752949009625,
+      3132.9377722584827
+    ],
+    "sourceFile": "wlu_data_near1727.wlu",
+    "sourceOffset": 978
+  },
+  {
+    "id": "d683fdb402000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_93",
+    "gamePosition": [
+      1793.510009765625,
+      2609.6201171875,
+      46.249900817871094
+    ],
+    "mapPosition": [
+      819.0115495779903,
+      4965.614879018174
+    ],
+    "sourceFile": "wlu_data_near2744.wlu",
+    "sourceOffset": 1372
+  },
+  {
+    "id": "d6bbb74a04000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_254",
+    "gamePosition": [
+      1450.3800048828125,
+      -407.30999755859375,
+      37.359397888183594
+    ],
+    "mapPosition": [
+      1075.0636308505489,
+      2707.5500855801056
+    ],
+    "sourceFile": "wlu_data_near1493.wlu",
+    "sourceOffset": 30784
+  },
+  {
+    "id": "d7c69d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_40",
+    "gamePosition": [
+      -2368.330078125,
+      621.125,
+      18.969999313354492
+    ],
+    "mapPosition": [
+      3933.622548387044,
+      3477.370870351033
+    ],
+    "sourceFile": "wlu_data_near1879.wlu",
+    "sourceOffset": 1198
+  },
+  {
+    "id": "d8bbb74a04000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_128",
+    "gamePosition": [
+      1486.820068359375,
+      -390.0050048828125,
+      30.026901245117188
+    ],
+    "mapPosition": [
+      1047.7928242143068,
+      2720.5016101734286
+    ],
+    "sourceFile": "wlu_data_near1493.wlu",
+    "sourceOffset": 16444
+  },
+  {
+    "id": "d901b7b004000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_23",
+    "gamePosition": [
+      821.4700317382812,
+      918.0079956054688,
+      26.932401657104492
+    ],
+    "mapPosition": [
+      1546.1433925499687,
+      3699.5180439055903
+    ],
+    "sourceFile": "wlu_data_sf_08_mission_central_hma_hackerspace.wlu",
+    "sourceOffset": 4632
+  },
+  {
+    "id": "db948c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_9",
+    "gamePosition": [
+      605.760986328125,
+      741.5770263671875,
+      24.135900497436523
+    ],
+    "mapPosition": [
+      1707.55537326282,
+      3567.469412644984
+    ],
+    "sourceFile": "wlu_data_near1954.wlu",
+    "sourceOffset": 13743
+  },
+  {
+    "id": "dd948c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_10",
+    "gamePosition": [
+      -196.90499877929688,
+      250.79798889160156,
+      23.453899383544922
+    ],
+    "mapPosition": [
+      2308.2216342584347,
+      3200.1527784239197
+    ],
+    "sourceFile": "wlu_data_near1740.wlu",
+    "sourceOffset": 31558
+  },
+  {
+    "id": "de83fdb402000080",
+    "name": "SVP_FZ_01_SportBag_Compound",
+    "gamePosition": [
+      729.8709716796875,
+      3358.97998046875,
+      47.970401763916016
+    ],
+    "mapPosition": [
+      1615.3358692425813,
+      5526.505603680584
+    ],
+    "sourceFile": "wlu_data_near3047.wlu",
+    "sourceOffset": 28057
+  },
+  {
+    "id": "df948c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_11",
+    "gamePosition": [
+      -2478.929931640625,
+      -110.71800231933594,
+      18.243602752685547
+    ],
+    "mapPosition": [
+      4016.217069418484,
+      2929.6129485599217
+    ],
+    "sourceFile": "wlu_data_near1618.wlu",
+    "sourceOffset": 34454
+  },
+  {
+    "id": "dfd3074605000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_94",
+    "gamePosition": [
+      -51.71080017089844,
+      2633.16015625,
+      15.743800163269043
+    ],
+    "mapPosition": [
+      2200.1599146706812,
+      4983.268410996079
+    ],
+    "sourceFile": "wlu_data_near2729.wlu",
+    "sourceOffset": 14082
+  },
+  {
+    "id": "e05d0c7304000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_135",
+    "gamePosition": [
+      30.778799057006836,
+      951.5579833984375,
+      19.929000854492188
+    ],
+    "mapPosition": [
+      2137.982096371937,
+      3724.643913586965
+    ],
+    "sourceFile": "wlu_data_near2054.wlu",
+    "sourceOffset": 22474
+  },
+  {
+    "id": "e0ad9bb802000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_100",
+    "gamePosition": [
+      772.2470092773438,
+      -2852.919921875,
+      13.235499382019043
+    ],
+    "mapPosition": [
+      1582.0121069807706,
+      877.105616908927
+    ],
+    "sourceFile": "wlu_data_near500.wlu",
+    "sourceOffset": 2264
+  },
+  {
+    "id": "e0dfe1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_60",
+    "gamePosition": [
+      -1436.7799072265625,
+      -2537.64013671875,
+      35.52619934082031
+    ],
+    "mapPosition": [
+      3235.543657656905,
+      1113.1234074854528
+    ],
+    "sourceFile": "wlu_data_near638.wlu",
+    "sourceOffset": 21105
+  },
+  {
+    "id": "e0f0d8ab05000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_61",
+    "gamePosition": [
+      873.6609497070312,
+      -575.8419799804688,
+      37.355098724365234
+    ],
+    "mapPosition": [
+      1506.6925702563885,
+      2581.4203510597818
+    ],
+    "sourceFile": "wlu_data_near1436.wlu",
+    "sourceOffset": 18725
+  },
+  {
+    "id": "e13e7db702000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_7",
+    "gamePosition": [
+      1418.5400390625,
+      -15.711800575256348,
+      48.10070037841797
+    ],
+    "mapPosition": [
+      1098.9969564059809,
+      3000.6488280117233
+    ],
+    "sourceFile": "wlu_data_near1649.wlu",
+    "sourceOffset": 7702
+  },
+  {
+    "id": "e144e1c103000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable.ctOSSecurityBreach_Hackable_UniqueContainer_1",
+    "gamePosition": [
+      -1253.550048828125,
+      3261.66015625,
+      42.64870071411133
+    ],
+    "mapPosition": [
+      3099.8954449696007,
+      5453.702164087095
+    ],
+    "sourceFile": "wlu_data_near2980.wlu",
+    "sourceOffset": 13367
+  },
+  {
+    "id": "e2a9496506000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_146",
+    "gamePosition": [
+      -2338.070068359375,
+      -51.1702995300293,
+      42.15049743652344
+    ],
+    "mapPosition": [
+      3910.7992709299133,
+      2974.179769976947
+    ],
+    "sourceFile": "wlu_data_near1619.wlu",
+    "sourceOffset": 5870
+  },
+  {
+    "id": "e2dfe1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_51",
+    "gamePosition": [
+      -1911.969970703125,
+      -2031.52001953125,
+      19.335899353027344
+    ],
+    "mapPosition": [
+      3591.352808479296,
+      1491.9462880953292
+    ],
+    "sourceFile": "wlu_data_near843.wlu",
+    "sourceOffset": 7291
+  },
+  {
+    "id": "e332f9df02000080",
+    "name": "SVPA_R_06_Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_59",
+    "gamePosition": [
+      170.58900451660156,
+      2439.14013671875,
+      22.285799026489258
+    ],
+    "mapPosition": [
+      2033.719029665452,
+      4838.04675092843
+    ],
+    "sourceFile": "wlu_data_near2679.wlu",
+    "sourceOffset": 29874
+  },
+  {
+    "id": "e3948c2d08000080",
+    "name": "Collectibles.garden_gnome_02_bk_13",
+    "gamePosition": [
+      1051.1099853515625,
+      87.01689910888672,
+      40.288002014160156
+    ],
+    "mapPosition": [
+      1374.0438069837585,
+      3077.544711688503
+    ],
+    "sourceFile": "wlu_data_sf_03_pawn_01.wlu",
+    "sourceOffset": 3660
+  },
+  {
+    "id": "e4dfe1ce04000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_268",
+    "gamePosition": [
+      -1675.81005859375,
+      -1587.1400146484375,
+      15.352300643920898
+    ],
+    "mapPosition": [
+      3414.7026645933856,
+      1824.5454219869334
+    ],
+    "sourceFile": "wlu_data_near1000.wlu",
+    "sourceOffset": 19947
+  },
+  {
+    "id": "e532108b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_90",
+    "gamePosition": [
+      -2476.580078125,
+      -1166,
+      44.86980056762695
+    ],
+    "mapPosition": [
+      4014.185480429467,
+      2139.769644841773
+    ],
+    "sourceFile": "wlu_data_near1150.wlu",
+    "sourceOffset": 8504
+  },
+  {
+    "id": "e6148e6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_85",
+    "gamePosition": [
+      1625.4400634765625,
+      -2883.72998046875,
+      10.094799995422363
+    ],
+    "mapPosition": [
+      943.3916839942867,
+      854.0293205416433
+    ],
+    "sourceFile": "wlu_data_near506.wlu",
+    "sourceOffset": 32059
+  },
+  {
+    "id": "e6d7d5b304000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_49",
+    "gamePosition": [
+      1528.0699462890625,
+      1498.169921875,
+      153.489990234375
+    ],
+    "mapPosition": [
+      1017.4053997038874,
+      4133.736580515748
+    ],
+    "sourceFile": "wlu_data_near2273.wlu",
+    "sourceOffset": 31237
+  },
+  {
+    "id": "e732108b06000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_91",
+    "gamePosition": [
+      -2484.840087890625,
+      -944.2109985351562,
+      31.24570083618164
+    ],
+    "mapPosition": [
+      4020.4253930372283,
+      2305.771445030785
+    ],
+    "sourceFile": "wlu_data_near1254.wlu",
+    "sourceOffset": 31077
+  },
+  {
+    "id": "e7f1681f03000080",
+    "name": "SVS_R_07_BrownPaperBag_Easy",
+    "gamePosition": [
+      -57.423301696777344,
+      2789.64013671875,
+      31.834699630737305
+    ],
+    "mapPosition": [
+      2204.4761462641227,
+      5100.388546803431
+    ],
+    "sourceFile": "wlu_data_near2781.wlu",
+    "sourceOffset": 7482
+  },
+  {
+    "id": "e8148e6e04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_35",
+    "gamePosition": [
+      1882.8900146484375,
+      -2903.10009765625,
+      77.91170501708984
+    ],
+    "mapPosition": [
+      750.6861561280834,
+      839.5266085051762
+    ],
+    "sourceFile": "wlu_data_near508.wlu",
+    "sourceOffset": 13978
+  },
+  {
+    "id": "e8c1876c03000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_4",
+    "gamePosition": [
+      2384.150146484375,
+      54.20750045776367,
+      35.38630294799805
+    ],
+    "mapPosition": [
+      376.25873668545773,
+      3052.9629783800974
+    ],
+    "sourceFile": "wlu_data_near1708.wlu",
+    "sourceOffset": 4179
+  },
+  {
+    "id": "e8c79d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_41",
+    "gamePosition": [
+      -2773.2099609375,
+      644.7020263671875,
+      17.00040054321289
+    ],
+    "mapPosition": [
+      4236.680028300136,
+      3495.0250776432645
+    ],
+    "sourceFile": "wlu_data_near1928.wlu",
+    "sourceOffset": 27771
+  },
+  {
+    "id": "e8d7d5b304000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_50",
+    "gamePosition": [
+      1657.6300048828125,
+      1727.699951171875,
+      130.11500549316406
+    ],
+    "mapPosition": [
+      920.489402178457,
+      4305.529696656431
+    ],
+    "sourceFile": "wlu_data_near2378.wlu",
+    "sourceOffset": 7442
+  },
+  {
+    "id": "e8dfe1ce04000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_53",
+    "gamePosition": [
+      -2030.330078125,
+      -1522.0400390625,
+      16.53820037841797
+    ],
+    "mapPosition": [
+      3680.0766681385912,
+      1873.2772228611987
+    ],
+    "sourceFile": "wlu_data_near1050.wlu",
+    "sourceOffset": 63203
+  },
+  {
+    "id": "eb3e7db702000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_10",
+    "gamePosition": [
+      798.552001953125,
+      -35.859596252441406,
+      28.19300079345703
+    ],
+    "mapPosition": [
+      1563.0509488462399,
+      2985.580502864149
+    ],
+    "sourceFile": "wlu_data_near1644.wlu",
+    "sourceOffset": 11050
+  },
+  {
+    "id": "ebc495d605000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_83",
+    "gamePosition": [
+      1337.320068359375,
+      1911.9200439453125,
+      150.843994140625
+    ],
+    "mapPosition": [
+      1160.2880462709472,
+      4443.418277335624
+    ],
+    "sourceFile": "wlu_data_near2428.wlu",
+    "sourceOffset": 6316
+  },
+  {
+    "id": "ec148e6e04000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_107",
+    "gamePosition": [
+      1423.830078125,
+      -2765.919921875,
+      33.01009750366211
+    ],
+    "mapPosition": [
+      1094.3266048803696,
+      942.2099872934177
+    ],
+    "sourceFile": "wlu_data_near557.wlu",
+    "sourceOffset": 6942
+  },
+  {
+    "id": "ec5ee0c103000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_0",
+    "gamePosition": [
+      332.8699951171875,
+      -75.02850341796875,
+      8.241729736328125
+    ],
+    "mapPosition": [
+      1911.6024212570996,
+      2956.2726188617908
+    ],
+    "sourceFile": "wlu_data_near1640.wlu",
+    "sourceOffset": 6464
+  },
+  {
+    "id": "ecc79d7704000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_136",
+    "gamePosition": [
+      -1769.6400146484375,
+      -1426.1600341796875,
+      17.42970085144043
+    ],
+    "mapPosition": [
+      3484.975711490445,
+      1945.0353095271148
+    ],
+    "sourceFile": "wlu_data_near1052.wlu",
+    "sourceOffset": 20313
+  },
+  {
+    "id": "ecfb18ea05000080",
+    "name": "Collectibles.Shazam_Speakers_World.Treehouses_Radio_0",
+    "gamePosition": [
+      843.7950439453125,
+      -3228.880126953125,
+      50.53450012207031
+    ],
+    "mapPosition": [
+      1528.3614516753883,
+      595.7106435012261
+    ],
+    "sourceFile": "wlu_data_near344.wlu",
+    "sourceOffset": 194
+  },
+  {
+    "id": "ed0b950803000080",
+    "name": "Collectibles.EncryptedDrive_Hackable.EncryptedDrive_Hackable_UniqueContainer_0",
+    "gamePosition": [
+      319.0610046386719,
+      -3098.2099609375,
+      22.449501037597656
+    ],
+    "mapPosition": [
+      1921.1570883201432,
+      693.522729324095
+    ],
+    "sourceFile": "wlu_data_near392.wlu",
+    "sourceOffset": 4648
+  },
+  {
+    "id": "eda32bd605000080",
+    "name": "Collectibles.BlackSuitcase_Interactive.BlackSuitcase_Interactive_UniqueContainer_19",
+    "gamePosition": [
+      -102.9219970703125,
+      1046.340087890625,
+      15.286599159240723
+    ],
+    "mapPosition": [
+      2238.081239929562,
+      3795.5876539431342
+    ],
+    "sourceFile": "wlu_data_near2105.wlu",
+    "sourceOffset": 14133
+  },
+  {
+    "id": "ee148e6e04000080",
+    "name": "Collectibles.EncryptedDrive_Hackable_132",
+    "gamePosition": [
+      812.3679809570312,
+      -2833.35009765625,
+      13.854000091552734
+    ],
+    "mapPosition": [
+      1551.9867368466075,
+      891.752223096018
+    ],
+    "sourceFile": "wlu_data_near500.wlu",
+    "sourceOffset": 7235
+  },
+  {
+    "id": "eec79d7704000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_89",
+    "gamePosition": [
+      -2699.68017578125,
+      372.4969787597656,
+      13.987099647521973
+    ],
+    "mapPosition": [
+      4181.572853487768,
+      3291.287330216709
+    ],
+    "sourceFile": "wlu_data_near1772.wlu",
+    "sourceOffset": 59691
+  },
+  {
+    "id": "eef2343308000080",
+    "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_0",
+    "gamePosition": [
+      -2381.75,
+      -743.2640380859375,
+      21.19849967956543
+    ],
+    "mapPosition": [
+      3943.314702653263,
+      2456.1715870372445
+    ],
+    "sourceFile": "wlu_data_near1359.wlu",
+    "sourceOffset": 24128
+  },
+  {
+    "id": "f01c86b402000080",
+    "name": "SVSM_FZ_01_BrownPaperBag_Easy",
+    "gamePosition": [
+      1035.47998046875,
+      2784.530029296875,
+      81.78529357910156
+    ],
+    "mapPosition": [
+      1386.4399734635213,
+      5096.54330891644
+    ],
+    "sourceFile": "wlu_data_near2790.wlu",
+    "sourceOffset": 12976
+  },
+  {
+    "id": "f0c79d7704000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_261",
+    "gamePosition": [
+      -2733.7900390625,
+      1240.2899169921875,
+      20.837600708007812
+    ],
+    "mapPosition": [
+      4207.328259904351,
+      3940.8019429107226
+    ],
+    "sourceFile": "wlu_data_near2136.wlu",
+    "sourceOffset": 7771
+  },
+  {
+    "id": "f0ded57204000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable_109",
+    "gamePosition": [
+      1282.52001953125,
+      568.8140258789062,
+      55.75040054321289
+    ],
+    "mapPosition": [
+      1200.9586027903633,
+      3438.1493981945155
+    ],
+    "sourceFile": "wlu_data_near1908.wlu",
+    "sourceOffset": 13775
+  },
+  {
+    "id": "f13e7db702000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.ClothesBox_9",
+    "gamePosition": [
+      1090.4000244140625,
+      177.23500061035156,
+      47.60329818725586
+    ],
+    "mapPosition": [
+      1344.6586460176077,
+      3145.069204718319
+    ],
+    "sourceFile": "wlu_data_near1750.wlu",
+    "sourceOffset": 9207
+  },
+  {
+    "id": "f1fa99b102000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_78",
+    "gamePosition": [
+      -1161.860107421875,
+      -979.0650024414062,
+      15.581000328063965
+    ],
+    "mapPosition": [
+      3030.1698095929482,
+      2279.659581755516
+    ],
+    "sourceFile": "wlu_data_near1264.wlu",
+    "sourceOffset": 8934
+  },
+  {
+    "id": "f26e10f106000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_92",
+    "gamePosition": [
+      -2784.969970703125,
+      -97.3446044921875,
+      31.906299591064453
+    ],
+    "mapPosition": [
+      4245.290583561314,
+      2939.628227972179
+    ],
+    "sourceFile": "wlu_data_near1616.wlu",
+    "sourceOffset": 6089
+  },
+  {
+    "id": "f2f2343308000080",
+    "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_1",
+    "gamePosition": [
+      -2483.16015625,
+      -1168.3699951171875,
+      45.55780029296875
+    ],
+    "mapPosition": [
+      4019.1100368016005,
+      2137.9959061956292
+    ],
+    "sourceFile": "wlu_data_near1150.wlu",
+    "sourceOffset": 16841
+  },
+  {
+    "id": "f35486c504000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_47",
+    "gamePosition": [
+      349.2660217285156,
+      1065.9500732421875,
+      20.64910125732422
+    ],
+    "mapPosition": [
+      1899.6249225069575,
+      3810.256592549631
+    ],
+    "sourceFile": "wlu_data_near2108.wlu",
+    "sourceOffset": 26119
+  },
+  {
+    "id": "f488170403000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_69",
+    "gamePosition": [
+      -560.3170166015625,
+      2961.4599609375,
+      15.606499671936035
+    ],
+    "mapPosition": [
+      2580.934999988854,
+      5228.999365157539
+    ],
+    "sourceFile": "wlu_data_near2881.wlu",
+    "sourceOffset": 23774
+  },
+  {
+    "id": "f80ae32d03000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_73",
+    "gamePosition": [
+      1017.6599731445312,
+      -651.3499755859375,
+      24.313199996948242
+    ],
+    "mapPosition": [
+      1398.8902154898979,
+      2524.902443079925
+    ],
+    "sourceFile": "wlu_data_near1385.wlu",
+    "sourceOffset": 7281
+  },
+  {
+    "id": "f880323903000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SprayCanSet_13",
+    "gamePosition": [
+      684.0180053710938,
+      -2994.840087890625,
+      19.93779945373535
+    ],
+    "mapPosition": [
+      1648.0145753408476,
+      770.8847765044425
+    ],
+    "sourceFile": "wlu_data_near447.wlu",
+    "sourceOffset": 1184
+  },
+  {
+    "id": "f883ee3b04000080",
+    "name": "Collectibles.BlackSuitcase_Interactive_253",
+    "gamePosition": [
+      672.115966796875,
+      1407.7899169921875,
+      59.02050018310547
+    ],
+    "mapPosition": [
+      1658.0610462825773,
+      4066.1062218361294
+    ],
+    "sourceFile": "wlu_data_near2267.wlu",
+    "sourceOffset": 12231
+  },
+  {
+    "id": "f97dbb6203000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_26",
+    "gamePosition": [
+      307.31201171875,
+      -588.5070190429688,
+      28.54920196533203
+    ],
+    "mapPosition": [
+      1930.5997906060118,
+      2571.951613014051
+    ],
+    "sourceFile": "wlu_data_near1432.wlu",
+    "sourceOffset": 5744
+  },
+  {
+    "id": "fb7b40eb02000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.BrownPaperBag_94",
+    "gamePosition": [
+      257.2190246582031,
+      2609.5400390625,
+      23.15220069885254
+    ],
+    "mapPosition": [
+      1968.9207562904592,
+      4965.583750867256
+    ],
+    "sourceFile": "wlu_data_near2732.wlu",
+    "sourceOffset": 13605
+  },
+  {
+    "id": "fd44c7d305000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_63",
+    "gamePosition": [
+      -1922.1300048828125,
+      -1118.7899169921875,
+      16.013200759887695
+    ],
+    "mapPosition": [
+      3599.1934528458737,
+      2175.0944153318096
+    ],
+    "sourceFile": "wlu_data_near1206.wlu",
+    "sourceOffset": 21317
+  },
+  {
+    "id": "fe136bef02000080",
+    "name": "Collectibles.ctOSSecurityBreach_Hackable.ctOSSecurityBreach_Hackable_UniqueContainer_2",
+    "gamePosition": [
+      -150.3330078125,
+      -184.20599365234375,
+      62.55949783325195
+    ],
+    "mapPosition": [
+      2273.2502138143154,
+      2874.565981852881
+    ],
+    "sourceFile": "wlu_data_near1584.wlu",
+    "sourceOffset": 11115
+  },
+  {
+    "id": "ff9a71c804000080",
+    "name": "Collectibles.Discoverable_PickupObject_Interactive.SportBag_81",
+    "gamePosition": [
+      842.0830078125,
+      796.9429931640625,
+      32.626800537109375
+    ],
+    "mapPosition": [
+      1530.6833528955335,
+      3608.9045545642966
+    ],
+    "sourceFile": "wlu_data_near2008.wlu",
+    "sourceOffset": 16586
+  }
+]
