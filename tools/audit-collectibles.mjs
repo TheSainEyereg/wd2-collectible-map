@@ -8,6 +8,7 @@ if (!directory)
 	throw new Error("Usage: node tools/audit-collectibles.mjs WLU_DIRECTORY [CATALOG_JSON]");
 
 const catalog = JSON.parse(await readFile(catalogPath, "utf8"));
+const knownWorldPositions = [...catalog.items, ...(catalog.excludedWorldObjects ?? [])];
 const needle = Buffer.from("Collectibles.");
 const unmatched = [];
 let occurrences = 0;
@@ -34,7 +35,7 @@ for (const file of await readdir(directory)) {
 
 		const mapPosition = gameToMap(gamePosition);
 
-		const [nearest] = catalog.items.map((item) =>
+		const [nearest] = knownWorldPositions.map((item) =>
 			({ item, error: Math.hypot(item.mapPosition[0] - mapPosition[0], item.mapPosition[1] - mapPosition[1]) })).sort((a, b) =>
 			a.error - b.error);
 

@@ -60,6 +60,8 @@ The catalog contains research points, Key Data, weapon and equipment paint picku
 
 The background and standard icon art were assembled from [Guides4Gamers](https://guides4gamers.com/watch-dogs-2/maps/world-map-san-francisco-bay/). Native game map and icon resource paths have been located but are not used in the SVG. See [map assets](docs/map-assets.md) for the exact archive paths and limitations.
 
+SongSneak speaker sources and a co-located world placeholder are excluded from the collectible map; their game-world records remain available for auditing.
+
 ## Inspect or rebuild data
 
 ```sh

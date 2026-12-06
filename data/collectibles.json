@@ -7421,258 +7421,6 @@
       }
     },
     {
-      "id": "57e5fc5b03000080",
-      "kind": "unknownWorldObject",
-      "name": "Collectibles.PlaceHolderY_75",
-      "signal": "unresolved",
-      "gamePosition": [
-        1090.4100341796875,
-        177.21798706054688,
-        47.60329818725586
-      ],
-      "mapPosition": [
-        1344.6511493408066,
-        3145.0564704579606
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1750.wlu",
-        "offset": 10105,
-        "worldName": "Collectibles.PlaceHolderY_75"
-      }
-    },
-    {
-      "id": "03a7079f04000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_World.Hillside_Blaster_2",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2835.820068359375,
-        147.52200317382812,
-        27.208900451660156
-      ],
-      "mapPosition": [
-        4283.415014379721,
-        3122.903642722479
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1719.wlu",
-        "offset": 33600,
-        "worldName": "Collectibles.Shazam_Speakers_World.Hillside_Blaster_2"
-      }
-    },
-    {
-      "id": "0beeb6a006000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M020_Speaker_Medium_0",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2808.1201171875,
-        121.51700592041016,
-        27.295000076293945
-      ],
-      "mapPosition": [
-        4262.674962596697,
-        3103.4392531366702
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_s11m020_main.wlu",
-        "offset": 41482,
-        "worldName": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M020_Speaker_Medium_0"
-      }
-    },
-    {
-      "id": "7218383309000080",
-      "kind": "unresolvedSongSource",
-      "name": "DLC_Shazam_Speakers.Hobo_Camp_S21M010_3",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2647.670166015625,
-        1034.969970703125,
-        12.455599784851074
-      ],
-      "mapPosition": [
-        4142.814727808704,
-        3787.125219391119
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near2085.wlu",
-        "offset": 195,
-        "worldName": "DLC_Shazam_Speakers.Hobo_Camp_S21M010_3"
-      }
-    },
-    {
-      "id": "7418383309000080",
-      "kind": "unresolvedSongSource",
-      "name": "DLC_Shazam_Speakers.Hobo_Camp_S21M020_0",
-      "signal": "unresolved",
-      "gamePosition": [
-        -1612.06005859375,
-        -1518.4300537109375,
-        13.617900848388672
-      ],
-      "mapPosition": [
-        3367.003737068996,
-        1875.9713329275774
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1053.wlu",
-        "offset": 7056,
-        "worldName": "DLC_Shazam_Speakers.Hobo_Camp_S21M020_0"
-      }
-    },
-    {
-      "id": "833b88cc07000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_Underground_S11M040_0",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2230.830078125,
-        26.217601776123047,
-        0.8891640305519104
-      ],
-      "mapPosition": [
-        3830.55045798072,
-        3032.1000133720377
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_oak_02_chinatown_pacificrp_hma.wlu",
-        "offset": 9976,
-        "worldName": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_Underground_S11M040_0"
-      }
-    },
-    {
-      "id": "847f2d6408000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M035_Speaker_Medium_3",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2686.89990234375,
-        380.7110290527344,
-        21.923500061035156
-      ],
-      "mapPosition": [
-        4172.008979745169,
-        3297.4350323248136
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1773.wlu",
-        "offset": 31883,
-        "worldName": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M035_Speaker_Medium_3"
-      }
-    },
-    {
-      "id": "8af3343308000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_2",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2708.969970703125,
-        -879.5570068359375,
-        39.624000549316406
-      ],
-      "mapPosition": [
-        4188.202652277686,
-        2354.166996890024
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1304.wlu",
-        "offset": 10440,
-        "worldName": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_2"
-      }
-    },
-    {
-      "id": "96deb58d08000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_World.Boathouses_Radio_0",
-      "signal": "unresolved",
-      "gamePosition": [
-        381.2850036621094,
-        -2989.60009765625,
-        14.888999938964844
-      ],
-      "mapPosition": [
-        1874.610679847424,
-        774.81241051093
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near444.wlu",
-        "offset": 13941,
-        "worldName": "Collectibles.Shazam_Speakers_World.Boathouses_Radio_0"
-      }
-    },
-    {
-      "id": "ecfb18ea05000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_World.Treehouses_Radio_0",
-      "signal": "unresolved",
-      "gamePosition": [
-        843.7950439453125,
-        -3228.880126953125,
-        50.53450012207031
-      ],
-      "mapPosition": [
-        1528.3614516753883,
-        595.7106435012261
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near344.wlu",
-        "offset": 194,
-        "worldName": "Collectibles.Shazam_Speakers_World.Treehouses_Radio_0"
-      }
-    },
-    {
-      "id": "eef2343308000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_0",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2381.75,
-        -743.2640380859375,
-        21.19849967956543
-      ],
-      "mapPosition": [
-        3943.314702653263,
-        2456.1715870372445
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1359.wlu",
-        "offset": 24128,
-        "worldName": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_0"
-      }
-    },
-    {
-      "id": "f2f2343308000080",
-      "kind": "unresolvedSongSource",
-      "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_1",
-      "signal": "unresolved",
-      "gamePosition": [
-        -2483.16015625,
-        -1168.3699951171875,
-        45.55780029296875
-      ],
-      "mapPosition": [
-        4019.1100368016005,
-        2137.9959061956292
-      ],
-      "source": {
-        "type": "gameWorld",
-        "file": "wlu_data_near1150.wlu",
-        "offset": 16841,
-        "worldName": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_1"
-      }
-    },
-    {
       "id": "04045cae03000080",
       "kind": "vehicle",
       "name": "Danger Mobile",
@@ -7792,5 +7540,174 @@
       }
     }
   ],
-  "excludedWorldObjects": []
+  "excludedWorldObjects": [
+    {
+      "id": "03a7079f04000080",
+      "name": "Collectibles.Shazam_Speakers_World.Hillside_Blaster_2",
+      "mapPosition": [
+        4283.415014379721,
+        3122.903642722479
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1719.wlu",
+        "offset": 33600
+      }
+    },
+    {
+      "id": "0beeb6a006000080",
+      "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M020_Speaker_Medium_0",
+      "mapPosition": [
+        4262.674962596697,
+        3103.4392531366702
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_s11m020_main.wlu",
+        "offset": 41482
+      }
+    },
+    {
+      "id": "57e5fc5b03000080",
+      "name": "Collectibles.PlaceHolderY_75",
+      "mapPosition": [
+        1344.6511493408066,
+        3145.0564704579606
+      ],
+      "reason": "co-located placeholder",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1750.wlu",
+        "offset": 10105
+      }
+    },
+    {
+      "id": "7218383309000080",
+      "name": "DLC_Shazam_Speakers.Hobo_Camp_S21M010_3",
+      "mapPosition": [
+        4142.814727808704,
+        3787.125219391119
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near2085.wlu",
+        "offset": 195
+      }
+    },
+    {
+      "id": "7418383309000080",
+      "name": "DLC_Shazam_Speakers.Hobo_Camp_S21M020_0",
+      "mapPosition": [
+        3367.003737068996,
+        1875.9713329275774
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1053.wlu",
+        "offset": 7056
+      }
+    },
+    {
+      "id": "833b88cc07000080",
+      "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_Underground_S11M040_0",
+      "mapPosition": [
+        3830.55045798072,
+        3032.1000133720377
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_oak_02_chinatown_pacificrp_hma.wlu",
+        "offset": 9976
+      }
+    },
+    {
+      "id": "847f2d6408000080",
+      "name": "Collectibles.Shazam_Speakers_Missions.WORLD_STORIES_TEZCAS_S11M035_Speaker_Medium_3",
+      "mapPosition": [
+        4172.008979745169,
+        3297.4350323248136
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1773.wlu",
+        "offset": 31883
+      }
+    },
+    {
+      "id": "8af3343308000080",
+      "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_2",
+      "mapPosition": [
+        4188.202652277686,
+        2354.166996890024
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1304.wlu",
+        "offset": 10440
+      }
+    },
+    {
+      "id": "96deb58d08000080",
+      "name": "Collectibles.Shazam_Speakers_World.Boathouses_Radio_0",
+      "mapPosition": [
+        1874.610679847424,
+        774.81241051093
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near444.wlu",
+        "offset": 13941
+      }
+    },
+    {
+      "id": "ecfb18ea05000080",
+      "name": "Collectibles.Shazam_Speakers_World.Treehouses_Radio_0",
+      "mapPosition": [
+        1528.3614516753883,
+        595.7106435012261
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near344.wlu",
+        "offset": 194
+      }
+    },
+    {
+      "id": "eef2343308000080",
+      "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_0",
+      "mapPosition": [
+        3943.314702653263,
+        2456.1715870372445
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1359.wlu",
+        "offset": 24128
+      }
+    },
+    {
+      "id": "f2f2343308000080",
+      "name": "Collectibles.Shazam_Speakers_COOP_Missions.Red_Zone_Speaker_1",
+      "mapPosition": [
+        4019.1100368016005,
+        2137.9959061956292
+      ],
+      "reason": "song source",
+      "source": {
+        "type": "gameWorld",
+        "file": "wlu_data_near1150.wlu",
+        "offset": 16841
+      }
+    }
+  ]
 }

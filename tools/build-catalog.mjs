@@ -51,6 +51,17 @@ for (const entity of entities) {
 	let signal = "pickup";
 	let poi;
 
+	if (/Shazam_Speakers/i.test(name) || name === "Collectibles.PlaceHolderY_75") {
+		excludedWorldObjects.push({
+			id,
+			name,
+			mapPosition,
+			reason: /Shazam_Speakers/i.test(name) ? "song source" : "co-located placeholder",
+			source: { type: "gameWorld", file: sourceFile, offset: sourceOffset }
+		});
+		continue;
+	}
+
 	if (/BrownPaperBag/i.test(name))
 		kind = "smallMoneyBag";
 	else if (/SportBag/i.test(name))
@@ -75,10 +86,7 @@ for (const entity of entities) {
 		signal = "discovery";
 	} else if (name.startsWith("SVSM_"))
 		kind = "unknownPickup";
-	else if (/Shazam_Speakers/i.test(name)) {
-		kind = "unresolvedSongSource";
-		signal = "unresolved";
-	} else if (name.startsWith("Collectibles.")) {
+	else if (name.startsWith("Collectibles.")) {
 		kind = "unknownWorldObject";
 		signal = "unresolved";
 	} else

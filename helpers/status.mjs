@@ -63,7 +63,7 @@ export const readSaveStatus = (savePath, catalog) => {
 		else
 			collected = null;
 
-		const unknown = item.kind === "unknownPickup" || item.kind === "unknownWorldObject" || item.kind === "unresolvedSongSource";
+		const unknown = item.kind === "unknownPickup" || item.kind === "unknownWorldObject";
 
 		return {
 			...item,

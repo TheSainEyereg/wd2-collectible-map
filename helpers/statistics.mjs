@@ -11,7 +11,6 @@ const title = (kind) =>
 		unknownPickup: "Unknown pickups",
 		unknownSaveIcon: "Uncataloged save icons",
 		unknownWorldObject: "Unknown world objects",
-		unresolvedSongSource: "Unresolved song sources",
 		vehicle: "Unique vehicles"
 	})[kind] ?? kind;
 
@@ -62,7 +61,7 @@ export const eventsTable = (events) => {
 };
 
 export const statisticsTable = (summary, items = [], progression = null) => {
-	const unknownKinds = new Set(["unknownPickup", "unknownSaveIcon", "unknownWorldObject", "unresolvedSongSource"]);
+	const unknownKinds = new Set(["unknownPickup", "unknownSaveIcon", "unknownWorldObject"]);
 
 	const rows = summary.flatMap((group) => {
 		const groupRow = [title(group.kind), group.total, group.collected, group.discovered, group.missing, group.unresolved];
