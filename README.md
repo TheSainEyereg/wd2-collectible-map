@@ -5,7 +5,7 @@ A small Node.js ESM utility that draws Watch Dogs 2 collectible locations on a c
 > [!WARNING]
 > Game-file research for this project was conducted with LLM assistance and may contain errors.
 
-For map output, copy `output/watch-dogs-2-map-bay.svg` from [wd2-map-renderer](https://github.com/Vazgen005/wd2-map-renderer) into `assets/`. The app adds markers directly to the editable SVG.
+The app adds markers directly to the included [Bay SVG](assets/watch-dogs-2-map-bay.svg), generated with [wd2-map-renderer](https://github.com/Vazgen005/wd2-map-renderer).
 
 ## Find and copy a save
 

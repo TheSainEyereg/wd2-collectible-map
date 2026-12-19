@@ -160,7 +160,7 @@ vite.config.ts.timestamp-*
 .DS_Store
 Thumbs.db
 
-assets/watch-dogs-2-map-bay.svg
+#assets/
 saves/*
 !saves/.gitkeep
 output/
