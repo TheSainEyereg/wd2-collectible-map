@@ -23,14 +23,14 @@ Special outfits are separate from the 16 ordinary clothing pickups and use cloth
 
 ## Position conversion
 
-The game stores a 3D position in world units. The project converts horizontal game coordinates `(x, y)` to pixels on the current 4608 × 6016 background using the fitted affine transform in `helpers/coordinates.mjs`:
+The Bay SVG uses `(-x, y)` from the game's horizontal coordinates. Its `viewBox` handles the crop. For events and other records with only `mapPosition`, `helpers/coordinates.mjs` inverts the following calibration before reflecting X. Raster backgrounds use the stored 4608 × 6016 pixel positions directly:
 
 ```text
 mapX = 2160.774011962463 - 0.7484970220844744*x + 0.00025844336474571954*y
 mapY = 3012.4351845857145 - 0.000018751425389762488*x + 0.7484665344343896*y
 ```
 
-This is a calibration to the current external map image, **not** a projection formula taken from the game engine. Recheck alignment against independent map landmarks if the background, crop, or dimensions change.
+This fit is specific to `map-clean.jpg`. Recheck alignment against landmarks such as Alcatraz and the Lombard Street switchbacks if the background, crop, or dimensions change.
 
 ## Status and uncertainty
 

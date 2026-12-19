@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { svgPosition } from "./coordinates.mjs";
 
 const rasterNames = {
 	clothing: "clothing",
@@ -57,7 +58,8 @@ const unknownLabel = (item, size, x, y, labelBoxes, name = item.internalName ?? 
 };
 
 export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeDiscovered = false) => {
-	const background = `data:image/jpeg;base64,${readFileSync(mapPath).toString("base64")}`;
+	const vector = /\.svg$/i.test(mapPath);
+	const background = readFileSync(mapPath, vector ? "utf8" : "base64");
 
 	const icons = Object.fromEntries([...new Set(Object.values(rasterNames))].map((name) =>
 		[name, `data:image/png;base64,${readFileSync(new URL(`../assets/source-${name}-icon.png`, import.meta.url)).toString("base64")}`]));
@@ -65,7 +67,7 @@ export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeD
 	const labelBoxes = [];
 
 	const markers = items.map((item) => {
-		const [x, y] = item.mapPosition;
+		const [x, y] = vector ? svgPosition(item) : item.mapPosition;
 		const opacity = (fadeCollected && item.status === "collected") || (fadeDiscovered && item.discovered) ? 0.48 : 1;
 		const common = `data-id="${item.id}" data-kind="${item.kind}" data-status="${item.status}" opacity="${opacity}"`;
 		const raster = rasterNames[item.kind];
@@ -86,5 +88,16 @@ export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeD
 		return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})">${content}</g>`;
 	}).join("");
 
-	return `<svg xmlns="http://www.w3.org/2000/svg" width="4608" height="6016" viewBox="0 0 4608 6016"><image href="${background}" x="0" y="0" width="4608" height="6016"/>${markers}</svg>\n`;
+	if (vector) {
+		const end = background.lastIndexOf("</svg>");
+
+		if (end === -1)
+			throw new Error(`Missing closing SVG tag in ${mapPath}`);
+
+		return `${background.slice(0, end)}<g id="collectible-markers">${markers}</g></svg>\n`;
+	}
+
+	const mime = /\.png$/i.test(mapPath) ? "image/png" : "image/jpeg";
+
+	return `<svg xmlns="http://www.w3.org/2000/svg" width="4608" height="6016" viewBox="0 0 4608 6016"><image href="data:${mime};base64,${background}" x="0" y="0" width="4608" height="6016"/>${markers}</svg>\n`;
 };

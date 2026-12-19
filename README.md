@@ -5,6 +5,8 @@ A small Node.js ESM utility that draws Watch Dogs 2 collectible locations on a c
 > [!WARNING]
 > Game-file research for this project was conducted with LLM assistance and may contain errors.
 
+For map output, copy `output/watch-dogs-2-map-bay.svg` from [wd2-map-renderer](https://github.com/Vazgen005/wd2-map-renderer) into `assets/`. The app adds markers directly to the editable SVG.
+
 ## Find and copy a save
 
 The following examples are for the Steam release. Replace `<UbisoftAccountId>` and `<save-number>` with the values on your system; numbered files may include `1.save`, `2.save`, and others.
@@ -51,14 +53,14 @@ The default map shows missing items and provisional unresolved objects. Collecte
 | `--icon-size PIXELS` | Set marker size from 8 to 128; default 44 |
 | `--save FILE` | Read a copied save; required except for `--mode map --show all` |
 | `--catalog JSON` | Use another local catalog; default `data/collectibles.json` |
-| `--map IMAGE` | Use a replacement background calibrated to the catalog coordinates; the supplied map is 4608 × 6016 |
+| `--map IMAGE` | Use a `wd2-map-renderer` SVG or a calibrated 4608 × 6016 JPEG/PNG such as `assets/map-clean.jpg` |
 | `--out FILE` | Choose the SVG path or save the statistics table |
 
 ## What is mapped
 
 The catalog contains research points, Key Data, weapon and equipment paint pickups, clothing, small and large money bags, unique vehicles, gnomes, special outfits, and unknown game-world objects. Unresolved objects appear provisionally with internal names. Paper and sport money bags use different symbols. Exact cash payouts are omitted because the per-location reward path has not been decoded. The catalog combines positioned game-world objects with documented map links where direct coordinates were unavailable; game builds and DLC may differ.
 
-The background and standard icon art were assembled from [Guides4Gamers](https://guides4gamers.com/watch-dogs-2/maps/world-map-san-francisco-bay/). Native game map and icon resource paths have been located but are not used in the SVG. See [map assets](docs/map-assets.md) for the exact archive paths and limitations.
+The default SVG uses native game map geometry. The optional raster background and standard icon art come from [Guides4Gamers](https://guides4gamers.com/watch-dogs-2/maps/world-map-san-francisco-bay/). See [map assets](docs/map-assets.md) for details.
 
 SongSneak speaker sources and a co-located world placeholder are excluded from the collectible map; their game-world records remain available for auditing.
 
