@@ -13,7 +13,7 @@ if (process.argv.includes("--help")) {
 	process.exit(0);
 }
 
-const options = { mode: "map", save: null, show: null, collected: "hide", discovered: null, events: false, iconSize: 44, catalog: "data/collectibles.json", map: "assets/map-clean.jpg", out: null };
+const options = { mode: "map", save: null, show: null, collected: "hide", discovered: null, events: false, iconSize: 44, catalog: "data/collectibles.json", map: "assets/watch-dogs-2-map-bay.svg", out: null };
 const flags = { "--mode": "mode", "--save": "save", "--show": "show", "--collected": "collected", "--discovered": "discovered", "--icon-size": "iconSize", "--catalog": "catalog", "--map": "map", "--out": "out" };
 
 for (let index = 2; index < process.argv.length; index++) {
