@@ -4,14 +4,13 @@
 
 `assets/watch-dogs-2-map.svg` is the native day export from `wd2-map-renderer` revision `8c2622b4cf3b086798e0632808877b2a7a88f8ca`. The app preserves its vector layers and adds a `collectible-markers` group in the same [coordinate system](collectibles.md#position-conversion).
 
-To reproduce the populated Bay crop from the renderer's native-day mesh bundle, run this from its repository:
+To export the full day map directly from an installed copy of the game, put `wd2-map` on your `PATH` and point it at the directory containing `data_win64`:
 
 ```sh
-target/release/wd2-map render --input output/native-day/geometry.json \
-  --mesh-dir output/native-day --detail raw --grid 0 --compact \
-  --bbox=-3413.6194853811935,-3893.033,2918.9115146188065,4061.116 \
-  --output output/native-bay.svg
+wd2-map svg "/path/to/Watch_Dogs2" "$HOME/Maps"
 ```
+
+This writes `$HOME/Maps/map.svg` with a wider view than the bundled Bay crop. Pass `--map "$HOME/Maps/map.svg"` to `collectibles.mjs` to use it.
 
 The offline HTML viewer embeds the SVG background and markers separately. It hides the decorative cloud filters, caches an overview for gestures, and redraws the visible area from the SVG after zooming in. The standalone SVG retains the cloud layer.
 
