@@ -19,6 +19,10 @@ export default defineConfig(
 	},
 	js.configs.recommended,
 	{
+		files: ["helpers/viewer.js"],
+		languageOptions: { globals: globals.browser }
+	},
+	{
 		languageOptions: {
 			ecmaVersion: "latest",
 			sourceType: "module",
