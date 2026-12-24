@@ -1,69 +1,246 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-<!-- hash -->'">
-<title>Watch Dogs 2 · Bay Area collectibles</title>
-<style>
-:root { color-scheme: light dark; --panel: light-dark(white, #172733); --line: light-dark(#dae4e9, #344955) }
-:root.dark { color-scheme: dark }
-:root.light { color-scheme: light }
-body { margin: 0; background: light-dark(#193745, #09141e); color: light-dark(#193745, #eff8ff); font: 15px system-ui, sans-serif }
-#map { position: fixed; inset: 0; overflow: hidden; touch-action: none; user-select: none; cursor: grab }
-#map:active { cursor: grabbing }
-#map > svg, canvas { position: absolute; top: 0; left: 0; pointer-events: none }
-#map > svg { width: 100%; height: 100% }
-canvas { transform-origin: 0 0; will-change: transform }
-#map > img, .dark #moon, .light #sun { display: none }
-#loading { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: var(--panel); padding: 10px 16px; border-radius: 12px }
-#collectible-markers > g > g { transform: scale(var(--size)); pointer-events: visiblePainted; cursor: pointer }
-#collectible-markers image { transform: scale(var(--icon-scale)) }
-#collectible-markers > g:hover { filter: drop-shadow(0 1px 3px #142231) }
-#collectible-markers tspan { display: none }
-details, nav, aside { position: fixed; background: var(--panel); border-radius: 12px; box-shadow: 0 2px 12px light-dark(#10283842, #0008) }
-details { top: 16px; left: 16px; max-height: calc(100dvh - 32px); overflow: auto; max-width: calc(100vw - 100px) }
-summary { padding: 13px 16px; cursor: pointer; font-weight: 650 }
-small { margin-left: 8px; color: light-dark(#527081, #abc6d7); font-weight: 500 }
-#layers { padding: 0 8px 8px }
-label { display: flex; padding: 9px; gap: 9px; align-items: center; cursor: pointer; border-radius: 6px }
-label:first-child { border-bottom: 1px solid var(--line); font-weight: 600 }
-input { accent-color: light-dark(#007897, #68d6ef); width: 17px; height: 17px; margin: 0 }
-label small { margin-left: auto }
-nav { right: 16px; bottom: 16px; overflow: hidden }
-button { display: block; width: 46px; height: 46px; border: 0; background: var(--panel); color: inherit; font: 24px system-ui; cursor: pointer }
-button + button { border-top: 1px solid var(--line) }
-button:hover, label:hover { background: light-dark(#edf5f8, #294250) }
-button:disabled { color: light-dark(#a4b8c2, #708998) }
-button:focus-visible { outline-offset: -4px }
-nav svg { width: 22px; vertical-align: middle; fill: none; stroke: currentColor; stroke-width: 2 }
-aside { padding: 10px 14px; max-width: min(280px, 70vw); overflow-wrap: anywhere; pointer-events: none }
-aside small { display: block; margin: 4px 0 0 }
-</style>
-</head>
-<body>
-<main id="map" aria-label="Bay Area map">
-	<img alt="" src="data:image/svg+xml;base64,<!-- background -->">
-	<canvas id="overview" width="0"></canvas>
-	<canvas id="detail" hidden></canvas>
-	<!-- map -->
-</main>
-<div id="loading" role="status">Loading map…</div>
-<details>
-	<summary>Collectibles <small id="count"></small></summary>
-	<div id="layers"></div>
-</details>
-<nav aria-label="Map controls">
-	<button id="theme" aria-label="Dark theme" title="Toggle dark theme">
-		<svg id="moon" viewBox="0 0 24 24"><path d="M20 14A9 9 0 0 1 10 4a8.6 8.6 0 1 0 10 10Z"/></svg>
-		<svg id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
-	</button>
-	<button id="fullscreen" aria-label="Toggle fullscreen" title="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
-	<button id="fit" aria-label="Fit map" title="Fit map (Home)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg></button>
-	<button id="plus" aria-label="Zoom in" title="Zoom in (+)">+</button>
-	<button id="minus" aria-label="Zoom out" title="Zoom out (−)">−</button>
-</nav>
-<aside hidden><strong></strong><small></small></aside>
-<script><!-- controls --></script>
-</body>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-<!-- hash -->'"
+		/>
+		<title>Watch Dogs 2 · Bay Area collectibles</title>
+
+		<style>
+			:root {
+				color-scheme: light dark;
+				--panel: light-dark(white, #172733);
+				--line: light-dark(#dae4e9, #344955);
+			}
+			:root.dark {
+				color-scheme: dark;
+			}
+			:root.light {
+				color-scheme: light;
+			}
+
+			body {
+				margin: 0;
+				background: light-dark(#193745, #09141e);
+				color: light-dark(#193745, #eff8ff);
+				font:
+					15px system-ui,
+					sans-serif;
+			}
+
+			#map {
+				position: fixed;
+				inset: 0;
+				overflow: hidden;
+				touch-action: none;
+				user-select: none;
+				cursor: grab;
+			}
+			#map:active {
+				cursor: grabbing;
+			}
+			#map > svg,
+			canvas {
+				position: absolute;
+				top: 0;
+				left: 0;
+				pointer-events: none;
+			}
+			#map > svg {
+				width: 100%;
+				height: 100%;
+			}
+			canvas {
+				transform-origin: 0 0;
+				will-change: transform;
+			}
+			#map > img,
+			.dark #moon,
+			.light #sun {
+				display: none;
+			}
+
+			#loading {
+				position: fixed;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+				background: var(--panel);
+				padding: 10px 16px;
+				border-radius: 12px;
+			}
+
+			#collectible-markers > g > g {
+				transform: scale(var(--size));
+				pointer-events: visiblePainted;
+				cursor: pointer;
+			}
+			#collectible-markers image {
+				transform: scale(var(--icon-scale));
+			}
+			#collectible-markers > g:hover {
+				filter: drop-shadow(0 1px 3px #142231);
+			}
+			#collectible-markers tspan {
+				display: none;
+			}
+
+			details,
+			nav,
+			aside {
+				position: fixed;
+				background: var(--panel);
+				border-radius: 12px;
+				box-shadow: 0 2px 12px light-dark(#10283842, #0008);
+			}
+
+			details {
+				top: 16px;
+				left: 16px;
+				max-height: calc(100dvh - 32px);
+				overflow: auto;
+				max-width: calc(100vw - 100px);
+			}
+			summary {
+				padding: 13px 16px;
+				cursor: pointer;
+				font-weight: 650;
+			}
+			small {
+				margin-left: 8px;
+				color: light-dark(#527081, #abc6d7);
+				font-weight: 500;
+			}
+
+			#layers {
+				padding: 0 8px 8px;
+			}
+			label {
+				display: flex;
+				padding: 9px;
+				gap: 9px;
+				align-items: center;
+				cursor: pointer;
+				border-radius: 6px;
+			}
+			label:first-child {
+				border-bottom: 1px solid var(--line);
+				font-weight: 600;
+			}
+			input {
+				accent-color: light-dark(#007897, #68d6ef);
+				width: 17px;
+				height: 17px;
+				margin: 0;
+			}
+			label small {
+				margin-left: auto;
+			}
+
+			nav {
+				right: 16px;
+				bottom: 16px;
+				overflow: hidden;
+			}
+			button {
+				display: block;
+				width: 46px;
+				height: 46px;
+				border: 0;
+				background: var(--panel);
+				color: inherit;
+				font: 24px system-ui;
+				cursor: pointer;
+			}
+			button + button {
+				border-top: 1px solid var(--line);
+			}
+			button:hover,
+			label:hover {
+				background: light-dark(#edf5f8, #294250);
+			}
+			button:disabled {
+				color: light-dark(#a4b8c2, #708998);
+			}
+			button:focus-visible {
+				outline-offset: -4px;
+			}
+			nav svg {
+				width: 22px;
+				vertical-align: middle;
+				fill: none;
+				stroke: currentColor;
+				stroke-width: 2;
+			}
+
+			aside {
+				padding: 10px 14px;
+				max-width: min(280px, 70vw);
+				overflow-wrap: anywhere;
+				pointer-events: none;
+			}
+			aside small {
+				display: block;
+				margin: 4px 0 0;
+			}
+		</style>
+	</head>
+
+	<body>
+		<main id="map" aria-label="Bay Area map">
+			<img alt="" src="data:image/svg+xml;base64,<!-- background -->" />
+			<canvas id="overview" width="0"></canvas>
+			<canvas id="detail" hidden></canvas>
+			<!-- map -->
+		</main>
+		<div id="loading" role="status">Loading map…</div>
+
+		<details>
+			<summary>
+				Collectibles
+				<small id="count"></small>
+			</summary>
+			<div id="layers"></div>
+		</details>
+
+		<nav aria-label="Map controls">
+			<button id="theme" aria-label="Dark theme" title="Toggle dark theme">
+				<svg id="moon" viewBox="0 0 24 24">
+					<path d="M20 14A9 9 0 0 1 10 4a8.6 8.6 0 1 0 10 10Z" />
+				</svg>
+				<svg id="sun" viewBox="0 0 24 24">
+					<circle cx="12" cy="12" r="4" />
+					<path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+				</svg>
+			</button>
+
+			<button id="fullscreen" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+				<svg viewBox="0 0 24 24">
+					<path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" />
+				</svg>
+			</button>
+
+			<button id="fit" aria-label="Fit map" title="Fit map (Home)">
+				<svg viewBox="0 0 24 24">
+					<circle cx="12" cy="12" r="7" />
+					<path d="M12 1v6m0 10v6M1 12h6m10 0h6" />
+				</svg>
+			</button>
+
+			<button id="plus" aria-label="Zoom in" title="Zoom in (+)">+</button>
+			<button id="minus" aria-label="Zoom out" title="Zoom out (−)">−</button>
+		</nav>
+
+		<aside hidden>
+			<strong></strong>
+			<small></small>
+		</aside>
+
+		<!-- The CSP hash covers the exact script text, including whitespace. -->
+		<!-- prettier-ignore -->
+		<script><!-- controls --></script>
+	</body>
 </html>
