@@ -1,5 +1,7 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { svgPosition } from "./coordinates.mjs";
+import { kindTitle } from "./statistics.mjs";
 
 const rasterNames = {
 	clothing: "clothing",
@@ -69,24 +71,27 @@ export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeD
 	const markers = items.map((item) => {
 		const [x, y] = vector ? svgPosition(item) : item.mapPosition;
 		const opacity = (fadeCollected && item.status === "collected") || (fadeDiscovered && item.discovered) ? 0.48 : 1;
-		const common = `data-id="${item.id}" data-kind="${item.kind}" data-status="${item.status}" opacity="${opacity}"`;
-		const raster = rasterNames[item.kind];
+		const name = item.kind.startsWith("unknown") ? item.internalName ?? item.source?.worldName ?? item.name : item.name;
+		const common = `data-id="${escapeXml(item.id)}" data-kind="${escapeXml(item.kind)}" data-category="${escapeXml(kindTitle(item.kind))}" data-name="${escapeXml(name ?? item.id)}" data-status="${escapeXml(item.status)}"${item.discovered ? " data-discovered=\"true\"" : ""} opacity="${opacity}"`;
+		const raster = item.kind === "outfit" ? "clothing" : rasterNames[item.kind];
+		let content;
 
 		if (raster)
-			return `<image ${common} href="${icons[raster]}" x="${(x - iconSize / 2).toFixed(2)}" y="${(y - iconSize / 2).toFixed(2)}" width="${iconSize}" height="${iconSize}"/>`;
+			content = `<image href="${icons[raster]}" x="${-iconSize / 2}" y="${-iconSize / 2}" width="${iconSize}" height="${iconSize}"/>`;
+		else if (item.kind === "localEvent")
+			content = eventMarker(iconSize);
+		else if (item.kind === "smallMoneyBag" || item.kind === "largeMoneyBag")
+			content = cashMarker(item, iconSize);
+		else
+			content = `${unknownMarker(iconSize)}${unknownLabel(item, iconSize, x, y, labelBoxes)}`;
 
-		if (item.kind === "localEvent")
-			return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})">${eventMarker(iconSize)}${unknownLabel(item, iconSize, x, y, labelBoxes, item.name)}<title>${escapeXml(item.name)}</title></g>`;
+		if (item.kind === "outfit" || item.kind === "localEvent")
+			content += `${unknownLabel(item, iconSize, x, y, labelBoxes, item.name)}<title>${escapeXml(item.name)}</title>`;
 
-		if (item.kind === "outfit")
-			return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})"><image href="${icons.clothing}" x="${-iconSize / 2}" y="${-iconSize / 2}" width="${iconSize}" height="${iconSize}"/>${unknownLabel(item, iconSize, x, y, labelBoxes, item.name)}<title>${escapeXml(item.name)}</title></g>`;
-
-		const content = item.kind === "smallMoneyBag" || item.kind === "largeMoneyBag"
-			? cashMarker(item, iconSize)
-			: `${unknownMarker(iconSize)}${unknownLabel(item, iconSize, x, y, labelBoxes)}`;
-
-		return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})">${content}</g>`;
+		return `<g ${common} transform="translate(${x.toFixed(2)} ${y.toFixed(2)})"><g>${content}</g></g>`;
 	}).join("");
+
+	const layer = `<g id="collectible-markers" data-size="${iconSize}">${markers}</g></svg>\n`;
 
 	if (vector) {
 		const end = background.lastIndexOf("</svg>");
@@ -94,10 +99,26 @@ export const renderMap = (items, mapPath, iconSize, fadeCollected = false, fadeD
 		if (end === -1)
 			throw new Error(`Missing closing SVG tag in ${mapPath}`);
 
-		return `${background.slice(0, end)}<g id="collectible-markers">${markers}</g></svg>\n`;
+		return background.slice(0, end) + layer;
 	}
 
 	const mime = /\.png$/i.test(mapPath) ? "image/png" : "image/jpeg";
 
-	return `<svg xmlns="http://www.w3.org/2000/svg" width="4608" height="6016" viewBox="0 0 4608 6016"><image href="data:${mime};base64,${background}" x="0" y="0" width="4608" height="6016"/>${markers}</svg>\n`;
+	return `<svg xmlns="http://www.w3.org/2000/svg" width="4608" height="6016" viewBox="0 0 4608 6016"><image href="data:${mime};base64,${background}" x="0" y="0" width="4608" height="6016"/>${layer}`;
+};
+
+export const renderViewer = (svg) => {
+	const script = readFileSync(new URL("./viewer.js", import.meta.url), "utf8").replaceAll("\r\n", "\n");
+	const split = svg.lastIndexOf("<g id=\"collectible-markers\"");
+	// Native day clouds use full-map blend filters even for a small viewport.
+	const background = Buffer.from(`${svg.slice(0, split)}<style>#clouds{display:none}</style></svg>`).toString("base64");
+	const [root] = svg.match(/<svg\b[^>]*>/);
+
+	return readFileSync(new URL("./viewer.html", import.meta.url), "utf8")
+		.replace("<!-- background -->", background)
+		.replace("<!-- hash -->", createHash("sha256").update(script).digest("base64"))
+		.replace("<!-- controls -->", () =>
+			script)
+		.replace("<!-- map -->", () =>
+			root + svg.slice(split));
 };

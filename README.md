@@ -5,7 +5,7 @@ A small Node.js ESM utility that draws Watch Dogs 2 collectible locations on a c
 > [!WARNING]
 > Game-file research for this project was conducted with LLM assistance and may contain errors.
 
-The app adds markers directly to the included [Bay SVG](assets/watch-dogs-2-map-bay.svg), generated with [wd2-map-renderer](https://github.com/Vazgen005/wd2-map-renderer).
+The app adds markers directly to the included [Bay SVG](assets/watch-dogs-2-map.svg), generated with [wd2-map-renderer](https://github.com/Vazgen005/wd2-map-renderer).
 
 ## Find and copy a save
 
@@ -41,11 +41,17 @@ node collectibles.mjs --mode map --show all --events --out output/all-with-event
 node collectibles.mjs --mode map --events --collected faded --save saves/my-copy.save
 ```
 
+Each map run writes an SVG and a self-contained HTML file beside it. For example, open `output/all.html` directly in a browser after generating `output/all.svg`. The HTML works offline, even if you move it without the SVG.
+
+Drag to pan, scroll or pinch to zoom, and hover or tap a marker for details. Open **Collectibles** to filter categories. Use the arrow keys to pan, `+` and `-` to zoom, and `Home` to fit the map.
+
+The controls, filters, and tooltips follow your system’s light or dark theme. Use the moon or sun button to switch themes for the current page. Map and marker colors stay the same.
+
 The default map shows missing items and provisional unresolved objects. Collected items are hidden unless `--collected faded` is used. Save-based maps and statistics require `--save FILE`; `--show all` draws the full catalog without opening a save. `--events` adds positioned local-story markers and their names.
 
 | Option | Meaning |
 | --- | --- |
-| `--mode map\|stats` | Generate an SVG or print a statistics table |
+| `--mode map\|stats` | Generate SVG and HTML maps or print a statistics table |
 | `--show missing\|all\|collected` | Choose collectible records for the map |
 | `--collected hide\|faded` | Hide collected markers or show them faded on a missing-items map |
 | `--discovered hide\|faded` | Hide discovered markers or show them faded on a missing-items map; omit to keep them fully visible |
@@ -53,8 +59,8 @@ The default map shows missing items and provisional unresolved objects. Collecte
 | `--icon-size PIXELS` | Set marker size from 8 to 128; default 44 |
 | `--save FILE` | Read a copied save; required except for `--mode map --show all` |
 | `--catalog JSON` | Use another local catalog; default `data/collectibles.json` |
-| `--map IMAGE` | Use a `wd2-map-renderer` SVG or a calibrated 4608 × 6016 JPEG/PNG such as `assets/map-clean.jpg` |
-| `--out FILE` | Choose the SVG path or save the statistics table |
+| `--map IMAGE` | Use a `wd2-map-renderer` SVG or supply a calibrated 4608 × 6016 JPEG/PNG |
+| `--out FILE` | Choose either map path (`.svg` or `.html`); the other uses the same base name. In stats mode, save the table here. |
 
 ## What is mapped
 
@@ -87,9 +93,9 @@ For code style checks, install the development dependencies with `pnpm install` 
 | `helpers/` | Save parsing, progression, status, coordinates, SVG, and table logic |
 | `tools/` | Separate extraction, inspection, map-preparation, and research utilities |
 | `data/` | Game-derived catalog, local event anchors, source records, and recovered save names |
-| `assets/` | Clean background and standard marker art |
+| `assets/` | SVG background and standard marker art |
 | `docs/` | Technical evidence and decoding notes |
 | `saves/` | Copied saves (in .gitignore) |
-| `output/` | Generated SVGs and optional tables (in .gitignore) |
+| `output/` | Generated SVGs, offline HTML viewers and optional tables (in .gitignore) |
 
 Technical notes: [game archives](docs/game-archives.md), [collectibles and coordinates](docs/collectibles.md), [local events](docs/local-events.md), [save format](docs/save-format.md), [save contents](docs/save-contents.md), [money rewards](docs/rewards.md), and [map assets](docs/map-assets.md).

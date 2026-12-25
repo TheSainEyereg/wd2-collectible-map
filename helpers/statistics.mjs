@@ -1,9 +1,10 @@
-const title = (kind) =>
+export const kindTitle = (kind) =>
 	({
 		clothing: "Clothing",
 		gnome: "Gnomes",
 		keyData: "Key Data",
 		largeMoneyBag: "Large money bags",
+		localEvent: "Local events",
 		outfit: "Special outfits",
 		paint: "Paint unlocks",
 		research: "Research points",
@@ -27,7 +28,7 @@ export const summarize = (items) => {
 	}
 
 	return [...groups.values()].sort((a, b) =>
-		title(a.kind).localeCompare(title(b.kind)));
+		kindTitle(a.kind).localeCompare(kindTitle(b.kind)));
 };
 
 export const filterItems = (items, show) =>
@@ -64,7 +65,7 @@ export const statisticsTable = (summary, items = [], progression = null) => {
 	const unknownKinds = new Set(["unknownPickup", "unknownSaveIcon", "unknownWorldObject"]);
 
 	const rows = summary.flatMap((group) => {
-		const groupRow = [title(group.kind), group.total, group.collected, group.discovered, group.missing, group.unresolved];
+		const groupRow = [kindTitle(group.kind), group.total, group.collected, group.discovered, group.missing, group.unresolved];
 
 		if (!unknownKinds.has(group.kind))
 			return [groupRow];

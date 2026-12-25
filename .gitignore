@@ -160,7 +160,6 @@ vite.config.ts.timestamp-*
 .DS_Store
 Thumbs.db
 
-#assets/
 saves/*
 !saves/.gitkeep
 output/
